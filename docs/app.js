@@ -1,7 +1,7 @@
 // Cache-busting build token. Locally the literal "2026-10-08" is a harmless
 // query string; at publish time webapp/publish-stamp.mjs rewrites every
 // occurrence in index.html and app.js to the bundle build value.
-const BUILD = "2026-11-30-data-v3d";
+const BUILD = "2026-11-30-data-v3e";
 
 const CODED_COLS = ["econ_eval_type", "design_basis", "model_label", "qaly_label",
   "oa_label", "geo_scope", "era", "topic_domain"];
@@ -1200,13 +1200,10 @@ if (typeof document !== "undefined") {
     { file: "fig_map_authorship_v2.svg", to: "Authorship & access", after: "fig_collab_chord_v2.svg" },
     { file: "fig_map_model.webp", to: "Methods & metrics", after: "paper02.webp" }
   ];
-  // Extra tabs in the figure pop-up, kept here (not figure_copy.json, which builders rewrite).
-  // The first view is the figure as published; the rest set their own title and copy.
-  const FIGURE_VIEWS = {
-    "fig_intervention_map.webp": [
-      { label: "Circles by intervention type", file: "fig_intervention_map.webp" },
-      {
-        label: "On the research topic map",
+  // v3 research topic map (scripts/build_remaining_figures_reconciled_v3.R), its own figure on
+  // "What the research covers", next to the intervention circles. Copy kept here, not in
+  // figure_copy.json, which builders rewrite.
+  const TOPIC_MAP_FIGURE = {
         file: "fig_intervention_map_reconciled.webp",
         title: "Where each type of intervention sits on the research topic map",
         summary: "Each dot is one of the 59,898 studies, placed by the meaning of its title and abstract, so studies " +
@@ -1218,8 +1215,6 @@ if (typeof document !== "undefined") {
           "without an intervention class. Low- and middle-income shares are among 36,323 single-country studies with " +
           "an income group at publication (the World Bank classification published in July of the publication year), " +
           "by primary intervention class (scripts/build_remaining_figures_reconciled_v3.R)."
-      }
-    ]
   };
   const SECTION_GROUPS = {
     "Topics & diseases": [
@@ -1227,7 +1222,8 @@ if (typeof document !== "undefined") {
         title: "What the research covers",
         blurb: "The main research topics, the types of health care evaluated, and how they differ " +
           "by country income.",
-        files: ["fig_intervention_map.webp", "fig_intervention_mix.webp", "fig_theme_rank.webp"]
+        files: ["fig_intervention_map.webp", "fig_intervention_map_reconciled.webp", "fig_intervention_mix.webp",
+          "fig_theme_rank.webp"]
       },
       {
         title: "Disease focus",
@@ -3830,14 +3826,19 @@ if (typeof document !== "undefined") {
       const sec = GALLERY.find(s => s.title === x.section);
       if (sec) sec.figs.splice(x.index, 0, x.fig);
     }
+    // The topic map goes right after the intervention circles (fig_intervention_map.webp).
+    const topicSec = GALLERY.find(s => s.title === "Topics & diseases");
+    if (topicSec) {
+      const at = topicSec.figs.findIndex(f => f.file === "fig_intervention_map.webp");
+      topicSec.figs.splice(at < 0 ? topicSec.figs.length : at + 1, 0, TOPIC_MAP_FIGURE);
+    }
     for (const s of EXTRA_SECTIONS) {
       if (!HIDDEN_SECTIONS.has(s.title)) GALLERY.push({ ...s, figs: s.figs.slice() });
     }
     GALLERY.push({ ...WELLCOME_FINAL_SECTION, figs: WELLCOME_FINAL_SECTION.figs.slice() });
     for (const sec of GALLERY) {
       sec.figs = sec.figs.map(figure => ({ ...figure, ...figureCopy[figure.file],
-        ...(FIGURE_UPDATES[figure.file] ? { caption: FIGURE_UPDATES[figure.file].caption } : {}),
-        ...(FIGURE_VIEWS[figure.file] ? { views: FIGURE_VIEWS[figure.file] } : {}) }));
+        ...(FIGURE_UPDATES[figure.file] ? { caption: FIGURE_UPDATES[figure.file].caption } : {}) }));
       const groups = SECTION_GROUPS[sec.title];
       if (groups) sec.groups = groups.map(group => ({ ...group,
         figs: group.files.map(file => sec.figs.find(f => f.file === file)).filter(Boolean)

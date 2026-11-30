@@ -36,14 +36,14 @@ if "--docs" in sys.argv:
 # appear in it verbatim.
 FEATURES = [
     {
-        "name": "Intervention circles figure has a second tab: the v3 research topic map",
+        "name": "v3 research topic map is its own figure on 'What the research covers', after the intervention circles",
         "added": "30 Nov 2026",
         "needs": {
             "app.js": [
-                "const FIGURE_VIEWS = {",
-                '"fig_intervention_map.webp": [',
+                "const TOPIC_MAP_FIGURE = {",
                 'file: "fig_intervention_map_reconciled.webp"',
-                "...(FIGURE_VIEWS[figure.file] ? { views: FIGURE_VIEWS[figure.file] } : {})",
+                '"fig_intervention_map.webp", "fig_intervention_map_reconciled.webp", "fig_intervention_mix.webp"',
+                "topicSec.figs.splice(at < 0 ? topicSec.figs.length : at + 1, 0, TOPIC_MAP_FIGURE);",
             ],
         },
     },
