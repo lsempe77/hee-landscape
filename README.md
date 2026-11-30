@@ -27,23 +27,30 @@ Overview cards' links) by editing an old copy of `docs/app.js`. To guard against
 
 ## Read first: Wellcome priority themes page (standalone export)
 
-**Current version: v3.10 (27 Nov 2026).**
-`exports/wellcome_themes_standalone_2026-11-25_v3/wellcome_priority_themes-v3.10.html`. Older versions (v2, v3–v3.9) are
-in the `Archive/` subfolder there.
+**Final version: v3.9 (agreed by the owner on 30 Nov 2026). Design, wording and scope are final.**
+`exports/wellcome_themes_standalone_2026-11-25_v3/wellcome_priority_themes-v3.9-final.html` is the only page in that
+folder; every other version (v2, v3–v3.8 and v3.10) is in its `Archive/` subfolder. v3.10 only removed the
+"About the thematic mapping" link from the top banner; the final version keeps that link, so v3.10 is superseded.
 It follows `wellcome_dashboard_v3_spec.md` in the same folder. The full record of what was decided and why is in
-`wellcome_dashboard_v3_report.md` in that folder. Read its "Start here" section before changing anything; it
-includes a step-by-step checklist for making the next version.
-The live map (`docs/`) is not affected: `docs/figures/wellcome_analysis.html` is still the v5 page.
+`wellcome_dashboard_v3_report.md` in that folder. Read its "Start here" section before changing anything.
+
+**On the live map:** the same page is the last section of Thematic analysis ("Wellcome priority themes"), shown
+in a frame. Files: `docs/figures/wellcome_priority_themes.html` (byte-identical copy of the final export) and
+`docs/figures/fig_wellcome_priority_themes_thumb.png` (card thumbnail, a headless-Chrome screenshot of the page top).
+Code: `WELLCOME_FINAL_SECTION` in `docs/app.js`, guarded by `scripts/check_site_features.py`. The older v5 page
+(`docs/figures/wellcome_analysis.html`, content.json's "Wellcome priority themes" section, which still has
+Climate & Health) and the Overview's Wellcome card stay hidden; do not unhide them.
 
 **Rebuild (never edit the HTML by hand):**
 
 ```
-python scripts/build_wellcome_analysis_gbd_v15.py
-python scripts/export_wellcome_standalone_v3.py --build exports/wellcome_themes_v15_build --out <new file name>
+python scripts/build_wellcome_analysis_gbd_v14.py
+python scripts/export_wellcome_standalone_v3.py --build exports/wellcome_themes_v14_build --out <new file name>
 ```
 
-The export refuses to overwrite an existing file. To change the page, copy the latest builder to the next version
-(`_v16.py`), change the copy and export to a new file name. Each earlier page has its own builder (v3.1 → v7, v3.2 → v8, v3.3 → v9, v3.4 → v10, v3.5 → v11, v3.6 → v12, v3.8 → v13 (v3.7 was an intermediate draft), v3.9 → v14, v3.10 → v15;
+The export refuses to overwrite an existing file. Only change the page if the owner asks: copy the **v14** builder
+(not v15) to `_v16.py`, change the copy, export to a new file name, archive the previous page, and replace
+`docs/figures/wellcome_priority_themes.html` with the new export (then bump `BUILD`). Each earlier page has its own builder (v3.1 → v7, v3.2 → v8, v3.3 → v9, v3.4 → v10, v3.5 → v11, v3.6 → v12, v3.8 → v13 (v3.7 was an intermediate draft), v3.9 → v14 (final), v3.10 → v15 (superseded);
 v7 was edited after building v3, so v3 itself cannot be rebuilt exactly).
 
 **Decisions already made. Do not undo them without agreement:**
@@ -147,6 +154,11 @@ v2 page: `Archive/wellcome_priority_themes-v2.html` (renamed from `wellcome_prio
 ## Latest updates
 
 Newest first; add a line here when you push something colleagues should know about.
+
+- **30 Nov 2026: Wellcome priority themes is final (v3.9) and on the live map.** The owner chose v3.9 (builder
+  v14) as the final design and wording; v3.10 is superseded and archived. The page is now the last Thematic
+  analysis section ("Wellcome priority themes"), shown in a frame from `docs/figures/wellcome_priority_themes.html`.
+  Protected in `check_site_features.py`. The old v5 Wellcome section and Overview card stay hidden. See "Read first" above.
 
 - **25 Nov 2026: Wellcome standalone page, v6.** The 17 studies added on review are now counted in their
   themes and marked ◆ in the theme lists, and the Technical details have been rewritten. See "Read first"

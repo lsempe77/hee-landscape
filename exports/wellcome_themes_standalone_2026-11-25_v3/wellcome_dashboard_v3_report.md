@@ -1,22 +1,24 @@
 # Wellcome priority themes dashboard v3: implementation report
 
-## Start here: current state (v3.10, 27 Nov 2026)
+## Start here: current state (FINAL: v3.9, agreed 30 Nov 2026)
 
-This section is the up-to-date summary. The sections after it are the version history: why each change was made. **Where the history disagrees with this section, this section is correct.** For example, v3's "all infectious causes" scope and v3.1's "three areas" were both superseded.
+This section is the up-to-date summary. The sections after it are the version history: why each change was made. **Where the history disagrees with this section, this section is correct.** For example, v3's "all infectious causes" scope and v3.1's "three areas" were both superseded, and so was v3.10 (see "Final version" at the end).
 
-### Current page and how to rebuild it
+### Final page and how to rebuild it
 
-- **Current page:** `wellcome_priority_themes-v3.10.html`.
+- **Final page:** `wellcome_priority_themes-v3.9-final.html` (the owner chose v3.9 as the final design, wording and scope on 30 Nov 2026). It is the only HTML page in this folder.
+- **Superseded:** v3.10 (builder v15), which only removed the "About the thematic mapping" link from the top banner. The final page keeps that link. v3.10 is in `Archive/`.
+- **On the live map:** a byte-identical copy is `docs/figures/wellcome_priority_themes.html`, the last Thematic analysis section (`WELLCOME_FINAL_SECTION` in `docs/app.js`; thumbnail `docs/figures/fig_wellcome_priority_themes_thumb.png`). If the page ever changes, replace that copy with the new export and bump `BUILD` in `docs/app.js` and `docs/index.html`.
 - **Rebuild:**
   ```
-  python scripts/build_wellcome_analysis_gbd_v15.py
-  python scripts/export_wellcome_standalone_v3.py --build exports/wellcome_themes_v15_build --out <new file>
+  python scripts/build_wellcome_analysis_gbd_v14.py
+  python scripts/export_wellcome_standalone_v3.py --build exports/wellcome_themes_v14_build --out <new file>
   ```
-- **To change it:** copy v15 to `_v16.py`, edit the copy and export to a new file name. Never edit the HTML by hand. The export refuses to overwrite an existing file.
+- **To change it (only if the owner asks):** copy **v14** (not v15) to `_v16.py`, edit the copy and export to a new file name. Never edit the HTML by hand. The export refuses to overwrite an existing file.
 
 ### Earlier pages (all kept unchanged, in `Archive/`)
 
-The main folder holds only the current page, the spec, this report and the evidence files. Every earlier HTML version is in `Archive/`, inside this folder.
+The main folder holds only the final page, the spec, this report and the evidence files. Every other HTML version is in `Archive/`, inside this folder.
 
 | Page | Builder | What it was |
 |---|---|---|
@@ -30,13 +32,13 @@ The main folder holds only the current page, the spec, this report and the evide
 | v3.6 | v12 | Grouped list of uncaptured Wellcome-funded publications removed; same counts |
 | v3.7 | v13 (draft) | Intermediate draft of the v3.8 wording; not for use |
 | v3.8 | v13 | Tone review of the technical note, crosswalk and theme criteria; same counts |
-| v3.9 | v14 | Visual refresh (cards, gradient header, tinted tiles, cool greys); same counts and wording |
-| v3.10 | v15 | Current: "About the thematic mapping" link removed from the top banner |
+| v3.9 | v14 | **FINAL** (main folder, `-final`): visual refresh (cards, gradient header, tinted tiles, cool greys); same counts and wording |
+| v3.10 | v15 | Superseded: "About the thematic mapping" link removed from the top banner |
 
-### How to make the next version (checklist)
+### How to make the next version (checklist; only if the owner asks, the page is final)
 
 1. **Pull first.** Run `git pull`, then read this "Start here" section and README "Read first".
-2. **Copy the latest builder** to the next number (`scripts/build_wellcome_analysis_gbd_v15.py` → `_v16.py`). Make the changes in the copy. Never edit an exported HTML file by hand.
+2. **Copy the final builder** to the next free number (`scripts/build_wellcome_analysis_gbd_v14.py` → `_v16.py`; v15 built the superseded v3.10). Make the changes in the copy. Never edit an exported HTML file by hand.
 3. **Build.** Run `python scripts/build_wellcome_analysis_gbd_v16.py`. It must print all checks `True`; if it stops, fix the cause, and do not weaken a check.
 4. **Export to a new file name.** Run `python scripts/export_wellcome_standalone_v3.py --build exports/wellcome_themes_v16_build --out exports/wellcome_themes_standalone_2026-11-25_v3/wellcome_priority_themes-v3.11.html`. Use the next free number; the export refuses to overwrite.
 5. **Check the page in a browser.** Look at desktop and phone width, both theme tabs, the trend toggle, the technical note and the downloads.
@@ -479,3 +481,19 @@ Output: `wellcome_priority_themes-v3.10.html`. Built by `scripts/build_wellcome_
 - each theme's "Definition and matching criteria".
 
 Counts, wording and design are otherwise unchanged.
+
+## Final version (30 Nov 2026): v3.9 chosen, added to the live map
+
+**Decision:** the owner chose v3.9 as the final design, wording and scope. v3.10 is superseded: its only change, removing the "About the thematic mapping" link from the top banner, is reversed, so the final page keeps the link.
+
+**Files:**
+- `wellcome_priority_themes-v3.9-final.html` is the only page in this folder. It is byte-identical to the v3.9 export (builder v14).
+- v3.10 has been moved to `Archive/`. v2, v3 and v3.1–v3.8 were already there.
+
+**Live map:** the page is now the last Thematic analysis section, "Wellcome priority themes", shown in a frame.
+- Page copy: `docs/figures/wellcome_priority_themes.html`.
+- Card thumbnail: `docs/figures/fig_wellcome_priority_themes_thumb.png`.
+- Code: `WELLCOME_FINAL_SECTION` in `docs/app.js`, protected in `scripts/check_site_features.py`.
+- Still hidden: the older v5 page (`docs/figures/wellcome_analysis.html`, content.json's own "Wellcome priority themes" section, which includes Climate & Health) and the Overview's Wellcome card, whose text still mentions Climate & Health.
+
+Checked in headless Chrome: the section is the last card and the last menu entry, the frame loads the page at full height and no script errors appear.

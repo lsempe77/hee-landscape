@@ -36,6 +36,18 @@ if "--docs" in sys.argv:
 # appear in it verbatim.
 FEATURES = [
     {
+        "name": "Wellcome priority themes (final v3.9 page) is the last Thematic analysis section",
+        "added": "30 Nov 2026",
+        "needs": {
+            "app.js": [
+                "const WELLCOME_FINAL_SECTION = {",
+                '"wellcome_priority_themes.html", html: true, bare: true',
+                "GALLERY.push({ ...WELLCOME_FINAL_SECTION",
+                '"fig_wellcome_priority_themes_thumb.png"]',
+            ],
+        },
+    },
+    {
         "name": "Studies Overview card jumps to the cumulative publication trend",
         "added": "2 Nov 2026 (commit c0267d3)",
         "needs": {

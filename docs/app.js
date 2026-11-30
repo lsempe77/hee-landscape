@@ -1,7 +1,7 @@
 // Cache-busting build token. Locally the literal "2026-10-08" is a harmless
 // query string; at publish time webapp/publish-stamp.mjs rewrites every
 // occurrence in index.html and app.js to the bundle build value.
-const BUILD = "2026-11-02-studies-trend";
+const BUILD = "2026-11-30-wellcome-final";
 
 const CODED_COLS = ["econ_eval_type", "design_basis", "model_label", "qaly_label",
   "oa_label", "geo_scope", "era", "topic_domain"];
@@ -1113,6 +1113,22 @@ if (typeof document !== "undefined") {
         caption: kldNotes("The paper's 16 GBD level-2 causes.", KLD_FIG4_NOTE) }
     ]
   }];
+  // Wellcome priority themes, final design (v3.9; built by scripts/build_wellcome_analysis_gbd_v14.py and
+  // export_wellcome_standalone_v3.py; copy of exports/wellcome_themes_standalone_2026-11-25_v3/
+  // wellcome_priority_themes-v3.9-final.html). Always the last Thematic analysis section. Replace the HTML
+  // file only with a new export from the builder, never by editing it by hand. content.json's own
+  // "Wellcome priority themes" section (old v5 page, with Climate & Health) stays in HIDDEN_SECTIONS.
+  const WELLCOME_FINAL_SECTION = {
+    title: "Wellcome priority themes",
+    blurb: "Economic evidence mapped to Wellcome's priority areas within Infectious Diseases (tuberculosis, " +
+      "cholera and vector-borne diseases) and Mental Health (anxiety, depression and psychosis), using GBD " +
+      "disease codes as a proxy. Shows how many publications report a funder, how many are Wellcome-funded, " +
+      "the top funders, study settings and trends. The findings are indicative rather than comprehensive.",
+    figs: [
+      { file: "fig_wellcome_priority_themes_thumb.png", title: "Wellcome priority themes" },
+      { file: "wellcome_priority_themes.html", html: true, bare: true, title: "Wellcome priority themes" }
+    ]
+  };
   // Thematic sections hidden from the site, and figures moved to one other
   // section (removed from every section they were in), so each appears once.
   // content.json is left as built. "Size & growth": its growth chart
@@ -1127,7 +1143,7 @@ if (typeof document !== "undefined") {
     "schmallenbach2025/supp_fig4_20causes.png", "schmallenbach2025/supp_fig4_hic_16causes.png"]);
   // Shown only as the section's index thumbnail; its interactive view already
   // carries the same numbers, so the section page shows that view alone.
-  const THUMBNAIL_ONLY_FIGURES = new Set(["fig_wellcome_priorities.svg"]);
+  const THUMBNAIL_ONLY_FIGURES = new Set(["fig_wellcome_priorities.svg", "fig_wellcome_priority_themes_thumb.png"]);
   // Renamed sections (applied before the moves below, which use the new
   // names). Authorship figures join open access; funding figures get one
   // section, placed straight after it.
@@ -2371,7 +2387,8 @@ if (typeof document !== "undefined") {
     const title = el("h2", "thematic-card-title");
     title.textContent = sec.title;
     const count = el("div", "thematic-card-count");
-    count.textContent = (sec.groups ? sec.groups.length + " topics · " : "") + sec.figs.length + " figures";
+    const nFigs = sec.figs.filter(f => !THUMBNAIL_ONLY_FIGURES.has(f.file)).length;
+    count.textContent = (sec.groups ? sec.groups.length + " topics · " : "") + nFigs + (nFigs === 1 ? " figure" : " figures");
     const description = el("p", "thematic-card-description");
     const fullBlurb = sec.blurb.replace(/\s+/g, " ").trim();
     description.textContent = fullBlurb.length > 155 ? fullBlurb.slice(0, 152) + "..." : fullBlurb;
@@ -3781,6 +3798,7 @@ if (typeof document !== "undefined") {
     for (const s of EXTRA_SECTIONS) {
       if (!HIDDEN_SECTIONS.has(s.title)) GALLERY.push({ ...s, figs: s.figs.slice() });
     }
+    GALLERY.push({ ...WELLCOME_FINAL_SECTION, figs: WELLCOME_FINAL_SECTION.figs.slice() });
     for (const sec of GALLERY) {
       sec.figs = sec.figs.map(figure => ({ ...figure, ...figureCopy[figure.file],
         ...(FIGURE_UPDATES[figure.file] ? { caption: FIGURE_UPDATES[figure.file].caption } : {}) }));
