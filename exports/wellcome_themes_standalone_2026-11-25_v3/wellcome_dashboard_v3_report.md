@@ -1,20 +1,21 @@
 # Wellcome priority themes dashboard v3: implementation report
 
-## Start here: current state (FINAL: v3.9, agreed 30 Nov 2026)
+## Start here: current state (FINAL design: v3.9, agreed 30 Nov 2026; current page v3.13 on HEE v3 data)
 
 This section is the up-to-date summary. The sections after it are the version history: why each change was made. **Where the history disagrees with this section, this section is correct.** For example, v3's "all infectious causes" scope and v3.1's "three areas" were both superseded, and so was v3.10 (see "Final version" at the end).
 
 ### Final page and how to rebuild it
 
-- **Final page:** `wellcome_priority_themes-v3.9-final.html` (the owner chose v3.9 as the final design, wording and scope on 30 Nov 2026). It is the only HTML page in this folder.
+- **Final design:** v3.9 (the owner chose it as the final design, wording and scope on 30 Nov 2026; builder v14, page now in `Archive/`).
+- **Current page:** `wellcome_priority_themes-v3.13.html`, the v3.9 design and wording rebuilt on the HEE v3 data (59,898 publications) with builder v16 (v14 with v3 inputs only; 30 Nov 2026). It is the only HTML page in this folder. v3.11 and v3.12 were same-day v3 builds superseded by funder-rule fixes (`Archive/`).
 - **Superseded:** v3.10 (builder v15), which only removed the "About the thematic mapping" link from the top banner. The final page keeps that link. v3.10 is in `Archive/`.
 - **On the live map:** a byte-identical copy is `docs/figures/wellcome_priority_themes.html`, the last Thematic analysis section (`WELLCOME_FINAL_SECTION` in `docs/app.js`; thumbnail `docs/figures/fig_wellcome_priority_themes_thumb.png`). If the page ever changes, replace that copy with the new export and bump `BUILD` in `docs/app.js` and `docs/index.html`.
 - **Rebuild:**
   ```
-  python scripts/build_wellcome_analysis_gbd_v14.py
-  python scripts/export_wellcome_standalone_v3.py --build exports/wellcome_themes_v14_build --out <new file>
+  python scripts/build_wellcome_analysis_gbd_v16.py
+  python scripts/export_wellcome_standalone_v3.py --build exports/wellcome_themes_v16_build --out <new file>
   ```
-- **To change it (only if the owner asks):** copy **v14** (not v15) to `_v16.py`, edit the copy and export to a new file name. Never edit the HTML by hand. The export refuses to overwrite an existing file.
+- **To change it (only if the owner asks):** copy **v16** (not v15) to `_v17.py`, edit the copy and export to a new file name. Never edit the HTML by hand. The export refuses to overwrite an existing file.
 
 ### Earlier pages (all kept unchanged, in `Archive/`)
 
@@ -38,9 +39,9 @@ The main folder holds only the final page, the spec, this report and the evidenc
 ### How to make the next version (checklist; only if the owner asks, the page is final)
 
 1. **Pull first.** Run `git pull`, then read this "Start here" section and README "Read first".
-2. **Copy the final builder** to the next free number (`scripts/build_wellcome_analysis_gbd_v14.py` → `_v16.py`; v15 built the superseded v3.10). Make the changes in the copy. Never edit an exported HTML file by hand.
-3. **Build.** Run `python scripts/build_wellcome_analysis_gbd_v16.py`. It must print all checks `True`; if it stops, fix the cause, and do not weaken a check.
-4. **Export to a new file name.** Run `python scripts/export_wellcome_standalone_v3.py --build exports/wellcome_themes_v16_build --out exports/wellcome_themes_standalone_2026-11-25_v3/wellcome_priority_themes-v3.11.html`. Use the next free number; the export refuses to overwrite.
+2. **Copy the final builder** to the next free number (`scripts/build_wellcome_analysis_gbd_v16.py` → `_v17.py`; v15 built the superseded v3.10). Make the changes in the copy. Never edit an exported HTML file by hand.
+3. **Build.** Run `python scripts/build_wellcome_analysis_gbd_v17.py`. It must print all checks `True`; if it stops, fix the cause, and do not weaken a check.
+4. **Export to a new file name.** Run `python scripts/export_wellcome_standalone_v3.py --build exports/wellcome_themes_v17_build --out exports/wellcome_themes_standalone_2026-11-25_v3/wellcome_priority_themes-v3.14.html`. Use the next free number; the export refuses to overwrite.
 5. **Check the page in a browser.** Look at desktop and phone width, both theme tabs, the trend toggle, the technical note and the downloads.
 6. **Archive the previous page.** Move it into `Archive/`, so the main folder keeps only the current page.
 7. **Update the docs:**

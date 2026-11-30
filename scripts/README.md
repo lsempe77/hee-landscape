@@ -21,6 +21,24 @@ Output: [`manuscript figures Oct 19/`](../manuscript%20figures%20Oct%2019/).
 | `build_overview_figure.py` | Overview figure: one panel per overview paragraph |
 | `create_wellcome_by_year_oct20.py` | Wellcome-funded studies by publication year (writes to `exports/wellcome_by_year_2026-10-20/`) |
 
+## Live map on HEE dataset v3 (from 30 Nov 2026)
+
+The site is built from the v3 share in `data/` (59,898 publications). The scripts in the next section are the
+v2.1 originals; their v3 copies (`*_v2.py`, `*_v3.py`, … that import `hee_paths_v3.py`) are run in order by
+`rebuild_v3_v2.py` (`python scripts/rebuild_v3_v2.py --list` shows which v3 script each step runs; plan and
+findings in `methods/data_update_v3_plan.md`).
+
+| Script | Makes |
+|---|---|
+| `rebuild_v3_v2.py` | Runs the whole v3 rebuild (upstream R bundle → core JSONs → every site builder); `--install`, `--from STEP`, `--list` |
+| `hee_paths_v3.py` | Every v3 input path and `read_master()` (eligible, not duplicate) |
+| `key_numbers_manuscript_v1.py` | Key numbers on the manuscript's definitions, checked against the draft (`exports/data_v3_check/key_numbers.json`) |
+| `hee_country_base_v3.py` | The manuscript's 154-country base for country-level burden and population comparisons |
+| `funder_rule_v3.py` | Which `funders` values count as no funder (15,154 publications with a funder) |
+| `classify_funder_types_v3.py` | Funder types for the Overview funder card (keyword rules; `FUNDER_TYPE_COUNTS` in `docs/app.js`) |
+| `build_region_disease_gbd_v3.py` | Overview region cards' top three diseases (GBD level-3 causes) |
+| `build_selection_flow_v3.py` | Selection flow (manuscript Figure 1) in the map's style |
+
 ## Live map: site data and figures
 
 These write into `docs/`, which is the published site. Pushing their output changes the live map.

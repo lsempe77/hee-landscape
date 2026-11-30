@@ -1,30 +1,31 @@
 {
-  "master_sha256": "fb0bc6dfb116080f0df3db5414a35284a9d864b764e3a9c027984b974be275d5",
-  "eligible_studies": 41610,
+  "master_sha256": "d06e49af8b2eab8042b9dab4a6cf434be3aa3873fe354a7937f2db952d4489fa",
+  "eligible_studies": 59898,
   "counts": {
-    "countries_known_oa_at_least_5": 133,
-    "countries_at_least_5": 138,
+    "countries_known_oa_at_least_5": 137,
+    "countries_at_least_5": 143,
     "website_burden_and_studies": 152,
     "website_with_studies": 153,
     "website_with_burden": 154,
     "website_country_list": 155,
-    "full_geography_countries": 187,
-    "full_geography_pairs": 31740,
-    "website_pairs": 31582,
-    "website_burden_pairs": 31437,
+    "full_geography_countries": 191,
+    "full_geography_pairs": 41942,
+    "website_pairs": 41731,
+    "website_burden_pairs": 41569,
     "national_gbd_country_list": 204,
-    "national_gbd_pairs": 31592,
-    "national_gbd_countries_with_studies": 183
+    "national_gbd_pairs": 41774,
+    "national_gbd_countries_with_studies": 186
   },
   "national_gbd_excluded_pairs": {
-    "HKG": 145,
+    "HKG": 162,
+    "XKX": 3,
+    "REU": 1,
     "GUF": 1,
-    "CYM": 1,
-    "GLP": 1
+    "CYM": 1
   },
   "inequality": {
-    "countries": 111,
-    "pairs": 9056,
+    "countries": 106,
+    "pairs": 11033,
     "top_study_countries": [
       "CHN",
       "IND",
@@ -32,8 +33,8 @@
       "THA",
       "ZAF"
     ],
-    "top_study_evidence_share": 0.5574204946996466,
-    "top_study_burden_share": 0.4200921568331085,
+    "top_study_evidence_share": 0.5563310069790628,
+    "top_study_burden_share": 0.4332863899566732,
     "top_burden_countries": [
       "IND",
       "CHN",
@@ -41,29 +42,29 @@
       "IDN",
       "PAK"
     ],
-    "top_burden_evidence_share": 0.46322879858657245,
-    "top_burden_burden_share": 0.5015275833441761,
+    "top_burden_evidence_share": 0.46206834043324574,
+    "top_burden_burden_share": 0.5172795362071521,
     "least_served_countries_crossing_half": 41,
-    "least_served_burden_share": 0.5225047493357131,
-    "least_served_evidence_share": 0.1605565371024735,
-    "least_served_pairs": 1454,
-    "interpolated_evidence_share_at_half": 0.14933920899670983,
-    "gini": 0.49084720503731405
+    "least_served_burden_share": 0.5166252199497597,
+    "least_served_evidence_share": 0.16205927671530862,
+    "least_served_pairs": 1788,
+    "interpolated_evidence_share_at_half": 0.1537059915794943,
+    "gini": 0.480746187821689
   },
   "reach_2025": {
-    "Natural Earth countries, no population floor": {
-      "countries": 197,
-      "unreached": 21
-    },
     "Website country list": {
-      "countries": 154,
+      "countries": 153,
       "unreached": 2
+    },
+    "Natural Earth countries, no population floor": {
+      "countries": 196,
+      "unreached": 19
     }
   },
   "deficit_india": {
-    "observed": 608,
-    "expected": 5471.016912881591,
-    "difference": -4863.016912881591
+    "observed": 805,
+    "expected": 7250.1064800125505,
+    "difference": -6445.1064800125505
   },
   "country_sets": {
     "website": [

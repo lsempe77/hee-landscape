@@ -1,4 +1,9 @@
+# HEE dataset v3 (30 Nov 2026) and old raw files: internal only (IHME terms, >100 MB). Never commit.
+data/*
+!data/.gitkeep
 data/raw/
+# Copy of the private HSF analysis project (R build, paper, notes; 30 Nov 2026): internal only. Never commit.
+upstream_analysis/
 
 .claude/settings.local.json
 __pycache__/
@@ -25,6 +30,9 @@ exports/wellcome_themes_v12_build/
 exports/wellcome_themes_v13_build/
 exports/wellcome_themes_v14_build/
 exports/wellcome_themes_v15_build/
+exports/wellcome_themes_v16_build/
 
 # Saved copies of Wellcome/WHO web pages (third-party content; kept locally as evidence, cited by URL in the v3 report)
 exports/wellcome_themes_standalone_2026-11-25_v3/*.pdf
+# rebuild_v3_v1.py run logs (local only)
+exports/data_v3_check/logs/

@@ -4,8 +4,9 @@ The rules for this repo are in [CLAUDE.md](CLAUDE.md); they apply to every agent
 Cursor, Copilot, Claude, ...). Read it before editing anything under `docs/`.
 
 Wellcome priority themes page: read README "Read first: Wellcome priority themes page" before
-changing it. The **final** page is v3.9 (`wellcome_priority_themes-v3.9-final.html`, agreed 30 Nov 2026),
-built with `scripts/build_wellcome_analysis_gbd_v14.py`; it is also the last Thematic analysis section on the
+changing it. The **final** design is v3.9 (agreed 30 Nov 2026, builder `_v14.py`); the current page is v3.13
+(`wellcome_priority_themes-v3.13.html`), the same design and wording on the HEE v3 data, built with
+`scripts/build_wellcome_analysis_gbd_v16.py`; it is also the last Thematic analysis section on the
 live map (`docs/figures/wellcome_priority_themes.html`). Its design, wording and scope decisions (GBD codes
 only, no Climate & Health, no "added on review" studies) are settled and must not be reverted. v3.10 (v15
 builder) is superseded. Do not rebuild with v6 or older builders.

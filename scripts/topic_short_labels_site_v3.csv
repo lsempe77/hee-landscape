@@ -1,0 +1,46 @@
+# SUPERSEDED 30 Nov 2026: owner decided the site matches the paper exactly, so the theme-rank figure uses the
+# paper's keyword labels (first two keywords). Kept for reference only; do not use in builders.
+# Topic short names for the site, HEE v3 topic fit of 30 Nov 2026 (cluster ids from data/topic_map.csv).
+# 25 from the paper; 16 drafted for the site theme-rank figure (source column). Clusters without a row keep their keyword label.
+cluster,short_label,source,n,keywords
+45,Spinal fusion surgery,paper (hee_topic_short_labels_newmap_20261130.csv),726,lumbar / fusion / spinal
+68,Opioid use disorder and overdose,paper (hee_topic_short_labels_newmap_20261130.csv),211,opioid / naloxone / buprenorphine
+31,Kidney and bladder cancer surgery,paper (hee_topic_short_labels_newmap_20261130.csv),298,nephrectomy / bladder / bladder cancer
+50,Intracranial aneurysms and shunts,paper (hee_topic_short_labels_newmap_20261130.csv),343,aneurysms / shunt / intracranial
+85,Pain relief around surgery,paper (hee_topic_short_labels_newmap_20261130.csv),254,analgesia / pain / bupivacaine
+44,Central venous catheters,paper (hee_topic_short_labels_newmap_20261130.csv),251,catheters / catheter / central venous
+97,Weight loss and physical activity,paper (hee_topic_short_labels_newmap_20261130.csv),290,weight / physical activity / weight loss
+18,Asthma,paper (hee_topic_short_labels_newmap_20261130.csv),404,asthma / omalizumab / severe asthma
+99,Alcohol and substance use,paper (hee_topic_short_labels_newmap_20261130.csv),334,alcohol / substance / alcohol consumption
+25,Psoriasis biologics,paper (hee_topic_short_labels_newmap_20261130.csv),259,psoriasis / adalimumab / etanercept
+38,Gastric cancer and H. pylori eradication,paper (hee_topic_short_labels_newmap_20261130.csv),259,eradication / gastric cancer / gastric
+80,Chemo-immunotherapy for cancer,paper (hee_topic_short_labels_newmap_20261130.csv),320,chemotherapy / plus chemotherapy / pembrolizumab
+5,IVF and assisted reproduction,paper (hee_topic_short_labels_newmap_20261130.csv),426,ivf / live birth / pregnancy
+55,Pancreatic and biliary surgery,paper (hee_topic_short_labels_newmap_20261130.csv),327,pancreatic / pancreatectomy / biliary
+66,EGFR-targeted lung cancer drugs,paper (hee_topic_short_labels_newmap_20261130.csv),261,nsclc / erlotinib / egfr
+22,Dental care,paper (hee_topic_short_labels_newmap_20261130.csv),278,teeth / dental / tooth
+19,Allergy immunotherapy,paper (hee_topic_short_labels_newmap_20261130.csv),203,allergic / rhinitis / immunotherapy
+70,Cardiac rehabilitation and heart failure,paper (hee_topic_short_labels_newmap_20261130.csv),422,cardiac rehabilitation / heart failure / heart
+100,Depression and mental health,paper (hee_topic_short_labels_newmap_20261130.csv),1417,mental / depression / cbt
+103,Dementia,paper (hee_topic_short_labels_newmap_20261130.csv),659,dementia / alzheimer / alzheimer disease
+94,Child undernutrition and micronutrients,paper (hee_topic_short_labels_newmap_20261130.csv),377,vitamin / stunting / children
+36,Malaria and dengue,paper (hee_topic_short_labels_newmap_20261130.csv),758,malaria / dengue / control
+1,HIV treatment and prevention,paper (hee_topic_short_labels_newmap_20261130.csv),1528,hiv / prep / art
+2,Tuberculosis diagnosis and screening,paper (hee_topic_short_labels_newmap_20261130.csv),758,tuberculosis / xpert / screening
+63,Appendicitis,paper (hee_topic_short_labels_newmap_20261130.csv),359,appendicitis / appendectomy / laparoscopic
+33,Water and sanitation,"site draft from keywords, owner to confirm",223,water / sanitation / drinking water
+39,Air pollution,"site draft from keywords, owner to confirm",510,pollution / air / air pollution
+87,Liver cancer medicines,"site draft from keywords, owner to confirm",325,sorafenib / hcc / hepatocellular
+12,HPV vaccination,"site draft from keywords, owner to confirm",427,hpv / vaccination / hpv vaccination
+71,Vaccination programmes,"site draft from keywords, owner to confirm",587,vaccination / vaccine / vaccines
+11,Cervical cancer and HPV screening,"site draft from keywords, owner to confirm",293,hpv / cervical / cervical cancer
+42,Gallbladder surgery,"site draft from keywords, owner to confirm",340,cholecystectomy / laparoscopic cholecystectomy / laparoscopic
+23,Cardiac arrest and life support,"site draft from keywords, owner to confirm",211,ecmo / cardiac arrest / arrest
+48,Aortic aneurysm repair,"site draft from keywords, owner to confirm",211,aaa / aortic / aneurysm
+34,Sleep apnoea and insomnia,"site draft from keywords, owner to confirm",208,cpap / sleep / osa
+91,Cancer medicines (general),"site draft from keywords, owner to confirm",373,cancer / oncology / drugs
+92,Knee replacement,"site draft from keywords, owner to confirm",1024,knee / arthroplasty / tka
+53,Urinary incontinence and prolapse,"site draft from keywords, owner to confirm",437,incontinence / urinary incontinence / urinary
+16,Crohn's disease and colitis,"site draft from keywords, owner to confirm",582,infliximab / ibd / crohn
+20,Palliative and end-of-life care,"site draft from keywords, owner to confirm",248,palliative / hospice / hospital
+98,Return to work and sickness absence,"site draft from keywords, owner to confirm",204,sickness absence / work / rtw

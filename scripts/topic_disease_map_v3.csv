@@ -1,0 +1,82 @@
+cluster,topic_label,disease,category
+0,glaucoma / cataract / diabetic retinopathy,Cataract & eye disease,Non-communicable
+1,hiv / prep / art,HIV,Communicable
+2,tuberculosis / xpert / screening,Tuberculosis,Communicable
+3,hcv / hepatitis / hbv,Viral hepatitis,Communicable
+5,ivf / live birth / pregnancy,Infertility,Non-communicable
+6,pneumococcal / vaccine / vaccination,Pneumococcal disease,Communicable
+8,ckd / dialysis / kidney,Chronic kidney disease,Non-communicable
+10,smoking / smoking cessation / tobacco,Tobacco use,Non-communicable
+11,hpv / cervical / cervical cancer,HPV,Communicable
+12,hpv / vaccination / hpv vaccination,HPV,Communicable
+13,tavi / valve / aortic valve,Aortic valve disease,Non-communicable
+14,multiple myeloma / myeloma / bortezomib,Myeloma & leukaemia,Non-communicable
+15,rituximab / lymphoma / leukemia,Lymphoma,Non-communicable
+16,infliximab / ibd / crohn,Inflammatory bowel disease,Non-communicable
+18,asthma / omalizumab / severe asthma,Asthma,Non-communicable
+19,allergic / rhinitis / immunotherapy,Allergic rhinitis,Non-communicable
+21,caries / dental / dental caries,Dental & oral health,Non-communicable
+22,teeth / dental / tooth,Dental & oral health,Non-communicable
+24,thyroid / thyroidectomy / nodules,Thyroid cancer & nodules,Non-communicable
+25,psoriasis / adalimumab / etanercept,Psoriasis & rheumatoid arthritis,Non-communicable
+26,rheumatoid / rheumatoid arthritis / arthritis,Psoriasis & rheumatoid arthritis,Non-communicable
+27,lung cancer / lung / screening,Lung cancer,Non-communicable
+29,hearing / hearing loss / tonsillectomy,Hearing loss,Non-communicable
+30,stone / stones / ureteral,Kidney stones,Non-communicable
+31,nephrectomy / bladder / bladder cancer,Kidney & bladder cancer,Non-communicable
+32,epilepsy / seizure / seizures,Epilepsy,Non-communicable
+34,cpap / sleep / osa,Sleep apnoea & insomnia,Non-communicable
+35,prostate / prostate cancer / cancer,Prostate cancer,Non-communicable
+36,malaria / dengue / control,Malaria & dengue,Communicable
+37,multiple sclerosis / sclerosis / dmts,Multiple sclerosis,Non-communicable
+38,eradication / gastric cancer / gastric,Gastric cancer & H. pylori,Non-communicable
+40,crash / road / crashes,Road injuries,Injuries
+41,atrial / fibrillation / atrial fibrillation,Atrial fibrillation,Non-communicable
+42,cholecystectomy / laparoscopic cholecystectomy / laparoscopic,Gallstone disease,Non-communicable
+43,copd / exacerbations / exacerbation,COPD,Non-communicable
+45,lumbar / fusion / spinal,Back pain & spine disorders,Non-communicable
+47,vte / rivaroxaban / venous thromboembolism,Venous thromboembolism,Non-communicable
+48,aaa / aortic / aneurysm,Aortic aneurysm,Non-communicable
+49,stroke / thrombectomy / ischemic stroke,Stroke,Non-communicable
+51,ppi / ppis / proton pump,Gastro-oesophageal reflux,Non-communicable
+52,pah / lvad / heart,Heart failure,Non-communicable
+53,incontinence / urinary incontinence / urinary,Urinary incontinence,Non-communicable
+54,hysterectomy / endometrial / laparoscopic,Uterine conditions,Non-communicable
+56,pancreatic / pancreatic cancer / gem,Pancreatic cancer,Non-communicable
+57,osteoporosis / denosumab / fracture,Osteoporosis,Non-communicable
+58,women / maternal / neonatal,Maternal & newborn health,Communicable
+59,bariatric / bariatric surgery / surgery,Obesity,Non-communicable
+61,coronary / chest pain / cmr,Coronary heart disease,Non-communicable
+62,fractures / fixation / fracture,Fractures,Injuries
+63,appendicitis / appendectomy / laparoscopic,Appendicitis,Non-communicable
+64,wound / dressing / wounds,Chronic wounds,Non-communicable
+65,nsclc / lung cancer / chemotherapy,Lung cancer,Non-communicable
+66,nsclc / erlotinib / egfr,Lung cancer,Non-communicable
+67,covid- / optimal control / control,COVID-19,Communicable
+68,opioid / naloxone / buprenorphine,Alcohol & drug use,Non-communicable
+69,heart failure / valsartan / hfref,Heart failure,Non-communicable
+70,cardiac rehabilitation / heart failure / heart,Heart failure,Non-communicable
+72,influenza / vaccination / vaccine,Influenza,Communicable
+73,antibiotic / mrsa / antimicrobial,Bacterial infections,Communicable
+74,clopidogrel / aspirin / coronary,Coronary heart disease,Non-communicable
+75,pci / coronary / cabg,Coronary heart disease,Non-communicable
+76,breast cancer / breast / trastuzumab,Breast cancer,Non-communicable
+78,copd / pulmonary / pulmonary rehabilitation,COPD,Non-communicable
+81,mdd / antidepressant / bipolar disorder,Depression & mental disorders,Non-communicable
+82,schizophrenia / antipsychotics / antipsychotic,Schizophrenia,Non-communicable
+83,statin / statins / ldl-c,High cholesterol,Non-communicable
+84,hypertension / blood pressure / cvd,Hypertension,Non-communicable
+87,sorafenib / hcc / hepatocellular,Liver cancer,Non-communicable
+88,colonoscopy / crc / screening,Colorectal cancer,Non-communicable
+89,mammography / breast / screening,Breast cancer,Non-communicable
+90,metastatic colorectal / cetuximab / bevacizumab,Colorectal cancer,Non-communicable
+92,knee / arthroplasty / tka,Osteoarthritis,Non-communicable
+93,pain / pregabalin / low pain,Back pain & spine disorders,Non-communicable
+94,vitamin / stunting / children,Child undernutrition,Communicable
+95,obesity / tax / childhood obesity,Obesity,Non-communicable
+97,weight / physical activity / weight loss,Obesity,Non-communicable
+99,alcohol / substance / alcohol consumption,Alcohol & drug use,Non-communicable
+100,mental / depression / cbt,Depression & mental disorders,Non-communicable
+101,diabetes / type diabetes / glucose,Diabetes,Non-communicable
+102,insulin / semaglutide / metformin,Diabetes,Non-communicable
+103,dementia / alzheimer / alzheimer disease,Dementia,Non-communicable

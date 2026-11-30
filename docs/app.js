@@ -1,7 +1,7 @@
 // Cache-busting build token. Locally the literal "2026-10-08" is a harmless
 // query string; at publish time webapp/publish-stamp.mjs rewrites every
 // occurrence in index.html and app.js to the bundle build value.
-const BUILD = "2026-11-30-wellcome-final";
+const BUILD = "2026-11-30-data-v3c";
 
 const CODED_COLS = ["econ_eval_type", "design_basis", "model_label", "qaly_label",
   "oa_label", "geo_scope", "era", "topic_domain"];
@@ -1162,7 +1162,7 @@ if (typeof document !== "undefined") {
       title: "Authorship & access",
       blurb: "Whether studies include researchers based in the country they study, and whether " +
         "readers can get the papers free of charge. Where authors are based is known for most " +
-        "studies; open-access status is known for 87%."
+        "studies; open-access status is known for 86%."
     },
     "Priority-setting for funders": {
       title: "Research funding",
@@ -1514,34 +1514,50 @@ if (typeof document !== "undefined") {
   };
   const PLACEHOLDER_PCT = "XX%";
   // Review counts from the web data's review_label (an automated title-and-abstract
-  // screen); the fallback is the 2026-10-14 reconciled export, used only if the
+  // screen); the fallback is the HEE v3 data (30 Nov 2026), used only if the
   // field is missing. withEval = reviews that also report their own evaluation
   // (they keep its type and count as full economic evaluations).
+  // standaloneSystematic / standaloneOther: reviews that report no evaluation of their
+  // own (the manuscript's 10,088 "standalone reviews": 4,649 systematic, 5,439 other).
   function reviewCounts() {
-    if (!db || !db.codeOf.review_label) return { systematic: 1856, other: 796, withEval: 667 };
+    if (!db || !db.codeOf.review_label) {
+      return { systematic: 4680, other: 5543, withEval: 135, standaloneSystematic: 4649, standaloneOther: 5439 };
+    }
     const systematic = countLevel("review_label", "Systematic review");
     const other = countLevel("review_label", "Other review");
-    return { systematic, other, withEval: systematic + other - countLevel("econ_eval_type", "Review (no evaluation type)") };
+    const code = (col, label) => db.codeOf[col] ? db.codeOf[col].get(label) : db.levels[col].indexOf(label);
+    const sysCode = code("review_label", "Systematic review");
+    const otherCode = code("review_label", "Other review");
+    const noTypeCode = code("econ_eval_type", "Review (no evaluation type)");
+    let standaloneSystematic = 0, standaloneOther = 0;
+    db.studies.econ_eval_type.forEach((v, s) => {
+      if (v !== noTypeCode) return;
+      const r = db.studies.review_label[s];
+      if (r === sysCode) standaloneSystematic++;
+      else if (r === otherCode) standaloneOther++;
+    });
+    return { systematic, other, standaloneSystematic, standaloneOther,
+      withEval: systematic + other - countLevel("econ_eval_type", "Review (no evaluation type)") };
   }
   // paragraphs is a getter: it is read when the help opens, after the data
   // has loaded (db is still null while this block runs).
   const REVIEW_HELP = {
     title: "How are reviews counted?",
     get paragraphs() {
-      const reviewOnly = (db && db.dict.meta.review_only) || 1985;
+      const reviewOnly = (db && db.dict.meta.review_only) || 10088;
       const rc = reviewCounts();
       return [
       "Reviews bring together the results of earlier studies. A systematic review searches for and appraises " +
       "studies using set, reported methods; other reviews (narrative, scoping or rapid reviews, or reviews that " +
       "do not describe themselves as systematic) are counted separately.",
-      "These counts come from an automated screen of each study's title and abstract, so they are provisional. " +
-      "The selection diagram uses the same classification: " + fmtNum(rc.systematic) + " systematic and " +
-      fmtNum(rc.other) + " non-systematic reviews.",
-      "Charts of evaluation type (cost-benefit, cost-consequence, cost-effectiveness, cost-utility) do not count " +
-      "the " + fmtNum(reviewOnly) + " reviews that report no evaluation of their own: they appear as a separate " +
-      "“Review (no evaluation type)” group, and type percentages leave them out. The other " + fmtNum(rc.withEval) +
-      " reviews also report a full economic evaluation of the authors' own: they keep its type and count as full " +
-      "economic evaluations as well as reviews."
+      "These counts come from an automated screen of each study's title and abstract, so they are provisional.",
+      "As in the paper, the Overview counts the " + fmtNum(reviewOnly) + " standalone reviews: reviews that report " +
+      "no evaluation of their own. A further " + fmtNum(rc.withEval) + " reviews also report a full economic " +
+      "evaluation of the authors' own: they keep its type and count among the full economic evaluations. The " +
+      "selection diagram shows all " + fmtNum(rc.systematic + rc.other) + " reviews (" + fmtNum(rc.systematic) +
+      " systematic and " + fmtNum(rc.other) + " non-systematic), including those " + fmtNum(rc.withEval) + ".",
+      "Charts of evaluation type (cost-benefit, cost-consequence, cost-effectiveness, cost-utility) leave the " +
+      "standalone reviews out: they appear as a separate “Review (no evaluation type)” group."
       ];
     }
   };
@@ -1675,13 +1691,15 @@ if (typeof document !== "undefined") {
     const stats = el("div", "studies-overview-stats");
     const journalsTile = tileByLabel.get("Journals");
     const rc = reviewCounts();
-    const nReviews = rc.systematic + rc.other;
+    // Standalone reviews (no evaluation of their own), as the manuscript's 10,088.
+    const nReviews = rc.standaloneSystematic + rc.standaloneOther;
     for (const [label, valueText, note, help] of [
       ["Journals", journalsTile ? journalsTile.value : "—",
         "Publishing the studies, among those with journal details available"],
       ["Reviews", fmtNum(nReviews),
-        fmtNum(rc.systematic) + " systematic · " + fmtNum(rc.other) +
-        " other reviews of earlier studies", REVIEW_HELP]
+        fmtNum(rc.standaloneSystematic) + " systematic · " + fmtNum(rc.standaloneOther) +
+        " other reviews of earlier studies (" + fmtPct(100 * nReviews / Math.max(1, db.nStudies)) + " of all studies)",
+        REVIEW_HELP]
     ]) {
       const stat = el("div", "studies-overview-stat");
       const statLabel = el("div", "studies-overview-label");
@@ -1748,11 +1766,8 @@ if (typeof document !== "undefined") {
         countLevel("geo_scope", "Multi-country") + countLevel("geo_scope", "Region/global"), "geo-scope-other"],
       ["No country stated", countLevel("geo_scope", "No country stated"), "geo-scope-none"]
     ];
-    // Shown shares in tenths of a percent, by largest remainder so they total exactly 100.0%.
-    const tenths = scopes.map(([, n]) => 1000 * n / total);
-    const shown = tenths.map(Math.floor);
-    const order = tenths.map((x, i) => i).sort((a, b) => (tenths[b] - shown[b]) - (tenths[a] - shown[a]));
-    for (const i of order.slice(0, 1000 - shown.reduce((a, b) => a + b, 0))) shown[i] += 1;
+    // Shown shares in tenths of a percent, each rounded on its own as in the manuscript.
+    const shown = scopes.map(([, n]) => Math.round(1000 * n / total));
     const bar = el("div", "geo-scope-bar");
     const legend = el("div", "geo-scope-legend");
     scopes.forEach(([label, n, cls], i) => {
@@ -1894,14 +1909,13 @@ if (typeof document !== "undefined") {
   }
 
   // The web data flags QALY use only. DALY and other-outcome counts are from the
-  // v2 team export (hee_outcomes_long.csv `family`, included studies,
-  // 2026-10-11): studies with at least one outcome in the DALYs family, and with
+  // HEE v3 share (hee_outcomes_long.csv `family`, included studies,
+  // 2026-11-30): studies with at least one outcome in the DALYs family, and with
   // at least one outcome in any family other than QALYs or DALYs. Update with
   // the export; if the study count changes, those two rows show "XX%".
-  const OUTCOME_STUDIES = 41610;
-  const DALY_STUDIES = 1434;
-  const DALY_EVALUATIONS = 1373;
-  const OTHER_OUTCOME_STUDIES = 36288;
+  const OUTCOME_STUDIES = 59898;
+  const DALY_STUDIES = 1606;
+  const OTHER_OUTCOME_STUDIES = 40835;
 
   function outcomeMetricsCard() {
     const n = Math.max(1, db.nStudies);
@@ -1936,21 +1950,13 @@ if (typeof document !== "undefined") {
       });
   }
 
-  // Overview tile: shares of economic evaluations (as in the Model-based tile)
-  // reporting QALYs and DALYs. QALYs from the web data; DALYs from the export
-  // count above, shown as "XX%" if the study count changes.
+  // Overview tile: shares of all publications reporting QALYs and DALYs, as the
+  // manuscript (31.5% and 2.7% of 59,898). QALYs from the web data; DALYs from the
+  // export count above, shown as "XX%" if the study count changes.
   function outcomeMeasureCard() {
-    const ee = isEvaluation();
-    const q = db.codeOf.qaly_label ? db.codeOf.qaly_label.get("Uses QALY")
-      : db.levels.qaly_label.indexOf("Uses QALY");
-    let n = 0, k = 0;
-    db.studies.qaly_label.forEach((v, s) => {
-      if (!ee[s]) return;
-      n++;
-      if (v === q) k++;
-    });
-    const qalyPct = n ? 100 * k / n : null;
-    const dalyPct = n && db.nStudies === OUTCOME_STUDIES ? 100 * DALY_EVALUATIONS / n : null;
+    const n = Math.max(1, db.nStudies);
+    const qalyPct = 100 * countLevel("qaly_label", "Uses QALY") / n;
+    const dalyPct = db.nStudies === OUTCOME_STUDIES ? 100 * DALY_STUDIES / n : null;
 
     const box = el("div", "value-box measure-overview-card");
     const title = el("div", "value-box-title");
@@ -1959,14 +1965,14 @@ if (typeof document !== "undefined") {
     for (const [label, pct] of [["QALYs", qalyPct], ["DALYs", dalyPct]]) {
       const item = el("div", "measure-overview-item");
       const value = el("span", "value-box-value");
-      placeholderize(value, fmtPctWhole(pct));
+      placeholderize(value, fmtPct(pct));
       const name = el("span", "measure-overview-label");
       name.textContent = label;
       item.append(value, name);
       values.appendChild(item);
     }
     const sub = el("div", "value-box-sub");
-    sub.textContent = "Of economic evaluations. A study may report both.";
+    sub.textContent = "Of all studies. A study may report both.";
     sub.appendChild(cardHelpButton({
       title: "What are QALYs and DALYs?",
       paragraphs: [
@@ -1976,16 +1982,16 @@ if (typeof document !== "undefined") {
         "Both combine length and quality of life in one number, so gains can be compared across diseases. " +
         "Cost-utility analyses use one or the other. QALYs dominate overall; DALYs are more common in " +
         "studies of lower-income settings.",
-        "Shares are of economic evaluations: reviews that report no evaluation of their own are left out."
+        "As in the paper, shares are of all studies, including reviews."
       ]
     }));
     box.append(title, values, sub);
     return box;
   }
 
-  // Overview card: the four full-evaluation types, as shares of studies with a type
-  // (reviews reporting no evaluation of their own are left out). Shown in place of
-  // outcomeMetricsCard. Shares are rounded so they total exactly 100%.
+  // Overview card: the four full-evaluation types plus "other or unclear", as shares of studies
+  // with a type (reviews reporting no evaluation of their own are left out). Shown in place of
+  // outcomeMetricsCard. Shares are rounded separately, as in the manuscript.
   const EVAL_TYPES = [
     ["Cost-utility", "Cost-utility (CUA)", "Health gains measured in quality-adjusted or disability-adjusted life " +
       "years (QALYs or DALYs). Cost-effectiveness studies that report a QALY or DALY are classed here."],
@@ -1997,16 +2003,21 @@ if (typeof document !== "undefined") {
       "in the same unit."]
   ];
 
+  // Other or unclear types (as the manuscript's "other"): counted in the base and shown as a last row.
+  const OTHER_EVAL_TYPES = ["Cost-minimisation", "Budget impact", "Cost of illness", "Unclear", "None"];
+
   function evalTypesCard() {
-    const counts = EVAL_TYPES.map(([level]) => countLevel("econ_eval_type", level));
+    const counts = EVAL_TYPES.map(([level]) => countLevel("econ_eval_type", level))
+      .concat([OTHER_EVAL_TYPES.reduce((n, level) => n + countLevel("econ_eval_type", level), 0)]);
     const typed = Math.max(1, counts.reduce((a, b) => a + b, 0));
-    const tenths = counts.map(n => 1000 * n / typed);
-    const shown = tenths.map(Math.floor);
-    const order = tenths.map((x, i) => i).sort((a, b) => (tenths[b] - shown[b]) - (tenths[a] - shown[a]));
-    for (const i of order.slice(0, 1000 - shown.reduce((a, b) => a + b, 0))) shown[i] += 1;
+    // Each share rounded on its own to one decimal, as the manuscript (they may total 99.9–100.1%).
+    const shown = counts.map(n => Math.round(1000 * n / typed));
     const rows = EVAL_TYPES.map(([, label, text], i) => [label, shown[i] / 10, {
       title: "What is a " + label.replace(/ \(.*/, "").toLowerCase() + " analysis?", paragraphs: [text] }]);
     rows.sort((a, b) => b[1] - a[1]);
+    rows.push(["Other or unclear", shown[EVAL_TYPES.length] / 10, {
+      title: "What is in “Other or unclear”?", paragraphs: ["Cost-minimisation, budget impact and cost-of-illness " +
+        "studies, and studies whose evaluation type could not be determined from the abstract."] }]);
     const reviews = countLevel("econ_eval_type", "Review (no evaluation type)");
     return barRowsCard("eval-types-card", "Types of economic evaluation", rows,
       "Share of the " + fmtNum(typed) + " studies with an evaluation type, including " + fmtNum(reviewCounts().withEval) +
@@ -2014,7 +2025,8 @@ if (typeof document !== "undefined") {
       " reviews that report no evaluation of their own are left out.", {
         title: "How are the types counted?",
         paragraphs: [
-          "Each study has one evaluation type, so the four bars add up to 100%.",
+          "Each study has one evaluation type, so the bars add up to 100% (shares are rounded separately, as in " +
+          "the paper, so the shown figures may not add up to exactly 100%).",
           "Cost-effectiveness studies that report a QALY or DALY are classed as cost-utility. Reviews that report no " +
           "evaluation of their own have no type and are left out; reviews that also report the authors' own " +
           "evaluation keep its type."
@@ -2022,32 +2034,34 @@ if (typeof document !== "undefined") {
       });
   }
 
-  // The web data has no funder field. Counts are from the v2 team export
-  // (hee_analysis_master_v2.csv `funders`, 2026-10-11): included studies naming at
-  // least one funder ("None"/"self-funded" entries dropped), and how many name
-  // a funder of each type. Types follow OECD Frascati sectors: university
-  // hospitals sit with universities; other public hospitals and health services
-  // with government. A study can name funders of several types, so the shares
-  // overlap. Update with the export.
-  const FUNDER_STUDIES = 11150;
-  const FUNDER_TYPE_COUNTS = [
-    ["Government and multilateral", 6895],
-    ["Academic and non-profit", 3506],
-    ["Private companies", 2652],
-    ["Unclassified", 292]
+  // The three funders the manuscript names, as shares of studies with a funder
+  // recorded (HEE v3 master `funders`, 2026-11-30; recorded = scripts/funder_rule_v3.py).
+  // A study counts for a funder if its `funders` field names it (case-insensitive):
+  // NIHR = "National Institute for Health (and Care) Research", "NIHR",
+  // "Health Technology Assessment Programme" or "HTA Programme"; NIH = "National
+  // Institutes of Health"; NSFC = "National Natural Science Foundation of China" or "NSFC".
+  // As the manuscript, funders are not coded by type. Update with the export.
+  const FUNDER_STUDIES = 15154;
+  const TOP_FUNDER_COUNTS = [
+    ["NIHR (UK), incl. HTA Programme", 1755],
+    ["NSFC (China)", 665],
+    ["NIH (US)", 652]
   ];
 
   function fundersCard() {
     return barRowsCard("funding-overview-card", "Who funds the evidence?",
-      FUNDER_TYPE_COUNTS.map(([label, n]) => [label, 100 * n / FUNDER_STUDIES]),
-      "Among " + fmtNum(FUNDER_STUDIES) + " studies with a funder identified in Crossref metadata (" +
-      fmtPctWhole(100 * FUNDER_STUDIES / Math.max(1, db.nStudies)) + " of all studies). Categories may overlap.", {
-        title: "Why do the percentages add up to more than 100%?",
+      TOP_FUNDER_COUNTS.map(([label, n]) => [label, 100 * n / FUNDER_STUDIES]),
+      "The most often named funders, among " + fmtNum(FUNDER_STUDIES) + " studies with a funder recorded in Crossref metadata (" +
+      fmtPctWhole(100 * FUNDER_STUDIES / Math.max(1, db.nStudies)) + " of all studies).", {
+        title: "How are funders counted?",
         paragraphs: [
-          "Each bar is the share of the " + fmtNum(FUNDER_STUDIES) + " studies with at least one identified funder of that type. " +
-          "Funders come from Crossref metadata; studies with none identified may still acknowledge funding in their full text, which this map did not screen.",
-          "Many studies have more than one funder, for example a government grant and a company, so they count in more than one bar. " +
-          "The bars therefore add up to more than 100%."
+          "Each bar is the share of the " + fmtNum(FUNDER_STUDIES) + " studies with a funder recorded that name that funder: " +
+          "the UK National Institute for Health and Care Research (NIHR, including its Health Technology Assessment " +
+          "Programme), the National Natural Science Foundation of China (NSFC) and the US National Institutes of Health (NIH). " +
+          "Funders come from Crossref metadata: about three studies in four have none recorded, though they may still " +
+          "acknowledge funding in their full text, which this map did not screen.",
+          "As in the paper, funders are not grouped by type (government, non-profit or industry). A study may name " +
+          "several funders. The Research funding section shows the top funders in more detail."
         ]
       });
   }

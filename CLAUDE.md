@@ -8,9 +8,10 @@ design work without noticing.
 
 **Working on the Wellcome priority themes page?** Read README "Read first: Wellcome priority themes
 page" before anything else, then "Start here" in
-`exports/wellcome_themes_standalone_2026-11-25_v3/wellcome_dashboard_v3_report.md`. The **final** page is
-v3.9 (`wellcome_priority_themes-v3.9-final.html`, agreed 30 Nov 2026), built with
-`scripts/build_wellcome_analysis_gbd_v14.py` and `export_wellcome_standalone_v3.py`. Its design and wording
+`exports/wellcome_themes_standalone_2026-11-25_v3/wellcome_dashboard_v3_report.md`. The **final** design is
+v3.9 (agreed 30 Nov 2026, builder `scripts/build_wellcome_analysis_gbd_v14.py`, now in `Archive/`). The current
+page is **v3.13** (`wellcome_priority_themes-v3.13.html`): the same design and wording on the HEE v3 data, built
+with `scripts/build_wellcome_analysis_gbd_v16.py` and `export_wellcome_standalone_v3.py`. Its design and wording
 are final, and a copy is the last Thematic analysis section on the live map
 (`docs/figures/wellcome_priority_themes.html`, `WELLCOME_FINAL_SECTION` in `docs/app.js`). v3.10 (v15
 builder, banner link removed) is superseded. Its scope decisions are settled and must not be reverted:

@@ -27,10 +27,14 @@ Overview cards' links) by editing an old copy of `docs/app.js`. To guard against
 
 ## Read first: Wellcome priority themes page (standalone export)
 
-**Final version: v3.9 (agreed by the owner on 30 Nov 2026). Design, wording and scope are final.**
-`exports/wellcome_themes_standalone_2026-11-25_v3/wellcome_priority_themes-v3.9-final.html` is the only page in that
-folder; every other version (v2, v3–v3.8 and v3.10) is in its `Archive/` subfolder. v3.10 only removed the
-"About the thematic mapping" link from the top banner; the final version keeps that link, so v3.10 is superseded.
+**Final design: v3.9 (agreed by the owner on 30 Nov 2026). Design, wording and scope are final.**
+**Current page: v3.13**, the v3.9 design and wording rebuilt on the HEE v3 data (59,898 publications) with
+`scripts/build_wellcome_analysis_gbd_v16.py` (v14 with v3 inputs only; data from
+`build_wellcome_analysis_gbd_v6_v3data.py` and the funder rule in `scripts/funder_rule_v3.py`).
+`exports/wellcome_themes_standalone_2026-11-25_v3/wellcome_priority_themes-v3.13.html` is the only page in that
+folder; every other version (v2, v3–v3.10, v3.9-final on v2.1 data, and v3.11–v3.12, same-day v3 builds superseded by
+funder-rule fixes) is in its `Archive/` subfolder. v3.10 only removed the "About the thematic mapping" link from the
+top banner; the final design keeps that link, so v3.10 is superseded.
 It follows `wellcome_dashboard_v3_spec.md` in the same folder. The full record of what was decided and why is in
 `wellcome_dashboard_v3_report.md` in that folder. Read its "Start here" section before changing anything.
 
@@ -44,13 +48,13 @@ Climate & Health) and the Overview's Wellcome card stay hidden; do not unhide th
 **Rebuild (never edit the HTML by hand):**
 
 ```
-python scripts/build_wellcome_analysis_gbd_v14.py
-python scripts/export_wellcome_standalone_v3.py --build exports/wellcome_themes_v14_build --out <new file name>
+python scripts/build_wellcome_analysis_gbd_v16.py
+python scripts/export_wellcome_standalone_v3.py --build exports/wellcome_themes_v16_build --out <new file name>
 ```
 
-The export refuses to overwrite an existing file. Only change the page if the owner asks: copy the **v14** builder
-(not v15) to `_v16.py`, change the copy, export to a new file name, archive the previous page, and replace
-`docs/figures/wellcome_priority_themes.html` with the new export (then bump `BUILD`). Each earlier page has its own builder (v3.1 → v7, v3.2 → v8, v3.3 → v9, v3.4 → v10, v3.5 → v11, v3.6 → v12, v3.8 → v13 (v3.7 was an intermediate draft), v3.9 → v14 (final), v3.10 → v15 (superseded);
+The export refuses to overwrite an existing file. Only change the page if the owner asks: copy the **v16** builder
+(not v15) to `_v17.py`, change the copy, export to a new file name, archive the previous page, and replace
+`docs/figures/wellcome_priority_themes.html` with the new export (then bump `BUILD`). Each earlier page has its own builder (v3.1 → v7, v3.2 → v8, v3.3 → v9, v3.4 → v10, v3.5 → v11, v3.6 → v12, v3.8 → v13 (v3.7 was an intermediate draft), v3.9 → v14 (final design, v2.1 data), v3.10 → v15 (superseded), v3.11–v3.13 → v16 (v3 data);
 v7 was edited after building v3, so v3 itself cannot be rebuilt exactly).
 
 **Decisions already made. Do not undo them without agreement:**
@@ -155,6 +159,22 @@ v2 page: `Archive/wellcome_priority_themes-v2.html` (renamed from `wellcome_prio
 
 Newest first; add a line here when you push something colleagues should know about.
 
+- **30 Nov 2026: site moved to HEE dataset v3 (59,898 publications).** Every site figure, data file and caption
+  was rebuilt from the v3 share (`data/`, gitignored) and now matches the manuscript's v3 numbers and analysis
+  rules. Plan and findings: `methods/data_update_v3_plan.md`; driver `scripts/rebuild_v3_v2.py` (`--list` maps
+  each step to its v3 script). Method changes: income at publication = the World Bank classification published
+  in July of the publication year, with no gap-filling; country-level burden and population comparisons use each
+  country's current income group (154 countries with at least 1 million people, a current group and GBD DALYs);
+  the theme-rank figure is the manuscript's Figure 4; the Overview region cards rank GBD causes, not research
+  topics; evaluation-type charts and the Overview card show an "Other or unclear" type; the selection flow follows
+  the manuscript's Figure 1. The funder rule is in `scripts/funder_rule_v3.py` (15,154 publications with a funder).
+  The Wellcome priority themes page is v3.13 (same design and wording, v3 data). The intervention circles figure
+  stays the site's figure (an R step had replaced it with the old topic map; `install_reconciled_figures_v2.py`
+  now leaves it alone). Overview cards follow the manuscript: shares rounded each on its own (cost-consequence
+  19.3%); Reviews = the 10,088 standalone reviews (4,649 systematic, 5,439 other; 16.8%); QALY/DALY shares of all
+  studies (31.5% / 2.7%); the funder card shows the paper's three named funders (NIHR incl. HTA 11.6%, NSFC 4.4%,
+  NIH 4.3% of 15,154 funded) instead of keyword-coded funder types, which the paper does not use.
+
 - **30 Nov 2026: Wellcome priority themes is final (v3.9) and on the live map.** The owner chose v3.9 (builder
   v14) as the final design and wording; v3.10 is superseded and archived. The page is now the last Thematic
   analysis section ("Wellcome priority themes"), shown in a frame from `docs/figures/wellcome_priority_themes.html`.
@@ -225,11 +245,11 @@ Newest first; add a line here when you push something colleagues should know abo
   [scripts/README.md](scripts/README.md); superseded scripts are in `scripts/archive/`, older exports
   in `archive/exports/`.
 
-**Current data: the HEE v2.1 master, 41,610 included full economic evaluations** (2010–2026). That
-is the dataset team's v2 (41,657) without 44 linked publications, 2 trial registrations without
-results and 1 retracted paper (`docs/data/dict.json`, `meta.publication_reconciliation`). Diseases
-are coded to GBD 2023 causes (`docs/data/disease_gbd.json`). The interim manuscript uses the same
-41,610.
+**Current data: HEE dataset v3, 59,898 included publications** (2010–2026; `hee_analysis_master.csv`,
+eligible and not duplicate): 49,810 economic evaluations and 10,088 reviews with no evaluation of their own
+(4,680 systematic and 5,543 non-systematic reviews in all, 135 of them also reporting an evaluation). Diseases
+are coded to GBD 2023 causes (`docs/data/disease_gbd.json`). The manuscript uses the same 59,898. The earlier
+v2.1 data (41,610) is kept in `data/raw/` so the old site can still be rebuilt.
 
 | Folder | What it holds | Published? |
 |---|---|---|
@@ -240,7 +260,7 @@ are coded to GBD 2023 causes (`docs/data/disease_gbd.json`). The interim manuscr
 | `output/` | figures written by the country concentration scripts | no |
 | `archive/` | superseded outputs and the earlier site builds `site_builds/v1`–`v3`; see [archive/README.md](archive/README.md) | no |
 | `tests/` | tests for the denominator audit, review screening and Wellcome analysis | no |
-| `data/raw/` | raw inputs (master dataset and lookups); git-ignored, ask the team for a copy | no |
+| `data/` | the HEE v3 share (master, geo, GBD, outcomes, affiliation, topic files) and World Bank / GBD / IHME lookups; `data/raw/` holds the v2.1 inputs; all git-ignored, ask the team for a copy | no |
 
 After changing `docs/app.js` or any file in `docs/data/`, update `BUILD` at the top of `app.js` and
 the matching `?v=` in `docs/index.html`, so browsers fetch the new files instead of cached copies.
