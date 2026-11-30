@@ -1,7 +1,7 @@
 // Cache-busting build token. Locally the literal "2026-10-08" is a harmless
 // query string; at publish time webapp/publish-stamp.mjs rewrites every
 // occurrence in index.html and app.js to the bundle build value.
-const BUILD = "2026-11-30-data-v3c";
+const BUILD = "2026-11-30-data-v3d";
 
 const CODED_COLS = ["econ_eval_type", "design_basis", "model_label", "qaly_label",
   "oa_label", "geo_scope", "era", "topic_domain"];
@@ -1200,6 +1200,27 @@ if (typeof document !== "undefined") {
     { file: "fig_map_authorship_v2.svg", to: "Authorship & access", after: "fig_collab_chord_v2.svg" },
     { file: "fig_map_model.webp", to: "Methods & metrics", after: "paper02.webp" }
   ];
+  // Extra tabs in the figure pop-up, kept here (not figure_copy.json, which builders rewrite).
+  // The first view is the figure as published; the rest set their own title and copy.
+  const FIGURE_VIEWS = {
+    "fig_intervention_map.webp": [
+      { label: "Circles by intervention type", file: "fig_intervention_map.webp" },
+      {
+        label: "On the research topic map",
+        file: "fig_intervention_map_reconciled.webp",
+        title: "Where each type of intervention sits on the research topic map",
+        summary: "Each dot is one of the 59,898 studies, placed by the meaning of its title and abstract, so studies " +
+          "on similar topics sit close together. Left: dots coloured by the study's main type of intervention. " +
+          "Right: coloured by the share of that intervention type's studies set in low- and middle-income countries.",
+        caption: "Positions come from the topic model behind the research topics (sentence embeddings of each title " +
+          "and abstract, reduced to two dimensions with UMAP and grouped into 105 topics with HDBSCAN); they are for " +
+          "display, and distances are not exact. Base: all 59,898 studies; grey dots are studies outside any topic or " +
+          "without an intervention class. Low- and middle-income shares are among 36,323 single-country studies with " +
+          "an income group at publication (the World Bank classification published in July of the publication year), " +
+          "by primary intervention class (scripts/build_remaining_figures_reconciled_v3.R)."
+      }
+    ]
+  };
   const SECTION_GROUPS = {
     "Topics & diseases": [
       {
@@ -3815,7 +3836,8 @@ if (typeof document !== "undefined") {
     GALLERY.push({ ...WELLCOME_FINAL_SECTION, figs: WELLCOME_FINAL_SECTION.figs.slice() });
     for (const sec of GALLERY) {
       sec.figs = sec.figs.map(figure => ({ ...figure, ...figureCopy[figure.file],
-        ...(FIGURE_UPDATES[figure.file] ? { caption: FIGURE_UPDATES[figure.file].caption } : {}) }));
+        ...(FIGURE_UPDATES[figure.file] ? { caption: FIGURE_UPDATES[figure.file].caption } : {}),
+        ...(FIGURE_VIEWS[figure.file] ? { views: FIGURE_VIEWS[figure.file] } : {}) }));
       const groups = SECTION_GROUPS[sec.title];
       if (groups) sec.groups = groups.map(group => ({ ...group,
         figs: group.files.map(file => sec.figs.find(f => f.file === file)).filter(Boolean)

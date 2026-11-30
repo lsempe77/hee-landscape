@@ -36,6 +36,18 @@ if "--docs" in sys.argv:
 # appear in it verbatim.
 FEATURES = [
     {
+        "name": "Intervention circles figure has a second tab: the v3 research topic map",
+        "added": "30 Nov 2026",
+        "needs": {
+            "app.js": [
+                "const FIGURE_VIEWS = {",
+                '"fig_intervention_map.webp": [',
+                'file: "fig_intervention_map_reconciled.webp"',
+                "...(FIGURE_VIEWS[figure.file] ? { views: FIGURE_VIEWS[figure.file] } : {})",
+            ],
+        },
+    },
+    {
         "name": "Wellcome priority themes (final v3.9 page) is the last Thematic analysis section",
         "added": "30 Nov 2026",
         "needs": {

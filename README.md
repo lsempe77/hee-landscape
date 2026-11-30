@@ -159,6 +159,11 @@ v2 page: `Archive/wellcome_priority_themes-v2.html` (renamed from `wellcome_prio
 
 Newest first; add a line here when you push something colleagues should know about.
 
+- **30 Nov 2026: topic map tab on the intervention circles figure.** The circles stay the default; a second tab
+  ("On the research topic map") shows `fig_intervention_map_reconciled.webp`, the v3 topic-model map of all
+  59,898 studies coloured by intervention type. Added via `FIGURE_VIEWS` in `docs/app.js` (protected in
+  `check_site_features.py`).
+
 - **30 Nov 2026: site moved to HEE dataset v3 (59,898 publications).** Every site figure, data file and caption
   was rebuilt from the v3 share (`data/`, gitignored) and now matches the manuscript's v3 numbers and analysis
   rules. Plan and findings: `methods/data_update_v3_plan.md`; driver `scripts/rebuild_v3_v2.py` (`--list` maps
