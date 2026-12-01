@@ -1,167 +1,167 @@
 {
  "source": "HEE dataset v3 share (30 Nov 2026): gbd_by_record.csv (GBD 2023 level-3 causes) + hee_geo_long.csv",
- "n_included": 49810,
+ "n_included": 46285,
  "unit": "economic evaluations with a GBD cause (reviews with no evaluation of their own left out)",
  "regions": {
   "AFR": {
-   "n": 1787,
-   "n_coded": 1627,
+   "n": 1702,
+   "n_coded": 1565,
    "top": [
     {
      "disease": "HIV/AIDS",
      "gbd_cause": "HIV/AIDS",
      "category": "Communicable",
-     "n": 439,
-     "share": 0.2698217578365089
+     "n": 417,
+     "share": 0.26645367412140575
     },
     {
      "disease": "Tuberculosis",
      "gbd_cause": "Tuberculosis",
      "category": "Communicable",
-     "n": 191,
-     "share": 0.1173939766441303
+     "n": 185,
+     "share": 0.1182108626198083
     },
     {
      "disease": "Malaria",
      "gbd_cause": "Malaria",
      "category": "Communicable",
-     "n": 161,
-     "share": 0.09895513214505225
+     "n": 155,
+     "share": 0.09904153354632587
     }
    ]
   },
   "AMR": {
-   "n": 12323,
-   "n_coded": 10316,
+   "n": 11727,
+   "n_coded": 9870,
    "top": [
     {
      "disease": "Diabetes",
      "gbd_cause": "Diabetes mellitus",
      "category": "Non-communicable",
-     "n": 611,
-     "share": 0.05922838309422257
+     "n": 570,
+     "share": 0.057750759878419454
     },
     {
      "disease": "Breast cancer",
      "gbd_cause": "Breast cancer",
      "category": "Non-communicable",
-     "n": 401,
-     "share": 0.03887165568049632
+     "n": 383,
+     "share": 0.03880445795339412
     },
     {
      "disease": "Lower resp. infections",
      "gbd_cause": "Lower respiratory infections",
      "category": "Communicable",
-     "n": 393,
-     "share": 0.038096161302830556
+     "n": 377,
+     "share": 0.038196555217831815
     }
    ]
   },
   "EMR": {
-   "n": 824,
-   "n_coded": 717,
+   "n": 770,
+   "n_coded": 680,
    "top": [
     {
      "disease": "Diabetes",
      "gbd_cause": "Diabetes mellitus",
      "category": "Non-communicable",
-     "n": 63,
-     "share": 0.08786610878661087
+     "n": 57,
+     "share": 0.0838235294117647
     },
     {
      "disease": "Chronic liver disease",
      "gbd_cause": "Cirrhosis and other chronic liver diseases",
      "category": "Non-communicable",
      "n": 41,
-     "share": 0.05718270571827057
+     "share": 0.060294117647058824
     },
     {
      "disease": "Breast cancer",
      "gbd_cause": "Breast cancer",
      "category": "Non-communicable",
      "n": 26,
-     "share": 0.03626220362622036
+     "share": 0.03823529411764706
     }
    ]
   },
   "EUR": {
-   "n": 11803,
-   "n_coded": 10167,
+   "n": 11168,
+   "n_coded": 9664,
    "top": [
     {
      "disease": "Diabetes",
      "gbd_cause": "Diabetes mellitus",
      "category": "Non-communicable",
-     "n": 660,
-     "share": 0.06491590439657716
+     "n": 630,
+     "share": 0.06519039735099338
     },
     {
      "disease": "Lower resp. infections",
      "gbd_cause": "Lower respiratory infections",
      "category": "Communicable",
-     "n": 361,
-     "share": 0.03550703255630963
+     "n": 338,
+     "share": 0.034975165562913905
     },
     {
      "disease": "Ischaemic heart disease",
      "gbd_cause": "Ischemic heart disease",
      "category": "Non-communicable",
-     "n": 351,
-     "share": 0.03452345824727058
+     "n": 334,
+     "share": 0.0345612582781457
     }
    ]
   },
   "SEAR": {
-   "n": 1399,
-   "n_coded": 1209,
+   "n": 1326,
+   "n_coded": 1158,
    "top": [
     {
      "disease": "Tuberculosis",
      "gbd_cause": "Tuberculosis",
      "category": "Communicable",
-     "n": 98,
-     "share": 0.08105872622001654
+     "n": 96,
+     "share": 0.08290155440414508
     },
     {
      "disease": "Diabetes",
      "gbd_cause": "Diabetes mellitus",
      "category": "Non-communicable",
-     "n": 96,
-     "share": 0.0794044665012407
+     "n": 90,
+     "share": 0.07772020725388601
     },
     {
      "disease": "HIV/AIDS",
      "gbd_cause": "HIV/AIDS",
      "category": "Communicable",
-     "n": 59,
-     "share": 0.04880066170388751
+     "n": 58,
+     "share": 0.05008635578583765
     }
    ]
   },
   "WPR": {
-   "n": 7594,
-   "n_coded": 6510,
+   "n": 7351,
+   "n_coded": 6309,
    "top": [
     {
      "disease": "Lung cancer",
      "gbd_cause": "Tracheal, bronchus, and lung cancer",
      "category": "Non-communicable",
-     "n": 397,
-     "share": 0.06098310291858679
+     "n": 391,
+     "share": 0.06197495641147567
     },
     {
      "disease": "Diabetes",
      "gbd_cause": "Diabetes mellitus",
      "category": "Non-communicable",
-     "n": 378,
-     "share": 0.05806451612903226
+     "n": 367,
+     "share": 0.05817086701537486
     },
     {
      "disease": "Lower resp. infections",
      "gbd_cause": "Lower respiratory infections",
      "category": "Communicable",
-     "n": 304,
-     "share": 0.046697388632872504
+     "n": 292,
+     "share": 0.04628308765255983
     }
    ]
   }
