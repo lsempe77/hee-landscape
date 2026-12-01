@@ -11,11 +11,15 @@ data/raw/ stay untouched so the old site can still be rebuilt; the support files
 read from data/raw/. rebuild_v3_v1.py checks that a builder imports this module before it
 lets the builder write into docs/.
 """
+import os
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-DATA = ROOT / "data"          # v3 share
-RAW = DATA / "raw"            # v2.1 inputs + unchanged support files
+# HEE_BASE=v3b (1 Dec 2026): read data/v3b/, the v3 share minus the 3,525 records the sense check flags
+# (scripts/make_v3b_share.py; methods/sense_check_v3b.md). Unset = the v3 share, as before.
+BASE = os.environ.get("HEE_BASE", "v3")
+DATA = ROOT / "data" / "v3b" if BASE == "v3b" else ROOT / "data"   # v3 share
+RAW = ROOT / "data" / "raw"   # v2.1 inputs + unchanged support files
 DOCS_DATA = ROOT / "docs" / "data"
 
 # ---- v3 share ---------------------------------------------------------------------------

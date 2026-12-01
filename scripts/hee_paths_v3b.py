@@ -10,9 +10,9 @@ written by scripts/sense_check_v3.py. See methods/sense_check_v3b.md for the rul
 Builders moving to v3b should import from this module instead of hee_paths_v3.
 """
 from hee_paths_v3 import *  # noqa: F401,F403  (all other v3 paths are unchanged)
-from hee_paths_v3 import DATA, read_master as _read_v3
+from hee_paths_v3 import ROOT, read_master as _read_v3
 
-MASTER_V3B = DATA / "hee_analysis_master_v3b.csv"
+MASTER_V3B = ROOT / "data" / "hee_analysis_master_v3b.csv"
 
 
 def read_master_flagged(path=MASTER_V3B, **kw):

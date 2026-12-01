@@ -1,7 +1,7 @@
 // Cache-busting build token. Locally the literal "2026-10-08" is a harmless
 // query string; at publish time webapp/publish-stamp.mjs rewrites every
 // occurrence in index.html and app.js to the bundle build value.
-const BUILD = "2026-11-30-data-v3f";
+const BUILD = "2026-12-01-data-v3b";
 
 const CODED_COLS = ["econ_eval_type", "design_basis", "model_label", "qaly_label",
   "oa_label", "geo_scope", "era", "topic_domain"];
@@ -1206,13 +1206,13 @@ if (typeof document !== "undefined") {
   const TOPIC_MAP_FIGURE = {
         file: "fig_intervention_map_reconciled.webp",
         title: "Where each type of intervention sits on the research topic map",
-        summary: "Each dot is one of the 59,898 studies, placed by the meaning of its title and abstract, so studies " +
+        summary: "Each dot is one of the 56,373 studies, placed by the meaning of its title and abstract, so studies " +
           "on similar topics sit close together. Left: dots coloured by the study's main type of intervention. " +
           "Right: coloured by the share of that intervention type's studies set in low- and middle-income countries.",
         caption: "Positions come from the topic model behind the research topics (sentence embeddings of each title " +
           "and abstract, reduced to two dimensions with UMAP and grouped into 105 topics with HDBSCAN); they are for " +
-          "display, and distances are not exact. Base: all 59,898 studies; grey dots are studies outside any topic or " +
-          "without an intervention class. Low- and middle-income shares are among 36,323 single-country studies with " +
+          "display, and distances are not exact. Base: all 56,373 studies; grey dots are studies outside any topic or " +
+          "without an intervention class. Low- and middle-income shares are among 34,708 single-country studies with " +
           "an income group at publication (the World Bank classification published in July of the publication year), " +
           "by primary intervention class (scripts/build_remaining_figures_reconciled_v3.R)."
   };
@@ -1930,8 +1930,8 @@ if (typeof document !== "undefined") {
   // 2026-11-30): studies with at least one outcome in the DALYs family, and with
   // at least one outcome in any family other than QALYs or DALYs. Update with
   // the export; if the study count changes, those two rows show "XX%".
-  const OUTCOME_STUDIES = 59898;
-  const DALY_STUDIES = 1606;
+  const OUTCOME_STUDIES = 56373;
+  const DALY_STUDIES = 1599;
   const OTHER_OUTCOME_STUDIES = 40835;
 
   function outcomeMetricsCard() {
@@ -1968,7 +1968,7 @@ if (typeof document !== "undefined") {
   }
 
   // Overview tile: shares of all publications reporting QALYs and DALYs, as the
-  // manuscript (31.5% and 2.7% of 59,898). QALYs from the web data; DALYs from the
+  // manuscript (33.4% and 2.8% of 56,373, v3b base). QALYs from the web data; DALYs from the
   // export count above, shown as "XX%" if the study count changes.
   function outcomeMeasureCard() {
     const n = Math.max(1, db.nStudies);
@@ -2052,17 +2052,17 @@ if (typeof document !== "undefined") {
   }
 
   // The three funders the manuscript names, as shares of studies with a funder
-  // recorded (HEE v3 master `funders`, 2026-11-30; recorded = scripts/funder_rule_v3.py).
+  // recorded (HEE v3b base `funders`, 2026-12-01; recorded = scripts/funder_rule_v3.py).
   // A study counts for a funder if its `funders` field names it (case-insensitive):
   // NIHR = "National Institute for Health (and Care) Research", "NIHR",
   // "Health Technology Assessment Programme" or "HTA Programme"; NIH = "National
   // Institutes of Health"; NSFC = "National Natural Science Foundation of China" or "NSFC".
   // As the manuscript, funders are not coded by type. Update with the export.
-  const FUNDER_STUDIES = 15154;
+  const FUNDER_STUDIES = 14572;
   const TOP_FUNDER_COUNTS = [
-    ["NIHR (UK), incl. HTA Programme", 1755],
-    ["NSFC (China)", 665],
-    ["NIH (US)", 652]
+    ["NIHR (UK), incl. HTA Programme", 1716],
+    ["NSFC (China)", 643],
+    ["NIH (US)", 624]
   ];
 
   function fundersCard() {

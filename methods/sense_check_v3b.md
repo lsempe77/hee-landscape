@@ -72,10 +72,12 @@ Those files are not filtered by themselves.
 ## Status (1 Dec 2026)
 
 - [x] Rules agreed, v3b master and reader made
-- [ ] Builders (site data, figures, Wellcome page) moved to `hee_paths_v3b`, and everything rebuilt
+- [x] Builders (site data, figures, Wellcome page) rebuilt on v3b with `HEE_BASE=v3b` (1 Dec 2026): `scripts/hee_paths_v3.py`
+  and the R scripts then read `data/v3b/` (`scripts/make_v3b_share.py`: every record-level file minus the flagged records)
 - [ ] Manuscript numbers, flow diagram and a Methods sentence updated to v3b
-- [ ] Live map rebuilt on v3b. **Until then the live map and the current manuscript still use v3 (59,898).**
-  Update the map and the manuscript together so they never disagree.
+- [x] Live map rebuilt on v3b and pushed (1 Dec 2026). Selection flow with a sense-check box (`build_selection_flow_v4.py`),
+  hand-written captions updated (`scripts/update_figure_copy_v3b.py`), Wellcome page v3.14. Old vs new numbers for the
+  manuscript: `exports/data_v3_check/old_vs_new.md`.
 
 Suggested Methods sentence: "Records whose eligibility could not be confirmed at extraction, with no
 classifiable evaluation type, or of an evaluation type outside our criteria (cost-minimisation, budget

@@ -28,11 +28,12 @@ Overview cards' links) by editing an old copy of `docs/app.js`. To guard against
 ## Read first: Wellcome priority themes page (standalone export)
 
 **Final design: v3.9 (agreed by the owner on 30 Nov 2026). Design, wording and scope are final.**
-**Current page: v3.13**, the v3.9 design and wording rebuilt on the HEE v3 data (59,898 publications) with
+**Current page: v3.14** (1 Dec 2026), the v3.9 design and wording rebuilt on the HEE v3b data (56,373 publications; see
+[methods/sense_check_v3b.md](methods/sense_check_v3b.md); v3.13 on v3 data, 59,898, is archived) with
 `scripts/build_wellcome_analysis_gbd_v16.py` (v14 with v3 inputs only; data from
 `build_wellcome_analysis_gbd_v6_v3data.py` and the funder rule in `scripts/funder_rule_v3.py`).
-`exports/wellcome_themes_standalone_2026-11-25_v3/wellcome_priority_themes-v3.13.html` is the only page in that
-folder; every other version (v2, v3–v3.10, v3.9-final on v2.1 data, and v3.11–v3.12, same-day v3 builds superseded by
+`exports/wellcome_themes_standalone_2026-11-25_v3/wellcome_priority_themes-v3.14.html` is the only page in that
+folder; every other version (v2, v3–v3.10, v3.9-final on v2.1 data, v3.13 on v3 data, and v3.11–v3.12, same-day v3 builds superseded by
 funder-rule fixes) is in its `Archive/` subfolder. v3.10 only removed the "About the thematic mapping" link from the
 top banner; the final design keeps that link, so v3.10 is superseded.
 It follows `wellcome_dashboard_v3_spec.md` in the same folder. The full record of what was decided and why is in
@@ -159,6 +160,12 @@ v2 page: `Archive/wellcome_priority_themes-v2.html` (renamed from `wellcome_prio
 
 Newest first; add a line here when you push something colleagues should know about.
 
+- **1 Dec 2026: the live map is rebuilt on v3b (56,373 studies).** Every figure, card and download now leaves out the
+  3,525 records flagged by the sense check. Run builders with `HEE_BASE=v3b` (`scripts/hee_paths_v3.py` then reads
+  `data/v3b/`, made by `scripts/make_v3b_share.py`). New: the selection flow has a sense-check box
+  (`build_selection_flow_v4.py`, `fig_selection_v3b.svg`); hand-written captions carry the v3b numbers
+  (`scripts/update_figure_copy_v3b.py`); Wellcome page v3.14. The manuscript is being updated to match;
+  v3 vs v3b numbers: `exports/data_v3_check/old_vs_new.md` (v3 outputs kept in `exports/*_v3snapshot_20261201/`, local).
 - **1 Dec 2026: v3b analysis base (56,373 studies) after a sense check.** 3,525 of the 59,898 v3 records are flagged and left out of analyses, the manuscript and the map: 2,245 with an unconfirmed eligibility check, 1,189 with no usable evaluation type, 1,303 of types the paper excludes (cost-minimisation, budget impact, cost of illness); records meeting more than one rule counted once. Flagged, not deleted: `data/hee_analysis_master_v3b.csv` (made by `scripts/sense_check_v3.py`), read with `scripts/hee_paths_v3b.py`. The site and manuscript are not rebuilt yet. Details: [methods/sense_check_v3b.md](methods/sense_check_v3b.md).
 - **30 Nov 2026: research topic map is its own figure.** On Topics & diseases → "What the research covers", right
   after the intervention circles: `fig_intervention_map_reconciled.webp`, the v3 topic-model map of all 59,898
