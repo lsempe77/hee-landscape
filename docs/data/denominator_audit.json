@@ -1,31 +1,29 @@
 {
-  "master_sha256": "d06e49af8b2eab8042b9dab4a6cf434be3aa3873fe354a7937f2db952d4489fa",
-  "eligible_studies": 59898,
+  "master_sha256": "865e1e0eec478af7a8926f86333529bb2820dd14c48026fc0eecf10b823160e2",
+  "eligible_studies": 56373,
   "counts": {
     "countries_known_oa_at_least_5": 137,
-    "countries_at_least_5": 143,
+    "countries_at_least_5": 142,
     "website_burden_and_studies": 152,
     "website_with_studies": 153,
     "website_with_burden": 154,
     "website_country_list": 155,
-    "full_geography_countries": 191,
-    "full_geography_pairs": 41942,
-    "website_pairs": 41731,
-    "website_burden_pairs": 41569,
+    "full_geography_countries": 189,
+    "full_geography_pairs": 40140,
+    "website_pairs": 39948,
+    "website_burden_pairs": 39791,
     "national_gbd_country_list": 204,
-    "national_gbd_pairs": 41774,
+    "national_gbd_pairs": 39980,
     "national_gbd_countries_with_studies": 186
   },
   "national_gbd_excluded_pairs": {
-    "HKG": 162,
-    "XKX": 3,
-    "REU": 1,
-    "GUF": 1,
-    "CYM": 1
+    "HKG": 157,
+    "XKX": 2,
+    "GUF": 1
   },
   "inequality": {
     "countries": 106,
-    "pairs": 11033,
+    "pairs": 10599,
     "top_study_countries": [
       "CHN",
       "IND",
@@ -33,7 +31,7 @@
       "THA",
       "ZAF"
     ],
-    "top_study_evidence_share": 0.5563310069790628,
+    "top_study_evidence_share": 0.5613737145013681,
     "top_study_burden_share": 0.4332863899566732,
     "top_burden_countries": [
       "IND",
@@ -42,14 +40,14 @@
       "IDN",
       "PAK"
     ],
-    "top_burden_evidence_share": 0.46206834043324574,
+    "top_burden_evidence_share": 0.4661760543447495,
     "top_burden_burden_share": 0.5172795362071521,
-    "least_served_countries_crossing_half": 41,
-    "least_served_burden_share": 0.5166252199497597,
-    "least_served_evidence_share": 0.16205927671530862,
-    "least_served_pairs": 1788,
-    "interpolated_evidence_share_at_half": 0.1537059915794943,
-    "gini": 0.480746187821689
+    "least_served_countries_crossing_half": 40,
+    "least_served_burden_share": 0.5136558951195054,
+    "least_served_evidence_share": 0.15973205019341447,
+    "least_served_pairs": 1693,
+    "interpolated_evidence_share_at_half": 0.15299697547663976,
+    "gini": 0.4820643047301144
   },
   "reach_2025": {
     "Website country list": {
@@ -62,9 +60,9 @@
     }
   },
   "deficit_india": {
-    "observed": 805,
-    "expected": 7250.1064800125505,
-    "difference": -6445.1064800125505
+    "observed": 765,
+    "expected": 6940.003053866568,
+    "difference": -6175.003053866568
   },
   "country_sets": {
     "website": [

@@ -14,13 +14,14 @@
 suppressPackageStartupMessages({library(dplyr);library(tidyr);library(readr);library(ggplot2);library(scales);library(sf);library(rnaturalearth);library(jsonlite);library(patchwork)})
 args <- commandArgs(trailingOnly=TRUE)
 root <- normalizePath(if(length(args)) args[[1]] else '.',winslash='/')
-raw <- file.path(root,'data/raw'); v3 <- file.path(root,'data'); out <- file.path(root,'exports/data_v3_check/figure_refresh_v3')
+N_BASE <- if (Sys.getenv('HEE_BASE') == 'v3b') 56373L else 59898L  # v3b: sense-checked base (1 Dec 2026)
+raw <- file.path(root,'data/raw'); v3 <- file.path(root, if (Sys.getenv('HEE_BASE') == 'v3b') 'data/v3b' else 'data'); out <- file.path(root,'exports/data_v3_check/figure_refresh_v3')
 dir.create(out,recursive=TRUE,showWarnings=FALSE)
 rd <- function(file) read_csv(file.path(raw,file),col_types=cols(.default='c'),show_col_types=FALSE,na=c('','NA'))
 rd3 <- function(file) read_csv(file.path(v3,file),col_types=cols(.default='c'),show_col_types=FALSE,na=c('','NA'))
 m <- rd3('hee_analysis_master_v3_site.csv') |> filter(is_eligible=='TRUE',is_duplicate=='FALSE') |>
   mutate(year=as.integer(year),model=model_based=='TRUE',oa=as.numeric(is_oa),qaly=uses_qaly=='TRUE')
-stopifnot(nrow(m)==59898L,!anyDuplicated(m$record_id))
+stopifnot(nrow(m)==N_BASE,!anyDuplicated(m$record_id))
 geo <- rd3('hee_geo_long_v3_site.csv') |> filter(record_id %in% m$record_id,is_special=='FALSE',!is.na(iso3)) |> distinct(record_id,iso3,.keep_all=TRUE)
 countries <- as_tibble(fromJSON(file.path(root,'docs/data/countries.json'))) |> select(-income_y)
 # Country-level income: the group most of the country's studies were published under.
@@ -39,7 +40,7 @@ outcomes <- rd3('hee_outcomes_long.csv'); daly <- unique(outcomes$record_id[outc
 m <- m |> mutate(generic=qaly|record_id %in% daly)
 ext <- rd3('hee_intervention_class.csv') |> select(record_id,intervention_class)
 m <- m |> left_join(ext,by='record_id')
-stopifnot(nrow(m)==59898L)
+stopifnot(nrow(m)==N_BASE)
 groups <- c('Low income','Lower middle income','Upper middle income','High income')
 palette <- setNames(c('#D98F7A','#D6B264','#62A89B','#6D91BE'),groups)
 bg <- '#FAF9F7'; ink <- '#10243e'

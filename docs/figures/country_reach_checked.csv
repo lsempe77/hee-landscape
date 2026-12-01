@@ -1,75 +1,75 @@
 year,universe,income,countries,reached,pct
 2010,Website country list,Low income,38,15,39.473684210526315
 2010,Website country list,Lower middle income,41,16,39.02439024390244
-2010,Website country list,Upper middle income,33,19,57.57575757575758
-2010,Website country list,High income,42,34,80.95238095238095
+2010,Website country list,Upper middle income,33,18,54.54545454545455
+2010,Website country list,High income,42,33,78.57142857142857
 2010,"Natural Earth countries, no population floor",Low income,40,15,37.5
 2010,"Natural Earth countries, no population floor",Lower middle income,54,16,29.62962962962963
-2010,"Natural Earth countries, no population floor",Upper middle income,44,19,43.18181818181818
-2010,"Natural Earth countries, no population floor",High income,56,35,62.5
+2010,"Natural Earth countries, no population floor",Upper middle income,44,18,40.90909090909091
+2010,"Natural Earth countries, no population floor",High income,56,34,60.714285714285715
 2011,Website country list,Low income,34,18,52.94117647058823
 2011,Website country list,Lower middle income,40,25,62.5
-2011,Website country list,Upper middle income,39,29,74.35897435897436
+2011,Website country list,Upper middle income,39,28,71.7948717948718
 2011,Website country list,High income,41,34,82.92682926829268
 2011,"Natural Earth countries, no population floor",Low income,35,18,51.42857142857143
 2011,"Natural Earth countries, no population floor",Lower middle income,54,27,50.0
-2011,"Natural Earth countries, no population floor",Upper middle income,50,30,60.0
-2011,"Natural Earth countries, no population floor",High income,57,37,64.91228070175438
+2011,"Natural Earth countries, no population floor",Upper middle income,50,29,58.0
+2011,"Natural Earth countries, no population floor",High income,57,36,63.1578947368421
 2012,Website country list,Low income,35,20,57.142857142857146
 2012,Website country list,Lower middle income,39,28,71.7948717948718
-2012,Website country list,Upper middle income,40,33,82.5
+2012,Website country list,Upper middle income,40,32,80.0
 2012,Website country list,High income,41,35,85.36585365853658
 2012,"Natural Earth countries, no population floor",Low income,36,20,55.55555555555556
 2012,"Natural Earth countries, no population floor",Lower middle income,52,31,59.61538461538461
-2012,"Natural Earth countries, no population floor",Upper middle income,51,34,66.66666666666667
-2012,"Natural Earth countries, no population floor",High income,58,38,65.51724137931035
+2012,"Natural Earth countries, no population floor",Upper middle income,51,33,64.70588235294117
+2012,"Natural Earth countries, no population floor",High income,58,37,63.793103448275865
 2013,Website country list,Low income,35,24,68.57142857142857
 2013,Website country list,Lower middle income,37,28,75.67567567567568
-2013,Website country list,Upper middle income,38,32,84.21052631578948
+2013,Website country list,Upper middle income,38,31,81.57894736842105
 2013,Website country list,High income,45,40,88.88888888888889
 2013,"Natural Earth countries, no population floor",Low income,36,24,66.66666666666667
 2013,"Natural Earth countries, no population floor",Lower middle income,46,31,67.3913043478261
-2013,"Natural Earth countries, no population floor",Upper middle income,52,36,69.23076923076923
-2013,"Natural Earth countries, no population floor",High income,63,43,68.25396825396825
+2013,"Natural Earth countries, no population floor",Upper middle income,52,35,67.3076923076923
+2013,"Natural Earth countries, no population floor",High income,63,42,66.66666666666667
 2014,Website country list,Low income,33,25,75.75757575757575
 2014,Website country list,Lower middle income,39,29,74.35897435897436
-2014,Website country list,Upper middle income,38,32,84.21052631578948
+2014,Website country list,Upper middle income,38,31,81.57894736842105
 2014,Website country list,High income,45,41,91.11111111111111
 2014,"Natural Earth countries, no population floor",Low income,34,25,73.52941176470588
 2014,"Natural Earth countries, no population floor",Lower middle income,48,32,66.66666666666667
-2014,"Natural Earth countries, no population floor",Upper middle income,52,36,69.23076923076923
-2014,"Natural Earth countries, no population floor",High income,63,44,69.84126984126983
+2014,"Natural Earth countries, no population floor",Upper middle income,52,35,67.3076923076923
+2014,"Natural Earth countries, no population floor",High income,63,43,68.25396825396825
 2015,Website country list,Low income,30,21,70.0
 2015,Website country list,Lower middle income,40,34,85.0
-2015,Website country list,Upper middle income,37,32,86.48648648648648
+2015,Website country list,Upper middle income,37,31,83.78378378378379
 2015,Website country list,High income,48,46,95.83333333333333
 2015,"Natural Earth countries, no population floor",Low income,31,21,67.74193548387096
 2015,"Natural Earth countries, no population floor",Lower middle income,49,37,75.51020408163265
-2015,"Natural Earth countries, no population floor",Upper middle income,50,35,70.0
-2015,"Natural Earth countries, no population floor",High income,67,50,74.6268656716418
+2015,"Natural Earth countries, no population floor",Upper middle income,50,34,68.0
+2015,"Natural Earth countries, no population floor",High income,67,49,73.13432835820896
 2016,Website country list,Low income,30,24,80.0
 2016,Website country list,Lower middle income,41,36,87.8048780487805
-2016,Website country list,Upper middle income,40,34,85.0
+2016,Website country list,Upper middle income,40,33,82.5
 2016,Website country list,High income,44,43,97.72727272727273
 2016,"Natural Earth countries, no population floor",Low income,31,24,77.41935483870968
 2016,"Natural Earth countries, no population floor",Lower middle income,50,40,80.0
-2016,"Natural Earth countries, no population floor",Upper middle income,53,37,69.81132075471699
-2016,"Natural Earth countries, no population floor",High income,64,48,75.0
+2016,"Natural Earth countries, no population floor",Upper middle income,53,36,67.9245283018868
+2016,"Natural Earth countries, no population floor",High income,64,47,73.4375
 2017,Website country list,Low income,30,28,93.33333333333333
 2017,Website country list,Lower middle income,44,39,88.63636363636364
-2017,Website country list,Upper middle income,38,32,84.21052631578948
+2017,Website country list,Upper middle income,38,31,81.57894736842105
 2017,Website country list,High income,43,42,97.67441860465117
 2017,"Natural Earth countries, no population floor",Low income,31,28,90.3225806451613
 2017,"Natural Earth countries, no population floor",Lower middle income,51,42,82.3529411764706
-2017,"Natural Earth countries, no population floor",Upper middle income,53,36,67.9245283018868
-2017,"Natural Earth countries, no population floor",High income,63,48,76.19047619047619
+2017,"Natural Earth countries, no population floor",Upper middle income,53,35,66.0377358490566
+2017,"Natural Earth countries, no population floor",High income,63,47,74.60317460317461
 2018,Website country list,Low income,33,31,93.93939393939394
 2018,Website country list,Lower middle income,38,35,92.10526315789474
-2018,Website country list,Upper middle income,38,34,89.47368421052632
+2018,Website country list,Upper middle income,38,33,86.84210526315789
 2018,Website country list,High income,46,45,97.82608695652173
 2018,"Natural Earth countries, no population floor",Low income,34,31,91.17647058823529
 2018,"Natural Earth countries, no population floor",Lower middle income,45,39,86.66666666666667
-2018,"Natural Earth countries, no population floor",Upper middle income,53,39,73.58490566037736
+2018,"Natural Earth countries, no population floor",Upper middle income,53,38,71.69811320754717
 2018,"Natural Earth countries, no population floor",High income,66,51,77.27272727272727
 2019,Website country list,Low income,31,30,96.7741935483871
 2019,Website country list,Lower middle income,38,38,100.0
