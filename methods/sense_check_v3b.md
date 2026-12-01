@@ -80,7 +80,7 @@ Those files are not filtered by themselves.
 - [x] Rules agreed, v3b master and reader made
 - [x] Builders (site data, figures, Wellcome page) rebuilt on v3b with `HEE_BASE=v3b` (1 Dec 2026): `scripts/hee_paths_v3.py`
   and the R scripts then read `data/v3b/` (`scripts/make_v3b_share.py`: every record-level file minus the flagged records)
-- [ ] Manuscript numbers, flow diagram and a Methods sentence updated to v3b
+- [x] Manuscript and appendix text updated to v3b as tracked changes (see "Manuscript update" below); figures pending
 - [x] Live map rebuilt on v3b and pushed (1 Dec 2026). Selection flow with a sense-check box (`build_selection_flow_v4.py`),
   hand-written captions updated (`scripts/update_figure_copy_v3b.py`), Wellcome page v3.15. Old vs new numbers for the
   manuscript: `exports/data_v3_check/old_vs_new.md`.
@@ -88,3 +88,27 @@ Those files are not filtered by themselves.
 Suggested Methods sentence: "Records whose eligibility could not be confirmed at extraction, with no
 classifiable evaluation type, or of an evaluation type outside our criteria (cost-minimisation, budget
 impact, cost of illness) were excluded (n = 3,549)."
+
+## Manuscript update (1 Dec 2026)
+
+The owner holds two tracked-change drafts (author "Claude (HEE v3b update)"), copies of the 30 Nov files in `data/data/`
+(not in git):
+
+- `HEE_manuscript-Dec-01-2026-v3b.docx` and `Appendix-HEE-manuscript-12-01-2026-v3b.docx`.
+- Every number and percentage in the text and in the text tables (Table 1 is not yet done, see below) is on v3b
+  (56,349). Each value was first checked to reproduce the 30 Nov draft on v3 with the same code; where it did not,
+  the value carries a Word comment.
+- Added: a Methods sentence on the sense check and on funder classification; funder-type results; appendix note on
+  funder classification and Table E4 (funder types by income group).
+
+Scripts (rerun with `HEE_BASE=v3b`): `scripts/manuscript_numbers_v3b.py` (all numbers; writes
+`exports/manuscript_v3b/numbers_v3b.json`), `scripts/classify_funder_types_v4.py`, then
+`scripts/update_manuscript_v3b.py <docx skill folder> <work folder>` (rebuilds both drafts from the 30 Nov originals;
+uses `scripts/docx_track_changes_v1.py`).
+
+**Still open (owner's call):**
+- Figures 1-5 and the appendix figures are images still on v3. Redraws are in `exports/manuscript_v3b/figures/`
+  (`scripts/paper_figure1_v3b.py`, `paper_figure2_v3b.py`, `paper_figures_v3b.py`), drawn on 56,373 and to be rerun on 56,349.
+- Manuscript Table 1 cells (a Word table, editable) still show v3 numbers; a comment lists the v3b values.
+- Held for now at the owner's request: changing "16-41%" to 16-39%, the hepatitis re-check and recall/precision comments.
+

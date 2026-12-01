@@ -1,5 +1,14 @@
 # HEE evidence map: update to dataset v3 (30 November 2026)
 
+> **Superseded in part (1 Dec 2026).** Two later changes override this summary:
+> 1. **Sense check (v3b).** 3,549 oddly coded records are left out of analyses, the manuscript and the map, so the base
+>    is now **56,349 publications** (46,261 evaluations, 10,088 standalone reviews), not 59,898. See
+>    [sense_check_v3b.md](sense_check_v3b.md).
+> 2. **Funder types are back.** The note below that the funder-type split was removed is out of date: the map and the
+>    manuscript show funders by type again (SME request; `scripts/classify_funder_types_v4.py`).
+>
+> The rest of this file describes the 30 November v3 update and is kept as a record.
+
 **Live map:** <https://3ieimpact.pages.dev/hee/> · **Full working log:** `methods/data_update_v3_plan.md`
 
 ## In brief

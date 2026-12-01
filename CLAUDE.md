@@ -11,7 +11,14 @@ Since 1 Dec 2026 the analysis base is **v3b (56,349 studies)**: v3 minus 3,549 o
 not confirmed, no usable evaluation type, or a type the paper excludes), which are flagged, not deleted, and
 must not be used in analyses, the manuscript or the map. Read it with `read_master()` from
 `scripts/hee_paths_v3b.py`. The live map was rebuilt on v3b on 1 Dec 2026 (run builders with `HEE_BASE=v3b`, e.g.
-`HEE_BASE=v3b python scripts/rebuild_v3_v2.py --install`); the manuscript is being updated to match.
+`HEE_BASE=v3b python scripts/rebuild_v3_v2.py --install`). Manuscript and appendix: tracked-change drafts on v3b
+(`HEE_manuscript-Dec-01-2026-v3b.docx`, `Appendix-HEE-manuscript-12-01-2026-v3b.docx`, held by the owner; `data/` is
+not in git) made by `scripts/update_manuscript_v3b.py`; see `methods/sense_check_v3b.md` "Manuscript update".
+
+**Funder types stay.** The map and the manuscript show funders by type (government and multilateral, academic and
+non-profit, private companies; SME request, confirmed with Lucas on 1 Dec 2026). Dropping them to match an older
+draft was a mistake; do not remove them again. Classification: `scripts/classify_funder_types_v4.py`
+(`HEE_BASE=v3b`); map: Overview funder card and `FUNDER_TYPES_FIGURE` (protected in `check_site_features.py`).
 
 **Working on the Wellcome priority themes page?** Read README "Read first: Wellcome priority themes
 page" before anything else, then "Start here" in

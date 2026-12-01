@@ -1,0 +1,129 @@
+{
+ "base": "v3b",
+ "publications": 56349,
+ "all": {
+  "funded": 14570,
+  "Government and multilateral": 8831,
+  "Academic and non-profit": 4684,
+  "Private companies": 2964,
+  "Unclassified": 1289,
+  "Government and multilateral %": 60.6,
+  "Academic and non-profit %": 32.1,
+  "Private companies %": 20.3,
+  "Unclassified %": 8.8,
+  "only unclassified": 562
+ },
+ "by_income": {
+  "Low income": {
+   "funded": 244,
+   "Government and multilateral": 139,
+   "Academic and non-profit": 151,
+   "Private companies": 9,
+   "Unclassified": 31,
+   "Government and multilateral %": 57.0,
+   "Academic and non-profit %": 61.9,
+   "Private companies %": 3.7,
+   "Unclassified %": 12.7,
+   "only unclassified": 8
+  },
+  "Lower middle income": {
+   "funded": 583,
+   "Government and multilateral": 336,
+   "Academic and non-profit": 303,
+   "Private companies": 49,
+   "Unclassified": 56,
+   "Government and multilateral %": 57.6,
+   "Academic and non-profit %": 52.0,
+   "Private companies %": 8.4,
+   "Unclassified %": 9.6,
+   "only unclassified": 15
+  },
+  "Upper middle income": {
+   "funded": 1655,
+   "Government and multilateral": 1145,
+   "Academic and non-profit": 582,
+   "Private companies": 244,
+   "Unclassified": 114,
+   "Government and multilateral %": 69.2,
+   "Academic and non-profit %": 35.2,
+   "Private companies %": 14.7,
+   "Unclassified %": 6.9,
+   "only unclassified": 42
+  },
+  "High income": {
+   "funded": 7540,
+   "Government and multilateral": 4447,
+   "Academic and non-profit": 1833,
+   "Private companies": 2037,
+   "Unclassified": 628,
+   "Government and multilateral %": 59.0,
+   "Academic and non-profit %": 24.3,
+   "Private companies %": 27.0,
+   "Unclassified %": 8.3,
+   "only unclassified": 287
+  }
+ },
+ "distinct_names": 9561,
+ "top_unclassified": [
+  [
+   "funded",
+   8
+  ],
+  [
+   "Projekt DEAL",
+   4
+  ],
+  [
+   "King&apos",
+   4
+  ],
+  [
+   "ClearWay Minnesota",
+   3
+  ],
+  [
+   "Netherlands Organization for International Cooperation in Higher Education",
+   3
+  ],
+  [
+   "Hamilton Health Sciences",
+   3
+  ],
+  [
+   "Svenskt Vatten",
+   3
+  ],
+  [
+   "funding",
+   3
+  ],
+  [
+   "Office of the Director",
+   3
+  ],
+  [
+   "Capital Health",
+   3
+  ],
+  [
+   "Health~Holland",
+   3
+  ],
+  [
+   "Fundació Institució dels Centres de Recerca de Catalunya",
+   3
+  ],
+  [
+   "EAACI",
+   3
+  ],
+  [
+   "Familjen Kamprads Stiftelse",
+   2
+  ],
+  [
+   "FONDECYT",
+   2
+  ]
+ ]
+}
