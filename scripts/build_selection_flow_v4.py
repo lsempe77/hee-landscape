@@ -51,10 +51,10 @@ RECOVERED, REREAD = 3_703, 64_944
 DUP_PUBS = 677
 INCLUDED_V3 = 59_898
 # sense check, 1 Dec 2026 (scripts/sense_check_v3.py); each record counted once, under the first rule it meets
-SENSE = {"Eligibility not confirmed at extraction": 2_245, "No usable evaluation type": 45,
+SENSE = {"Eligibility not confirmed at extraction": 2_245, "No usable evaluation type": 69,
          "Cost-minimisation, budget impact or cost of illness": 1_235}
-INCLUDED = 56_373
-SYSTEMATIC, NON_SYSTEMATIC = 4_680, 5_543
+INCLUDED = 56_349
+SYSTEMATIC, NON_SYSTEMATIC = 4_672, 5_527  # v3b (1 Dec 2026, after the R2 fix): 24 reviews with no evaluation type excluded
 
 
 def check():

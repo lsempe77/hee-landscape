@@ -1,6 +1,6 @@
 {
-  "master_sha256": "865e1e0eec478af7a8926f86333529bb2820dd14c48026fc0eecf10b823160e2",
-  "eligible_studies": 56373,
+  "master_sha256": "40258c2b003369cfd1bc87181b07ab95f062ee2035e3afa3fd3e7b174d8c67b8",
+  "eligible_studies": 56349,
   "counts": {
     "countries_known_oa_at_least_5": 137,
     "countries_at_least_5": 142,
@@ -9,11 +9,11 @@
     "website_with_burden": 154,
     "website_country_list": 155,
     "full_geography_countries": 189,
-    "full_geography_pairs": 40140,
-    "website_pairs": 39948,
-    "website_burden_pairs": 39791,
+    "full_geography_pairs": 40121,
+    "website_pairs": 39929,
+    "website_burden_pairs": 39772,
     "national_gbd_country_list": 204,
-    "national_gbd_pairs": 39980,
+    "national_gbd_pairs": 39961,
     "national_gbd_countries_with_studies": 186
   },
   "national_gbd_excluded_pairs": {
@@ -23,7 +23,7 @@
   },
   "inequality": {
     "countries": 106,
-    "pairs": 10599,
+    "pairs": 10595,
     "top_study_countries": [
       "CHN",
       "IND",
@@ -31,7 +31,7 @@
       "THA",
       "ZAF"
     ],
-    "top_study_evidence_share": 0.5613737145013681,
+    "top_study_evidence_share": 0.5613025011798017,
     "top_study_burden_share": 0.4332863899566732,
     "top_burden_countries": [
       "IND",
@@ -40,29 +40,29 @@
       "IDN",
       "PAK"
     ],
-    "top_burden_evidence_share": 0.4661760543447495,
+    "top_burden_evidence_share": 0.4662576687116564,
     "top_burden_burden_share": 0.5172795362071521,
     "least_served_countries_crossing_half": 40,
     "least_served_burden_share": 0.5136558951195054,
-    "least_served_evidence_share": 0.15973205019341447,
-    "least_served_pairs": 1693,
-    "interpolated_evidence_share_at_half": 0.15299697547663976,
-    "gini": 0.4820643047301144
+    "least_served_evidence_share": 0.15969797074091552,
+    "least_served_pairs": 1692,
+    "interpolated_evidence_share_at_half": 0.15296035328710758,
+    "gini": 0.4821116955652398
   },
   "reach_2025": {
-    "Website country list": {
-      "countries": 153,
-      "unreached": 2
-    },
     "Natural Earth countries, no population floor": {
       "countries": 196,
       "unreached": 19
+    },
+    "Website country list": {
+      "countries": 153,
+      "unreached": 2
     }
   },
   "deficit_india": {
-    "observed": 765,
-    "expected": 6940.003053866568,
-    "difference": -6175.003053866568
+    "observed": 764,
+    "expected": 6936.689237726651,
+    "difference": -6172.689237726651
   },
   "country_sets": {
     "website": [
