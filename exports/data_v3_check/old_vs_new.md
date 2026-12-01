@@ -4,53 +4,53 @@ Computed with the manuscript's definitions (scripts/key_numbers_manuscript_v1.py
 
 | Measure | v2.1 (site now) | v3 | Manuscript | Matches |
 |---|---:|---:|---:|:---:|
-| publications | 41,610 | 56,373 | 59,898 | **no** |
-| original_evaluations | 39,625 | 46,285 | 49,810 | **no** |
+| publications | 41,610 | 56,349 | 59,898 | **no** |
+| original_evaluations | 39,625 | 46,261 | 49,810 | **no** |
 | original_pct | 95.2 | 82.1 |  |  |
 | reviews | 1,985 | 10,088 | 10,088 | yes |
 | reviews_pct | 4.8 | 17.9 |  |  |
-| reviews_with_original_evaluation | 667 | 135 | 135 | yes |
+| reviews_with_original_evaluation | 667 | 111 | 135 | **no** |
 | cua_pct | 48.2 | 42.0 | 39.1 | **no** |
 | cea_pct | 25.6 | 31.4 | 30.8 | **no** |
 | cca_pct | 22.8 | 20.6 | 19.3 | **no** |
 | cba_pct | 3.4 | 5.9 | 5.8 | **no** |
-| other_type_pct | 0.0 | 0.1 | 5.1 | **no** |
+| other_type_pct | 0.0 | 0.0 | 5.1 | **no** |
 | model_based_pct_orig_known | 56.0 | 56.0 | 56 | yes |
 | years | [2010, 2026] | [2010, 2026] |  |  |
 | from_2020_pct | 51.0 | 51.0 | 51 | yes |
-| pubs_2010_14 | 8,165 | 11,226 |  |  |
-| pubs_2020_24 | 15,276 | 20,385 |  |  |
+| pubs_2010_14 | 8,165 | 11,221 |  |  |
+| pubs_2020_24 | 15,276 | 20,376 |  |  |
 | growth_2010_14_to_2020_24 | 1.87 | 1.82 |  |  |
 | cua_pct_2010 | 44.0 | 37.0 | 35 | **no** |
 | cua_pct_2025 | 51.0 | 46.0 | 43 | **no** |
 | named_country_pct_orig | 73.4 | 73.6 | 71.9 | **no** |
 | named_specific_country_pct_orig | 72.0 | 72.1 |  |  |
-| publications_naming_a_country | 29,121 | 36,372 |  |  |
+| publications_naming_a_country | 29,121 | 36,365 |  |  |
 | countries_with_studies | 188 | 189 | 191 | **no** |
 | top3_countries_share_pct | 49.4 | 49.9 | 49.6 | **no** |
 | top5_countries_share_pct | 57.4 | 59.1 | 58.7 | **no** |
 | top10_countries_share_pct | 70.4 | 71.5 | 71.3 | **no** |
 | pct_naming_lmic_of_named | 27.5 | 26.3 |  |  |
-| qaly_or_daly_pct | 46.9 | 36.0 | 34.0 | **no** |
+| qaly_or_daly_pct | 46.9 | 36.1 | 34.0 | **no** |
 | qaly_pct | 43.6 | 33.4 |  |  |
 | daly_pct | 3.4 | 2.8 |  |  |
 | adverse_events_pct | 28.0 | 23.0 | 23 | yes |
 | survival_pct | 28.0 | 21.0 | 21 | yes |
 | symptoms_pct | 21.0 | 17.0 | 16 | **no** |
-| gbd_cause_publications | 36,446 | 47,113 | 49,681 | **no** |
+| gbd_cause_publications | 36,446 | 47,096 | 49,681 | **no** |
 | gbd_cause_pct | 87.6 | 83.6 |  |  |
 | neoplasms_pct_of_coded | 22.0 | 21.0 | 21 | yes |
 | afr_communicable_pct | 79.0 | 80.0 | 79 | **no** |
 | afr_hiv_pct | 27.0 | 27.0 | 27 | yes |
 | topics | 73 | 105 | 105 | yes |
 | topic_unassigned_pct | 14.0 | 15.0 | 15 | yes |
-| funder_recorded | 11,149 | 14,571 | 15,172 | **no** |
-| funder_recorded_pct | 26.8 | 25.8 |  |  |
-| oa_known | 36,332 | 48,796 | 51,655 | **no** |
+| funder_recorded | 11,149 | 14,569 | 15,172 | **no** |
+| funder_recorded_pct | 26.8 | 25.9 |  |  |
+| oa_known | 36,332 | 48,774 | 51,655 | **no** |
 | oa_known_pct | 87.3 | 86.6 |  |  |
-| oa_free | 24,216 | 32,229 | 34,180 | **no** |
-| oa_free_pct_of_known | 66.7 | 66.0 | 66.2 | **no** |
-| synth_vaccines | 2,038 / 152 | 2,612 / 155 | 2,736 / 155 | **no** |
+| oa_free | 24,216 | 32,218 | 34,180 | **no** |
+| oa_free_pct_of_known | 66.7 | 66.1 | 66.2 | **no** |
+| synth_vaccines | 2,038 / 152 | 2,610 / 155 | 2,736 / 155 | **no** |
 | synth_tb | 483 / 78 | 713 / 84 | 740 / 85 | **no** |
 | synth_malaria | 213 / 53 | 285 / 56 | 301 / 57 | **no** |
 | synth_hpv_mention | – | 715 / 91 | 741 / 91 | **no** |
@@ -59,30 +59,30 @@ Computed with the manuscript's definitions (scripts/key_numbers_manuscript_v1.py
 
 | | v2.1 | v3 |
 |---|---:|---:|
-| USA | 7327 | 9780 |
-| GBR | 4203 | 5143 |
+| USA | 7327 | 9775 |
+| GBR | 4203 | 5142 |
 | CHN | 3166 | 3647 |
-| CAN | 1432 | 2328 |
-| AUS | 1044 | 1331 |
-| NLD | 1073 | 1253 |
+| CAN | 1432 | 2325 |
+| AUS | 1044 | 1330 |
+| NLD | 1073 | 1252 |
 | DEU | 830 | 1113 |
 | ESP | 889 | 1047 |
-| ITA | 715 | 932 |
+| ITA | 715 | 931 |
 | JPN | 789 | 899 |
 
 **top_diseases_gbd**
 
 | | v2.1 | v3 |
 |---|---:|---:|
-| Neoplasms | 7856 | 10112 |
-| Cardiovascular diseases | 4087 | 5050 |
+| Neoplasms | 7856 | 10108 |
+| Cardiovascular diseases | 4087 | 5048 |
 | Diabetes and kidney diseases | 2633 | 3324 |
-| Other non-communicable diseases | 2410 | 3319 |
-| Respiratory infections and tuberculosis | 2385 | 3276 |
-| Digestive diseases | 2600 | 3103 |
-| Musculoskeletal disorders | 2168 | 2828 |
-| Mental disorders | 1598 | 2283 |
-| Other infectious diseases | 1421 | 1753 |
+| Other non-communicable diseases | 2410 | 3317 |
+| Respiratory infections and tuberculosis | 2385 | 3274 |
+| Digestive diseases | 2600 | 3102 |
+| Musculoskeletal disorders | 2168 | 2827 |
+| Mental disorders | 1598 | 2282 |
+| Other infectious diseases | 1421 | 1752 |
 | Unintentional injuries | 1367 | 1732 |
 
 **top_funders_pct_of_funded**
@@ -104,9 +104,9 @@ Computed with the manuscript's definitions (scripts/key_numbers_manuscript_v1.py
 
 | | v2.1 | v3 |
 |---|---:|---:|
-| disease | 36446 | 47113 |
-| no_specific_disease | 2500 | 5307 |
-| risk_factor_only | 1516 | 2476 |
-| disease_unattributable | 1070 | 1380 |
+| disease | 36446 | 47096 |
+| no_specific_disease | 2500 | 5304 |
+| risk_factor_only | 1516 | 2475 |
+| disease_unattributable | 1070 | 1377 |
 | none_coded | 72 | 93 |
 | not_coded | 6 | 4 |

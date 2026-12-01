@@ -14,7 +14,7 @@
 suppressPackageStartupMessages({library(dplyr);library(tidyr);library(readr);library(ggplot2);library(scales);library(sf);library(rnaturalearth);library(jsonlite);library(patchwork)})
 args <- commandArgs(trailingOnly=TRUE)
 root <- normalizePath(if(length(args)) args[[1]] else '.',winslash='/')
-N_BASE <- if (Sys.getenv('HEE_BASE') == 'v3b') 56373L else 59898L  # v3b: sense-checked base (1 Dec 2026)
+N_BASE <- if (Sys.getenv('HEE_BASE') == 'v3b') 56349L else 59898L  # v3b: sense-checked base (1 Dec 2026)
 raw <- file.path(root,'data/raw'); v3 <- file.path(root, if (Sys.getenv('HEE_BASE') == 'v3b') 'data/v3b' else 'data'); out <- file.path(root,'exports/data_v3_check/figure_refresh_v3')
 dir.create(out,recursive=TRUE,showWarnings=FALSE)
 rd <- function(file) read_csv(file.path(raw,file),col_types=cols(.default='c'),show_col_types=FALSE,na=c('','NA'))

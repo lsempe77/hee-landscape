@@ -28,12 +28,12 @@ Overview cards' links) by editing an old copy of `docs/app.js`. To guard against
 ## Read first: Wellcome priority themes page (standalone export)
 
 **Final design: v3.9 (agreed by the owner on 30 Nov 2026). Design, wording and scope are final.**
-**Current page: v3.14** (1 Dec 2026), the v3.9 design and wording rebuilt on the HEE v3b data (56,373 publications; see
+**Current page: v3.15** (1 Dec 2026), the v3.9 design and wording rebuilt on the HEE v3b data (56,349 publications; see
 [methods/sense_check_v3b.md](methods/sense_check_v3b.md); v3.13 on v3 data, 59,898, is archived) with
 `scripts/build_wellcome_analysis_gbd_v16.py` (v14 with v3 inputs only; data from
 `build_wellcome_analysis_gbd_v6_v3data.py` and the funder rule in `scripts/funder_rule_v3.py`).
-`exports/wellcome_themes_standalone_2026-11-25_v3/wellcome_priority_themes-v3.14.html` is the only page in that
-folder; every other version (v2, v3–v3.10, v3.9-final on v2.1 data, v3.13 on v3 data, and v3.11–v3.12, same-day v3 builds superseded by
+`exports/wellcome_themes_standalone_2026-11-25_v3/wellcome_priority_themes-v3.15.html` is the only page in that
+folder; every other version (v2, v3–v3.10, v3.9-final on v2.1 data, v3.13 on v3 data, v3.14 on the first v3b base, and v3.11–v3.12, same-day v3 builds superseded by
 funder-rule fixes) is in its `Archive/` subfolder. v3.10 only removed the "About the thematic mapping" link from the
 top banner; the final design keeps that link, so v3.10 is superseded.
 It follows `wellcome_dashboard_v3_spec.md` in the same folder. The full record of what was decided and why is in
@@ -160,6 +160,12 @@ v2 page: `Archive/wellcome_priority_themes-v2.html` (renamed from `wellcome_prio
 
 Newest first; add a line here when you push something colleagues should know about.
 
+- **1 Dec 2026: sense-check fix, 56,349 studies.** The sense check missed 24 reviews that also report their own
+  evaluation but have no evaluation type (they showed as 0.1% "other or unclear"); they are now excluded under R2
+  (3,549 flagged; 46,261 evaluations; 10,088 standalone reviews). Site rebuilt; the evaluation-type card no longer
+  has an "Other or unclear" row, the Explorer no longer offers types with no studies (cost-minimisation, budget
+  impact, cost of illness), the evaluation-type stream figure drops its empty band (`build_eval_type_figures_v3.py`),
+  Wellcome page v3.15. Details: methods/sense_check_v3b.md.
 - **1 Dec 2026: funder types are back.** Dropped from the v3 map by mistake; restored at the SME's request. The
   Overview funder card shows funder types again (government and multilateral 60.6%, academic and non-profit 32.1%,
   private companies 20.3%, unclassified 8.8% of 14,572 studies with a funder; shares overlap), and Research funding

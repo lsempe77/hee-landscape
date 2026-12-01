@@ -10,11 +10,11 @@ ARG,Upper middle income,studies,88,79,Upper middle income
 ARM,Upper middle income,studies,10,7,Upper middle income
 ASM,Upper middle income,years,0,13,High income
 ATG,High income,years,0,14,High income
-AUS,High income,studies,1331,1331,High income
+AUS,High income,studies,1330,1330,High income
 AUT,High income,studies,86,86,High income
 AZE,Upper middle income,studies,2,2,Upper middle income
 BDI,Low income,studies,10,10,Low income
-BEL,High income,studies,227,227,High income
+BEL,High income,studies,226,226,High income
 BEN,Low income,studies,16,10,Lower middle income
 BFA,Low income,studies,35,35,Low income
 BGD,Lower middle income,studies,135,106,Lower middle income
@@ -26,13 +26,13 @@ BLR,Upper middle income,studies,22,22,Upper middle income
 BLZ,Upper middle income,years,0,13,Upper middle income
 BMU,High income,years,0,17,High income
 BOL,Lower middle income,studies,12,12,Lower middle income
-BRA,Upper middle income,studies,631,631,Upper middle income
+BRA,Upper middle income,studies,630,630,Upper middle income
 BRB,High income,years,0,17,High income
 BRN,High income,years,0,17,High income
 BTN,Lower middle income,years,0,17,Lower middle income
 BWA,Upper middle income,studies,17,17,Upper middle income
 CAF,Low income,studies,3,3,Low income
-CAN,High income,studies,2328,2328,High income
+CAN,High income,studies,2325,2325,High income
 CHE,High income,studies,221,221,High income
 CHI,High income,years,0,17,High income
 CHL,High income,studies,94,80,High income
@@ -63,13 +63,13 @@ ERI,Low income,years,0,17,Low income
 ESP,High income,studies,1047,1047,High income
 EST,High income,studies,16,16,High income
 ETH,Low income,studies,135,127,Low income
-FIN,High income,studies,170,170,High income
+FIN,High income,studies,169,169,High income
 FJI,Upper middle income,years,0,15,Upper middle income
 FRA,High income,studies,721,721,High income
 FRO,High income,years,0,17,High income
 FSM,Lower middle income,years,0,16,Upper middle income
 GAB,Upper middle income,studies,4,4,Upper middle income
-GBR,High income,studies,5143,5143,High income
+GBR,High income,studies,5142,5142,High income
 GEO,Upper middle income,studies,23,20,Upper middle income
 GHA,Lower middle income,studies,104,98,Lower middle income
 GIB,High income,years,0,13,High income
@@ -90,13 +90,13 @@ HTI,Low income,studies,21,13,Lower middle income
 HUN,High income,studies,54,48,High income
 IDN,Upper middle income,studies,215,110,Upper middle income
 IMN,High income,years,0,17,High income
-IND,Lower middle income,studies,765,765,Lower middle income
+IND,Lower middle income,studies,764,764,Lower middle income
 IRL,High income,studies,173,173,High income
 IRN,Upper middle income,studies,325,228,Upper middle income
 IRQ,Upper middle income,studies,18,18,Upper middle income
 ISL,High income,years,0,17,High income
 ISR,High income,years,0,17,High income
-ITA,High income,studies,932,932,High income
+ITA,High income,studies,931,931,High income
 JAM,Upper middle income,studies,3,3,Upper middle income
 JOR,Upper middle income,studies,34,22,Upper middle income
 JPN,High income,studies,899,899,High income
@@ -146,9 +146,9 @@ NCL,High income,years,0,17,High income
 NER,Low income,studies,22,22,Low income
 NGA,Lower middle income,studies,174,174,Lower middle income
 NIC,Lower middle income,studies,18,18,Lower middle income
-NLD,High income,studies,1253,1253,High income
+NLD,High income,studies,1252,1252,High income
 NOR,High income,studies,236,236,High income
-NPL,Lower middle income,studies,49,30,Lower middle income
+NPL,Lower middle income,studies,48,29,Lower middle income
 NRU,High income,years,0,8,High income
 NZL,High income,studies,197,197,High income
 OMN,High income,studies,4,4,High income
@@ -185,7 +185,7 @@ SUN,NA,years,0,0,NA
 SUR,Upper middle income,years,0,17,Upper middle income
 SVK,High income,studies,25,25,High income
 SVN,High income,studies,22,22,High income
-SWE,High income,studies,607,607,High income
+SWE,High income,studies,606,606,High income
 SWZ,Lower middle income,studies,17,17,Lower middle income
 SXM,High income,years,0,16,High income
 SYC,High income,years,0,12,High income
@@ -193,7 +193,7 @@ SYR,Low income,studies,8,5,Low income
 TCA,High income,years,0,17,High income
 TCD,Low income,studies,10,10,Low income
 TGO,Low income,studies,3,2,Lower middle income
-THA,Upper middle income,studies,465,452,Upper middle income
+THA,Upper middle income,studies,464,451,Upper middle income
 TJK,Low income,studies,6,4,Lower middle income
 TKM,Upper middle income,studies,1,1,Upper middle income
 TLS,Lower middle income,studies,4,4,Lower middle income
@@ -207,7 +207,7 @@ TZA,Lower middle income,studies,135,75,Lower middle income
 UGA,Low income,studies,218,218,Low income
 UKR,Lower middle income,studies,50,40,Upper middle income
 URY,High income,studies,16,15,High income
-USA,High income,studies,9780,9780,High income
+USA,High income,studies,9775,9775,High income
 UZB,Lower middle income,studies,12,12,Lower middle income
 VCT,Upper middle income,years,0,17,Upper middle income
 VEN,Upper middle income,studies,8,6,Lower middle income

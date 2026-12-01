@@ -1,7 +1,7 @@
 // Cache-busting build token. Locally the literal "2026-10-08" is a harmless
 // query string; at publish time webapp/publish-stamp.mjs rewrites every
 // occurrence in index.html and app.js to the bundle build value.
-const BUILD = "2026-12-01-data-v3b2";
+const BUILD = "2026-12-01-data-v3b3";
 
 const CODED_COLS = ["econ_eval_type", "design_basis", "model_label", "qaly_label",
   "oa_label", "geo_scope", "era", "topic_domain"];
@@ -1206,13 +1206,13 @@ if (typeof document !== "undefined") {
   const TOPIC_MAP_FIGURE = {
         file: "fig_intervention_map_reconciled.webp",
         title: "Where each type of intervention sits on the research topic map",
-        summary: "Each dot is one of the 56,373 studies, placed by the meaning of its title and abstract, so studies " +
+        summary: "Each dot is one of the 56,349 studies, placed by the meaning of its title and abstract, so studies " +
           "on similar topics sit close together. Left: dots coloured by the study's main type of intervention. " +
           "Right: coloured by the share of that intervention type's studies set in low- and middle-income countries.",
         caption: "Positions come from the topic model behind the research topics (sentence embeddings of each title " +
           "and abstract, reduced to two dimensions with UMAP and grouped into 105 topics with HDBSCAN); they are for " +
-          "display, and distances are not exact. Base: all 56,373 studies; grey dots are studies outside any topic or " +
-          "without an intervention class. Low- and middle-income shares are among 34,708 single-country studies with " +
+          "display, and distances are not exact. Base: all 56,349 studies; grey dots are studies outside any topic or " +
+          "without an intervention class. Low- and middle-income shares are among 34,706 single-country studies with " +
           "an income group at publication (the World Bank classification published in July of the publication year), " +
           "by primary intervention class (scripts/build_remaining_figures_reconciled_v3.R)."
   };
@@ -1224,10 +1224,10 @@ if (typeof document !== "undefined") {
         summary: "Government and multilateral funders appear on about six in ten studies that name a funder, in every " +
           "income group. Non-profits such as the Gates Foundation fund most studies about low-income countries (62%), " +
           "while companies fund 27% of studies about high-income countries and 4% about low-income countries.",
-        caption: "Share of the 14,572 studies with a funder recorded in Crossref that name at least one funder of each type; " +
+        caption: "Share of the 14,570 studies with a funder recorded in Crossref that name at least one funder of each type; " +
           "a study can name several types, so shares add to more than 100%, and 9% name a funder no rule could classify. " +
           "Income rows: single-country studies, by World Bank income group in the publication year (low 244, lower " +
-          "middle 583, upper middle 1,655, high 7,541 with a funder). Types follow OECD Frascati sectors, assigned to " +
+          "middle 583, upper middle 1,655, high 7,540 with a funder). Types follow OECD Frascati sectors, assigned to " +
           "funder names by keyword rules (scripts/classify_funder_types_v4.py)."
   };
   const SECTION_GROUPS = {
@@ -1552,7 +1552,7 @@ if (typeof document !== "undefined") {
   // own (the manuscript's 10,088 "standalone reviews": 4,649 systematic, 5,439 other).
   function reviewCounts() {
     if (!db || !db.codeOf.review_label) {
-      return { systematic: 4680, other: 5543, withEval: 135, standaloneSystematic: 4649, standaloneOther: 5439 };
+      return { systematic: 4672, other: 5527, withEval: 111, standaloneSystematic: 4649, standaloneOther: 5439 };
     }
     const systematic = countLevel("review_label", "Systematic review");
     const other = countLevel("review_label", "Other review");
@@ -1940,13 +1940,13 @@ if (typeof document !== "undefined") {
   }
 
   // The web data flags QALY use only. DALY and other-outcome counts are from the
-  // HEE v3 share (hee_outcomes_long.csv `family`, included studies,
-  // 2026-11-30): studies with at least one outcome in the DALYs family, and with
+  // HEE v3b base (hee_outcomes_long.csv `family`, included studies,
+  // 2026-12-01): studies with at least one outcome in the DALYs family, and with
   // at least one outcome in any family other than QALYs or DALYs. Update with
   // the export; if the study count changes, those two rows show "XX%".
-  const OUTCOME_STUDIES = 56373;
+  const OUTCOME_STUDIES = 56349;
   const DALY_STUDIES = 1599;
-  const OTHER_OUTCOME_STUDIES = 40835;
+  const OTHER_OUTCOME_STUDIES = 39208;
 
   function outcomeMetricsCard() {
     const n = Math.max(1, db.nStudies);
@@ -2020,7 +2020,7 @@ if (typeof document !== "undefined") {
     return box;
   }
 
-  // Overview card: the four full-evaluation types plus "other or unclear", as shares of studies
+  // Overview card: the four full-evaluation types, as shares of studies
   // with a type (reviews reporting no evaluation of their own are left out). Shown in place of
   // outcomeMetricsCard. Shares are rounded separately, as in the manuscript.
   const EVAL_TYPES = [
@@ -2034,7 +2034,8 @@ if (typeof document !== "undefined") {
       "in the same unit."]
   ];
 
-  // Other or unclear types (as the manuscript's "other"): counted in the base and shown as a last row.
+  // Other types: none left after the 1 Dec 2026 sense check (excluded: cost-minimisation, budget impact, cost of
+  // illness, no usable type). Kept so the card would show them if the data ever held them again.
   const OTHER_EVAL_TYPES = ["Cost-minimisation", "Budget impact", "Cost of illness", "Unclear", "None"];
 
   function evalTypesCard() {
@@ -2046,9 +2047,11 @@ if (typeof document !== "undefined") {
     const rows = EVAL_TYPES.map(([, label, text], i) => [label, shown[i] / 10, {
       title: "What is a " + label.replace(/ \(.*/, "").toLowerCase() + " analysis?", paragraphs: [text] }]);
     rows.sort((a, b) => b[1] - a[1]);
-    rows.push(["Other or unclear", shown[EVAL_TYPES.length] / 10, {
-      title: "What is in “Other or unclear”?", paragraphs: ["Cost-minimisation, budget impact and cost-of-illness " +
-        "studies, and studies whose evaluation type could not be determined from the abstract."] }]);
+    // Since the 1 Dec 2026 sense check every study in the map has one of the four types; an "Other or unclear"
+    // row is shown only if the data ever hold another type again.
+    if (counts[EVAL_TYPES.length] > 0) rows.push(["Other or unclear", shown[EVAL_TYPES.length] / 10, {
+      title: "What is in “Other or unclear”?", paragraphs: ["Studies whose evaluation type is not one of the four " +
+        "full-evaluation types."] }]);
     const reviews = countLevel("econ_eval_type", "Review (no evaluation type)");
     return barRowsCard("eval-types-card", "Types of economic evaluation", rows,
       "Share of the " + fmtNum(typed) + " studies with an evaluation type, including " + fmtNum(reviewCounts().withEval) +
@@ -2060,7 +2063,9 @@ if (typeof document !== "undefined") {
           "the paper, so the shown figures may not add up to exactly 100%).",
           "Cost-effectiveness studies that report a QALY or DALY are classed as cost-utility. Reviews that report no " +
           "evaluation of their own have no type and are left out; reviews that also report the authors' own " +
-          "evaluation keep its type."
+          "evaluation keep its type.",
+          "Cost-minimisation, budget impact and cost-of-illness studies fall outside the map's criteria, and studies " +
+          "whose evaluation type could not be determined from the abstract were also excluded (see the study selection)."
         ]
       });
   }
@@ -2069,11 +2074,11 @@ if (typeof document !== "undefined") {
   // studies with a funder recorded (HEE v3b base `funders`; recorded = scripts/funder_rule_v3.py) that
   // name at least one funder of each type. Keyword classification by OECD Frascati sector,
   // scripts/classify_funder_types_v4.py (HEE_BASE=v3b). Shares overlap. Update with the export.
-  const FUNDER_STUDIES = 14572;
+  const FUNDER_STUDIES = 14570;
   const FUNDER_TYPE_COUNTS = [
-    ["Government and multilateral", 8832],
+    ["Government and multilateral", 8831],
     ["Academic and non-profit", 4684],
-    ["Private companies", 2965],
+    ["Private companies", 2964],
     ["Unclassified", 1289]
   ];
 
@@ -2692,7 +2697,9 @@ if (typeof document !== "undefined") {
       }
     }
     const option = (v, ord) => ({ value: v, text: v + " (" + fmtNum(count.get(v) || 0) + ")", ord });
-    const typeOptions = types.map((t, i) => option(t, i));
+    // Types with no studies (cost-minimisation, budget impact, cost of illness, none/unclear: excluded by the
+    // 1 Dec 2026 sense check) stay in the levels for code lookups but are not offered.
+    const typeOptions = types.filter(t => count.get(t)).map((t, i) => option(t, i));
     const ts = state.ts.evaltype = new window.TomSelect($("x-evaltype"), {
       plugins: ["remove_button"],
       placeholder: "All types",

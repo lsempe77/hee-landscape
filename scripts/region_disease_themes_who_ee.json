@@ -1,6 +1,6 @@
 {
  "source": "HEE dataset v3 share (30 Nov 2026): gbd_by_record.csv (GBD 2023 level-3 causes) + hee_geo_long.csv",
- "n_included": 46285,
+ "n_included": 46261,
  "unit": "economic evaluations with a GBD cause (reviews with no evaluation of their own left out)",
  "regions": {
   "AFR": {
@@ -31,29 +31,29 @@
    ]
   },
   "AMR": {
-   "n": 11727,
-   "n_coded": 9870,
+   "n": 11722,
+   "n_coded": 9868,
    "top": [
     {
      "disease": "Diabetes",
      "gbd_cause": "Diabetes mellitus",
      "category": "Non-communicable",
      "n": 570,
-     "share": 0.057750759878419454
+     "share": 0.057762464531820025
     },
     {
      "disease": "Breast cancer",
      "gbd_cause": "Breast cancer",
      "category": "Non-communicable",
      "n": 383,
-     "share": 0.03880445795339412
+     "share": 0.038812322659100125
     },
     {
      "disease": "Lower resp. infections",
      "gbd_cause": "Lower respiratory infections",
      "category": "Communicable",
-     "n": 377,
-     "share": 0.038196555217831815
+     "n": 376,
+     "share": 0.03810295905958654
     }
    ]
   },
@@ -85,61 +85,61 @@
    ]
   },
   "EUR": {
-   "n": 11168,
-   "n_coded": 9664,
+   "n": 11165,
+   "n_coded": 9662,
    "top": [
     {
      "disease": "Diabetes",
      "gbd_cause": "Diabetes mellitus",
      "category": "Non-communicable",
      "n": 630,
-     "share": 0.06519039735099338
+     "share": 0.06520389153384393
     },
     {
      "disease": "Lower resp. infections",
      "gbd_cause": "Lower respiratory infections",
      "category": "Communicable",
      "n": 338,
-     "share": 0.034975165562913905
+     "share": 0.03498240529910992
     },
     {
      "disease": "Ischaemic heart disease",
      "gbd_cause": "Ischemic heart disease",
      "category": "Non-communicable",
      "n": 334,
-     "share": 0.0345612582781457
+     "share": 0.03456841233699027
     }
    ]
   },
   "SEAR": {
-   "n": 1326,
-   "n_coded": 1158,
+   "n": 1325,
+   "n_coded": 1157,
    "top": [
     {
      "disease": "Tuberculosis",
      "gbd_cause": "Tuberculosis",
      "category": "Communicable",
      "n": 96,
-     "share": 0.08290155440414508
+     "share": 0.08297320656871218
     },
     {
      "disease": "Diabetes",
      "gbd_cause": "Diabetes mellitus",
      "category": "Non-communicable",
      "n": 90,
-     "share": 0.07772020725388601
+     "share": 0.07778738115816768
     },
     {
      "disease": "HIV/AIDS",
      "gbd_cause": "HIV/AIDS",
      "category": "Communicable",
      "n": 58,
-     "share": 0.05008635578583765
+     "share": 0.05012964563526361
     }
    ]
   },
   "WPR": {
-   "n": 7351,
+   "n": 7350,
    "n_coded": 6309,
    "top": [
     {

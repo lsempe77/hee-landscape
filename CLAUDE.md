@@ -7,7 +7,7 @@ Read this before editing anything under `docs/`. AGENTS.md says the same for oth
 design work without noticing.
 
 **Working with the HEE data, manuscript numbers or map figures?** Read `methods/sense_check_v3b.md` first.
-Since 1 Dec 2026 the analysis base is **v3b (56,373 studies)**: v3 minus 3,525 oddly coded records (eligibility
+Since 1 Dec 2026 the analysis base is **v3b (56,349 studies)**: v3 minus 3,549 oddly coded records (eligibility
 not confirmed, no usable evaluation type, or a type the paper excludes), which are flagged, not deleted, and
 must not be used in analyses, the manuscript or the map. Read it with `read_master()` from
 `scripts/hee_paths_v3b.py`. The live map was rebuilt on v3b on 1 Dec 2026 (run builders with `HEE_BASE=v3b`, e.g.
@@ -17,7 +17,7 @@ must not be used in analyses, the manuscript or the map. Read it with `read_mast
 page" before anything else, then "Start here" in
 `exports/wellcome_themes_standalone_2026-11-25_v3/wellcome_dashboard_v3_report.md`. The **final** design is
 v3.9 (agreed 30 Nov 2026, builder `scripts/build_wellcome_analysis_gbd_v14.py`, now in `Archive/`). The current
-page is **v3.14** (`wellcome_priority_themes-v3.14.html`): the same design and wording on the HEE v3b data (56,373; v3.13
+page is **v3.15** (`wellcome_priority_themes-v3.15.html`): the same design and wording on the HEE v3b data (56,349; v3.13-v3.14
 on v3 data is archived), built with `scripts/build_wellcome_analysis_gbd_v16.py` and `export_wellcome_standalone_v3.py`. Its design and wording
 are final, and a copy is the last Thematic analysis section on the live map
 (`docs/figures/wellcome_priority_themes.html`, `WELLCOME_FINAL_SECTION` in `docs/app.js`). v3.10 (v15

@@ -31,7 +31,7 @@ MASTER_V3B = ROOT / "data" / "hee_analysis_master_v3b.csv"
 d = read_master()
 status = d["status_v74"].str.strip()
 etype = d["econ_eval_type"].str.strip()
-is_eval = (d["is_full_eval"].str.upper() == "TRUE") | (d["review_has_original_evaluation"].str.upper() == "TRUE")
+is_eval = (d["is_full_eval"].str.upper() == "TRUE") | (d["review_has_original_evaluation"] == "Yes")
 year = d["year"].str.strip()
 
 rules = {

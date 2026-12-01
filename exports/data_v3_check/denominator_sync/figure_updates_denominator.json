@@ -2,7 +2,7 @@
   "fig_inequality.webp": {
     "file": "fig_inequality_checked.svg",
     "title": "Research concentration within lower-income countries",
-    "caption": "Base: 106 low- and middle-income countries (current income group; at least one million people and GBD 2023 all-cause DALYs); 10,599 publication-country counts; 2 countries have no study. Countries ordered by studies per DALY. The first 40 countries crossing 50% of burden carry 51.4% of burden and 1,693 pairs (16.0%); the marker is at these actual coordinates. The five countries with the greatest burden (India, China, Nigeria, Indonesia, Pakistan) instead carry 51.7% of burden and 46.6% of evidence. Gini = 0.48. Studies span 2010–2026, final year partial. Each multi-country study counts once per country. Country income group: the country's current World Bank income group (manuscript rule for country-level burden comparisons)."
+    "caption": "Base: 106 low- and middle-income countries (current income group; at least one million people and GBD 2023 all-cause DALYs); 10,595 publication-country counts; 2 countries have no study. Countries ordered by studies per DALY. The first 40 countries crossing 50% of burden carry 51.4% of burden and 1,692 pairs (16.0%); the marker is at these actual coordinates. The five countries with the greatest burden (India, China, Nigeria, Indonesia, Pakistan) instead carry 51.7% of burden and 46.6% of evidence. Gini = 0.48. Studies span 2010–2026, final year partial. Each multi-country study counts once per country. Country income group: the country's current World Bank income group (manuscript rule for country-level burden comparisons)."
   },
   "fig_reach_time.webp": {
     "file": "fig_reach_time_checked.svg",
@@ -12,6 +12,6 @@
   "fig_deficit.webp": {
     "file": "fig_deficit_checked.svg",
     "title": "Where research counts differ most from burden shares",
-    "caption": "Base: the manuscript's 154 countries with at least one million people, a current income group and GBD 2023 DALYs, including zero-study countries; 39,791 publication-country counts (a publication counts once for each country it names). Expected = this total × the country's share of DALYs across the same countries. Bars show the 16 largest deficits and 8 largest surpluses. Studies published 2010–2026, final year partial; GBD 2023 all-cause DALYs. Proportionality is a reference point, not a target. Country income group: the country's current World Bank income group (manuscript rule for country-level burden comparisons)."
+    "caption": "Base: the manuscript's 154 countries with at least one million people, a current income group and GBD 2023 DALYs, including zero-study countries; 39,772 publication-country counts (a publication counts once for each country it names). Expected = this total × the country's share of DALYs across the same countries. Bars show the 16 largest deficits and 8 largest surpluses. Studies published 2010–2026, final year partial; GBD 2023 all-cause DALYs. Proportionality is a reference point, not a target. Country income group: the country's current World Bank income group (manuscript rule for country-level burden comparisons)."
   }
 }

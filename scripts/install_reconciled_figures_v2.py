@@ -27,7 +27,7 @@ ROOT = P.ROOT
 DATA = ROOT / "docs" / "data"
 FIG = ROOT / "docs" / "figures"
 OUT = ROOT / "exports" / "data_v3_check" / "figure_refresh_v3"
-N_BASE = 56373 if os.environ.get("HEE_BASE") == "v3b" else 59898  # v3b: sense-checked base (1 Dec 2026)
+N_BASE = 56349 if os.environ.get("HEE_BASE") == "v3b" else 59898  # v3b: sense-checked base (1 Dec 2026)
 # Gallery keys whose site figure is built elsewhere: fig_intervention_map shows the intervention circles
 # (build_intervention_redesign_v4.py, design from commit fb5b82b), not the R topic map. Added 30 Nov 2026
 # (phase 4) after this installer had replaced the circles with the topic map.

@@ -1,13 +1,13 @@
 # Wellcome priority themes dashboard v3: implementation report
 
-## Start here: current state (FINAL design: v3.9, agreed 30 Nov 2026; current page v3.14 on HEE v3b data)
+## Start here: current state (FINAL design: v3.9, agreed 30 Nov 2026; current page v3.15 on HEE v3b data)
 
 This section is the up-to-date summary. The sections after it are the version history: why each change was made. **Where the history disagrees with this section, this section is correct.** For example, v3's "all infectious causes" scope and v3.1's "three areas" were both superseded, and so was v3.10 (see "Final version" at the end).
 
 ### Final page and how to rebuild it
 
 - **Final design:** v3.9 (the owner chose it as the final design, wording and scope on 30 Nov 2026; builder v14, page now in `Archive/`).
-- **Current page:** `wellcome_priority_themes-v3.14.html` (1 Dec 2026), the v3.9 design and wording rebuilt on the HEE v3b data (56,373 publications; `methods/sense_check_v3b.md`) with builder v16 run with `HEE_BASE=v3b`. It is the only HTML page in this folder. v3.13 (same builder on v3 data, 59,898; 30 Nov 2026) is in `Archive/`. v3.11 and v3.12 were same-day v3 builds superseded by funder-rule fixes (`Archive/`).
+- **Current page:** `wellcome_priority_themes-v3.15.html` (1 Dec 2026), the v3.9 design and wording rebuilt on the HEE v3b data (56,349 publications, after the sense-check fix; v3.14 on 56,373 is archived; `methods/sense_check_v3b.md`) with builder v16 run with `HEE_BASE=v3b`. It is the only HTML page in this folder. v3.13 (same builder on v3 data, 59,898; 30 Nov 2026) is in `Archive/`. v3.11 and v3.12 were same-day v3 builds superseded by funder-rule fixes (`Archive/`).
 - **Superseded:** v3.10 (builder v15), which only removed the "About the thematic mapping" link from the top banner. The final page keeps that link. v3.10 is in `Archive/`.
 - **On the live map:** a byte-identical copy is `docs/figures/wellcome_priority_themes.html`, the last Thematic analysis section (`WELLCOME_FINAL_SECTION` in `docs/app.js`; thumbnail `docs/figures/fig_wellcome_priority_themes_thumb.png`). If the page ever changes, replace that copy with the new export and bump `BUILD` in `docs/app.js` and `docs/index.html`.
 - **Rebuild:**
