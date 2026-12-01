@@ -36,6 +36,19 @@ if "--docs" in sys.argv:
 # appear in it verbatim.
 FEATURES = [
     {
+        "name": "Funder types: Overview card by funder type, and 'by type of funder' figure on Research funding",
+        "added": "1 Dec 2026 (restored at the SME's request)",
+        "needs": {
+            "app.js": [
+                "const FUNDER_TYPE_COUNTS = [",
+                "FUNDER_TYPE_COUNTS.map(([label, n]) => [label, 100 * n / FUNDER_STUDIES])",
+                "const FUNDER_TYPES_FIGURE = {",
+                'file: "fig_funder_types_v1.svg"',
+                "fundSec.figs.splice(at < 0 ? 0 : at + 1, 0, FUNDER_TYPES_FIGURE);",
+            ],
+        },
+    },
+    {
         "name": "v3 research topic map is its own figure on 'What the research covers', after the intervention circles",
         "added": "30 Nov 2026",
         "needs": {

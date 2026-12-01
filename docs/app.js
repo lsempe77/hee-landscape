@@ -1,7 +1,7 @@
 // Cache-busting build token. Locally the literal "2026-10-08" is a harmless
 // query string; at publish time webapp/publish-stamp.mjs rewrites every
 // occurrence in index.html and app.js to the bundle build value.
-const BUILD = "2026-12-01-data-v3b";
+const BUILD = "2026-12-01-data-v3b2";
 
 const CODED_COLS = ["econ_eval_type", "design_basis", "model_label", "qaly_label",
   "oa_label", "geo_scope", "era", "topic_domain"];
@@ -1216,6 +1216,20 @@ if (typeof document !== "undefined") {
           "an income group at publication (the World Bank classification published in July of the publication year), " +
           "by primary intervention class (scripts/build_remaining_figures_reconciled_v3.R)."
   };
+  // Funder types by income group (scripts/build_funder_types_figure_v1.py), on "Research funding" after the top
+  // funders. Restored 1 Dec 2026 at the SME's request. Copy kept here, not in figure_copy.json, which builders rewrite.
+  const FUNDER_TYPES_FIGURE = {
+        file: "fig_funder_types_v1.svg",
+        title: "Who funds the evidence, by type of funder",
+        summary: "Government and multilateral funders appear on about six in ten studies that name a funder, in every " +
+          "income group. Non-profits such as the Gates Foundation fund most studies about low-income countries (62%), " +
+          "while companies fund 27% of studies about high-income countries and 4% about low-income countries.",
+        caption: "Share of the 14,572 studies with a funder recorded in Crossref that name at least one funder of each type; " +
+          "a study can name several types, so shares add to more than 100%, and 9% name a funder no rule could classify. " +
+          "Income rows: single-country studies, by World Bank income group in the publication year (low 244, lower " +
+          "middle 583, upper middle 1,655, high 7,541 with a funder). Types follow OECD Frascati sectors, assigned to " +
+          "funder names by keyword rules (scripts/classify_funder_types_v4.py)."
+  };
   const SECTION_GROUPS = {
     "Topics & diseases": [
       {
@@ -2051,34 +2065,33 @@ if (typeof document !== "undefined") {
       });
   }
 
-  // The three funders the manuscript names, as shares of studies with a funder
-  // recorded (HEE v3b base `funders`, 2026-12-01; recorded = scripts/funder_rule_v3.py).
-  // A study counts for a funder if its `funders` field names it (case-insensitive):
-  // NIHR = "National Institute for Health (and Care) Research", "NIHR",
-  // "Health Technology Assessment Programme" or "HTA Programme"; NIH = "National
-  // Institutes of Health"; NSFC = "National Natural Science Foundation of China" or "NSFC".
-  // As the manuscript, funders are not coded by type. Update with the export.
+  // Funder types (restored 1 Dec 2026 at the SME's request; dropped from the v3 map by mistake):
+  // studies with a funder recorded (HEE v3b base `funders`; recorded = scripts/funder_rule_v3.py) that
+  // name at least one funder of each type. Keyword classification by OECD Frascati sector,
+  // scripts/classify_funder_types_v4.py (HEE_BASE=v3b). Shares overlap. Update with the export.
   const FUNDER_STUDIES = 14572;
-  const TOP_FUNDER_COUNTS = [
-    ["NIHR (UK), incl. HTA Programme", 1716],
-    ["NSFC (China)", 643],
-    ["NIH (US)", 624]
+  const FUNDER_TYPE_COUNTS = [
+    ["Government and multilateral", 8832],
+    ["Academic and non-profit", 4684],
+    ["Private companies", 2965],
+    ["Unclassified", 1289]
   ];
 
   function fundersCard() {
     return barRowsCard("funding-overview-card", "Who funds the evidence?",
-      TOP_FUNDER_COUNTS.map(([label, n]) => [label, 100 * n / FUNDER_STUDIES]),
-      "The most often named funders, among " + fmtNum(FUNDER_STUDIES) + " studies with a funder recorded in Crossref metadata (" +
-      fmtPctWhole(100 * FUNDER_STUDIES / Math.max(1, db.nStudies)) + " of all studies).", {
-        title: "How are funders counted?",
+      FUNDER_TYPE_COUNTS.map(([label, n]) => [label, 100 * n / FUNDER_STUDIES]),
+      "By type of funder, among " + fmtNum(FUNDER_STUDIES) + " studies with a funder recorded in Crossref metadata (" +
+      fmtPctWhole(100 * FUNDER_STUDIES / Math.max(1, db.nStudies)) + " of all studies). Categories may overlap.", {
+        title: "How are funder types counted?",
         paragraphs: [
-          "Each bar is the share of the " + fmtNum(FUNDER_STUDIES) + " studies with a funder recorded that name that funder: " +
-          "the UK National Institute for Health and Care Research (NIHR, including its Health Technology Assessment " +
-          "Programme), the National Natural Science Foundation of China (NSFC) and the US National Institutes of Health (NIH). " +
-          "Funders come from Crossref metadata: about three studies in four have none recorded, though they may still " +
-          "acknowledge funding in their full text, which this map did not screen.",
-          "As in the paper, funders are not grouped by type (government, non-profit or industry). A study may name " +
-          "several funders. The Research funding section shows the top funders in more detail."
+          "Each bar is the share of the " + fmtNum(FUNDER_STUDIES) + " studies with a funder recorded that name at least one " +
+          "funder of that type. Funders come from Crossref metadata: about three studies in four have none recorded, though " +
+          "they may still acknowledge funding in their full text, which this map did not screen.",
+          "Funder names were grouped by sector with keyword rules: government and multilateral (public research funders " +
+          "such as the NIHR, NIH and NSFC, ministries and agencies such as the WHO), academic and non-profit " +
+          "(universities, university hospitals, foundations and charities such as the Gates Foundation and Wellcome) and " +
+          "private companies. Names no rule matches are unclassified. Many studies name more than one funder, so the bars " +
+          "add up to more than 100%. The Research funding section shows the top funders and the types by income group."
         ]
       });
   }
@@ -3831,6 +3844,12 @@ if (typeof document !== "undefined") {
     if (topicSec) {
       const at = topicSec.figs.findIndex(f => f.file === "fig_intervention_map.webp");
       topicSec.figs.splice(at < 0 ? topicSec.figs.length : at + 1, 0, TOPIC_MAP_FIGURE);
+    }
+    // Funder types go right after the top funders chart on "Research funding".
+    const fundSec = GALLERY.find(s => s.title === "Research funding" || s.title === "Priority-setting for funders");
+    if (fundSec) {
+      const at = fundSec.figs.findIndex(f => f.file === "fig_funder_funders.svg");
+      fundSec.figs.splice(at < 0 ? 0 : at + 1, 0, FUNDER_TYPES_FIGURE);
     }
     for (const s of EXTRA_SECTIONS) {
       if (!HIDDEN_SECTIONS.has(s.title)) GALLERY.push({ ...s, figs: s.figs.slice() });

@@ -160,6 +160,12 @@ v2 page: `Archive/wellcome_priority_themes-v2.html` (renamed from `wellcome_prio
 
 Newest first; add a line here when you push something colleagues should know about.
 
+- **1 Dec 2026: funder types are back.** Dropped from the v3 map by mistake; restored at the SME's request. The
+  Overview funder card shows funder types again (government and multilateral 60.6%, academic and non-profit 32.1%,
+  private companies 20.3%, unclassified 8.8% of 14,572 studies with a funder; shares overlap), and Research funding
+  has a new figure, funder types by income group (`fig_funder_types_v1.svg`, `FUNDER_TYPES_FIGURE` in app.js).
+  Classification: the 30 Nov keyword rules plus hand corrections for public funders
+  (`scripts/classify_funder_types_v4.py`, run with `HEE_BASE=v3b`; figure: `build_funder_types_figure_v1.py`).
 - **1 Dec 2026: the live map is rebuilt on v3b (56,373 studies).** Every figure, card and download now leaves out the
   3,525 records flagged by the sense check. Run builders with `HEE_BASE=v3b` (`scripts/hee_paths_v3.py` then reads
   `data/v3b/`, made by `scripts/make_v3b_share.py`). New: the selection flow has a sense-check box
