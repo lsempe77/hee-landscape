@@ -1212,7 +1212,7 @@ if (typeof document !== "undefined") {
         caption: "Positions come from the topic model behind the research topics (sentence embeddings of each title " +
           "and abstract, reduced to two dimensions with UMAP and grouped into 105 topics with HDBSCAN); they are for " +
           "display, and distances are not exact. Base: all 56,373 studies; grey dots are studies outside any topic or " +
-          "without an intervention class. Low- and middle-income shares are among 36,323 single-country studies with " +
+          "without an intervention class. Low- and middle-income shares are among 34,708 single-country studies with " +
           "an income group at publication (the World Bank classification published in July of the publication year), " +
           "by primary intervention class (scripts/build_remaining_figures_reconciled_v3.R)."
   };

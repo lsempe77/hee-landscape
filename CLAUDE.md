@@ -10,14 +10,15 @@ design work without noticing.
 Since 1 Dec 2026 the analysis base is **v3b (56,373 studies)**: v3 minus 3,525 oddly coded records (eligibility
 not confirmed, no usable evaluation type, or a type the paper excludes), which are flagged, not deleted, and
 must not be used in analyses, the manuscript or the map. Read it with `read_master()` from
-`scripts/hee_paths_v3b.py`. The live map and manuscript still show v3 (59,898) until both are rebuilt together.
+`scripts/hee_paths_v3b.py`. The live map was rebuilt on v3b on 1 Dec 2026 (run builders with `HEE_BASE=v3b`, e.g.
+`HEE_BASE=v3b python scripts/rebuild_v3_v2.py --install`); the manuscript is being updated to match.
 
 **Working on the Wellcome priority themes page?** Read README "Read first: Wellcome priority themes
 page" before anything else, then "Start here" in
 `exports/wellcome_themes_standalone_2026-11-25_v3/wellcome_dashboard_v3_report.md`. The **final** design is
 v3.9 (agreed 30 Nov 2026, builder `scripts/build_wellcome_analysis_gbd_v14.py`, now in `Archive/`). The current
-page is **v3.13** (`wellcome_priority_themes-v3.13.html`): the same design and wording on the HEE v3 data, built
-with `scripts/build_wellcome_analysis_gbd_v16.py` and `export_wellcome_standalone_v3.py`. Its design and wording
+page is **v3.14** (`wellcome_priority_themes-v3.14.html`): the same design and wording on the HEE v3b data (56,373; v3.13
+on v3 data is archived), built with `scripts/build_wellcome_analysis_gbd_v16.py` and `export_wellcome_standalone_v3.py`. Its design and wording
 are final, and a copy is the last Thematic analysis section on the live map
 (`docs/figures/wellcome_priority_themes.html`, `WELLCOME_FINAL_SECTION` in `docs/app.js`). v3.10 (v15
 builder, banner link removed) is superseded. Its scope decisions are settled and must not be reverted:
