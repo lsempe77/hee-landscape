@@ -3,6 +3,12 @@
 The rules for this repo are in [CLAUDE.md](CLAUDE.md); they apply to every agent (Kilo, Codex,
 Cursor, Copilot, Claude, ...). Read it before editing anything under `docs/`.
 
+**Working with the HEE data, manuscript numbers or map figures?** Read `methods/sense_check_v3b.md` first.
+Since 1 Dec 2026 the analysis base is **v3b (56,373 studies)**: v3 minus 3,525 oddly coded records (eligibility
+not confirmed, no usable evaluation type, or a type the paper excludes), which are flagged, not deleted, and
+must not be used in analyses, the manuscript or the map. Read it with `read_master()` from
+`scripts/hee_paths_v3b.py`. The live map and manuscript still show v3 (59,898) until both are rebuilt together.
+
 Wellcome priority themes page: read README "Read first: Wellcome priority themes page" before
 changing it. The **final** design is v3.9 (agreed 30 Nov 2026, builder `_v14.py`); the current page is v3.13
 (`wellcome_priority_themes-v3.13.html`), the same design and wording on the HEE v3 data, built with

@@ -6,6 +6,12 @@ Read this before editing anything under `docs/`. AGENTS.md says the same for oth
 (and their AI agents) push to this repo, so the main risk is undoing someone else's recent
 design work without noticing.
 
+**Working with the HEE data, manuscript numbers or map figures?** Read `methods/sense_check_v3b.md` first.
+Since 1 Dec 2026 the analysis base is **v3b (56,373 studies)**: v3 minus 3,525 oddly coded records (eligibility
+not confirmed, no usable evaluation type, or a type the paper excludes), which are flagged, not deleted, and
+must not be used in analyses, the manuscript or the map. Read it with `read_master()` from
+`scripts/hee_paths_v3b.py`. The live map and manuscript still show v3 (59,898) until both are rebuilt together.
+
 **Working on the Wellcome priority themes page?** Read README "Read first: Wellcome priority themes
 page" before anything else, then "Start here" in
 `exports/wellcome_themes_standalone_2026-11-25_v3/wellcome_dashboard_v3_report.md`. The **final** design is

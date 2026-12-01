@@ -159,6 +159,7 @@ v2 page: `Archive/wellcome_priority_themes-v2.html` (renamed from `wellcome_prio
 
 Newest first; add a line here when you push something colleagues should know about.
 
+- **1 Dec 2026: v3b analysis base (56,373 studies) after a sense check.** 3,525 of the 59,898 v3 records are flagged and left out of analyses, the manuscript and the map: 2,245 with an unconfirmed eligibility check, 1,189 with no usable evaluation type, 1,303 of types the paper excludes (cost-minimisation, budget impact, cost of illness); records meeting more than one rule counted once. Flagged, not deleted: `data/hee_analysis_master_v3b.csv` (made by `scripts/sense_check_v3.py`), read with `scripts/hee_paths_v3b.py`. The site and manuscript are not rebuilt yet. Details: [methods/sense_check_v3b.md](methods/sense_check_v3b.md).
 - **30 Nov 2026: research topic map is its own figure.** On Topics & diseases → "What the research covers", right
   after the intervention circles: `fig_intervention_map_reconciled.webp`, the v3 topic-model map of all 59,898
   studies coloured by intervention type. Added via `TOPIC_MAP_FIGURE` in `docs/app.js` (protected in
