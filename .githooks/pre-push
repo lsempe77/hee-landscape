@@ -51,6 +51,9 @@ while read -r local_ref local_sha remote_ref remote_sha; do
   tmp=$(mktemp -d 2>/dev/null || mktemp -d -t hee)
   git show "$local_sha:docs/app.js" > "$tmp/app.js" 2>/dev/null
   git show "$local_sha:docs/index.html" > "$tmp/index.html" 2>/dev/null
+  # The naming check also validates the generated page embedded by the map.
+  mkdir -p "$tmp/figures"
+  git show "$local_sha:docs/figures/wellcome_priority_themes.html" > "$tmp/figures/wellcome_priority_themes.html" 2>/dev/null
   git show "$local_sha:scripts/check_site_features.py" > "$tmp/check.py" 2>/dev/null \
     || cp scripts/check_site_features.py "$tmp/check.py" 2>/dev/null
   if [ -s "$tmp/check.py" ]; then
