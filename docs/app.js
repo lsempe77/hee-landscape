@@ -1,7 +1,7 @@
 // Cache-busting build token. Locally the literal "2026-10-08" is a harmless
 // query string; at publish time webapp/publish-stamp.mjs rewrites every
 // occurrence in index.html and app.js to the bundle build value.
-const BUILD = "2026-12-01-data-v3b3";
+const BUILD = "2026-12-02-wt-naming";
 
 const CODED_COLS = ["econ_eval_type", "design_basis", "model_label", "qaly_label",
   "oa_label", "geo_scope", "era", "topic_domain"];
@@ -1119,14 +1119,14 @@ if (typeof document !== "undefined") {
   // file only with a new export from the builder, never by editing it by hand. content.json's own
   // "Wellcome priority themes" section (old v5 page, with Climate & Health) stays in HIDDEN_SECTIONS.
   const WELLCOME_FINAL_SECTION = {
-    title: "Wellcome priority themes",
-    blurb: "Economic evidence mapped to Wellcome's priority areas within Infectious Diseases (tuberculosis, " +
+    title: "Wellcome Trust priority themes",
+    blurb: "Economic evidence mapped to Wellcome Trust's priority areas within Infectious Diseases (tuberculosis, " +
       "cholera and vector-borne diseases) and Mental Health (anxiety, depression and psychosis), using GBD " +
-      "disease codes as a proxy. Shows how many publications report a funder, how many are Wellcome-funded, " +
+      "disease codes as a proxy. Shows how many publications report a funder, how many are Wellcome Trust-funded, " +
       "the top funders, study settings and trends. The findings are indicative rather than comprehensive.",
     figs: [
-      { file: "fig_wellcome_priority_themes_thumb.png", title: "Wellcome priority themes" },
-      { file: "wellcome_priority_themes.html", html: true, bare: true, title: "Wellcome priority themes" }
+      { file: "fig_wellcome_priority_themes_thumb.png", title: "Wellcome Trust priority themes" },
+      { file: "wellcome_priority_themes.html", html: true, bare: true, title: "Wellcome Trust priority themes" }
     ]
   };
   // Thematic sections hidden from the site, and figures moved to one other
@@ -2094,7 +2094,7 @@ if (typeof document !== "undefined") {
           "they may still acknowledge funding in their full text, which this map did not screen.",
           "Funder names were grouped by sector with keyword rules: government and multilateral (public research funders " +
           "such as the NIHR, NIH and NSFC, ministries and agencies such as the WHO), academic and non-profit " +
-          "(universities, university hospitals, foundations and charities such as the Gates Foundation and Wellcome) and " +
+          "(universities, university hospitals, foundations and charities such as the Gates Foundation and Wellcome Trust) and " +
           "private companies. Names no rule matches are unclassified. Many studies name more than one funder, so the bars " +
           "add up to more than 100%. The Research funding section shows the top funders and the types by income group."
         ]

@@ -36,6 +36,18 @@ if "--docs" in sys.argv:
 # appear in it verbatim.
 FEATURES = [
     {
+        "name": "Wellcome Trust naming in the current priority-themes analysis",
+        "added": "2 Dec 2026 (owner request)",
+        "needs": {
+            "app.js": ['title: "Wellcome Trust priority themes"'],
+            "figures/wellcome_priority_themes.html": [
+                "<title>Wellcome Trust priority themes</title>",
+                "WT = Wellcome Trust.",
+                "WT-funded",
+            ],
+        },
+    },
+    {
         "name": "Funder types: Overview card by funder type, and 'by type of funder' figure on Research funding",
         "added": "1 Dec 2026 (restored at the SME's request)",
         "needs": {

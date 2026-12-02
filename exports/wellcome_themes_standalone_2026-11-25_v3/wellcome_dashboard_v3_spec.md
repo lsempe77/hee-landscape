@@ -168,3 +168,8 @@ Keep original source files unchanged. Preserve excluded data in those sources or
 - [ ] Original files preserved; no fabricated counts or unsupported methodological decisions.
 
 Deliver v3 HTML and a short implementation report specifying source files and dataset version, the approved crosswalk and exclusions, recalculated totals and reconciliation checks, chosen annual/cumulative axis limits and chart proportions, technical tests actually performed and their outcomes, and unresolved data or methodological requirements. Distinguish verified results from untested functionality. If final results are blocked, label the output as provisional and explain what is needed to complete it.
+
+## Naming amendment (owner, 2 Dec 2026)
+
+Use Wellcome Trust throughout the current analysis. WT may be used in compact labels after definition.
+Burroughs Wellcome Fund retains its distinct name. This changes display naming, not funder identification or scope.

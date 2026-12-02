@@ -31,6 +31,7 @@ exports/wellcome_themes_v13_build/
 exports/wellcome_themes_v14_build/
 exports/wellcome_themes_v15_build/
 exports/wellcome_themes_v16_build/
+exports/wellcome_themes_v17_build/
 
 # Saved copies of Wellcome/WHO web pages (third-party content; kept locally as evidence, cited by URL in the v3 report)
 exports/wellcome_themes_standalone_2026-11-25_v3/*.pdf
