@@ -1,0 +1,42 @@
+Warning message:
+package 'dplyr' was built under R version 4.5.3 
+Warning message:
+package 'jsonlite' was built under R version 4.5.3 
+Warning message:
+package 'readr' was built under R version 4.5.3 
+study texts: 59898 eligible; titles 59898; abstracts 59898 (0 missing -> title only, a = null); 59399 exceeded the 300-char cap
+consistency: income mismatches=0 region mismatches=0 year mismatches=0 dup(record,iso3)=0
+drill payload: 153 country files, 41731 records, 41598 truncated (cut=300), stale removed 0; raw 18.46 MB, gzip 6.02 MB
+round-trip: studies/geo/disease exact; countries pop/studies exact; doubles max rel diff 4.81e-15
+countries.json scientific-notation numbers: 0
+landscape fixtures: IND n_drill=805 n_trunc=804 | NGA n_drill=183 n_trunc=183 | IND disease rows=735 NGA disease rows=171
+S1  v_studies=59898 v_countries=153
+S2  v_studies=8 v_countries=5
+S2b v_studies=307 v_countries=24
+S3  v_studies=1462 v_countries=37
+Warning message:
+S2 discrepancy vs the task brief: the brief expected S2 (full filter stack) == 168, but 168 is reproduced exactly by S2b (years+disease+income only); the full S2 stack gives 7 on this bundle. Both are shipped; see webapp/fixtures_meta.json and DATA_CONTRACT.md. 
+IND c_signals: model-based=45.2174% peer=50.7678% | OA n=714/1954
+IND c_methods y_order=Cost-effectiveness > Cost-utility > Cost-consequence > Cost-benefit > None > Unclear > Cost-minimisation > Budget impact > Cost of illness | c_benchmark n_points=40 median_per100k=0.331754
+NGA c_signals: model-based=58.4699% peer=50.7678% | OA n=159/1954
+NGA c_methods y_order=Cost-effectiveness > Cost-utility > Cost-consequence > Cost-benefit > None > Unclear > Cost-minimisation > Budget impact > Cost of illness | c_benchmark n_points=40 median_per100k=0.331754
+fixtures round-trip: OK (incl. c_methods/c_signals/c_benchmark)
+landscape round-trip: OK (IND/NGA eval_mix, disease_mix, cross, drill counts)
+null-contract guard: 0 "NA"/"NaN" string tokens across 161 files
+[1] TRUE TRUE TRUE TRUE TRUE TRUE
+site sync: 6 webapp/data/*.json -> webapp/site/data/
+drill site sync: 153 files -> webapp/site/data/drill/ (0 stale removed)
+figure sync: 0 bundle/www/*.webp -> webapp/site/figures/ (0 differed, 0 new)
+webapp/data/dict.json                     5.9 KB
+webapp/data/studies.json               1802.6 KB
+webapp/data/geo.json                    559.9 KB
+webapp/data/disease.json                428.4 KB
+webapp/data/countries.json               41.1 KB
+webapp/data/content.json                 36.0 KB
+webapp/fixtures.json                     35.1 KB
+webapp/fixtures_meta.json                 2.3 KB
+data/ total: 2.94 MB (target < 4 MB) OK
+drill raw  18.46 MB | 153 files | median 11.5 KB | largest 4337.6 KB (USA.json)
+drill gzip 6.02 MB | cut 300 chars | 41598 truncated records | budget OK
+all data raw (core + drill): 21.40 MB
+done.

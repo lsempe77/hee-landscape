@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THE GLOBAL HEALTH RESEARCH GAP</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,700;1,6..72,400&display=swap"
+    rel="stylesheet"
+  />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: "#FAF7F2",
+            panel: "#F3EFE8",
+            panelBound: "#EFEBE0",
+            rule: "#DDD5C7",
+            ink: "#141414",
+            muted: "#5C5852",
+            ncd: "#1F5A7A",
+            comm: "#C2592B",
+            inj: "#5E4B7A",
+          },
+          fontFamily: {
+            serif: ["Newsreader", "Georgia", "serif"],
+            sans: ["Inter", "system-ui", "-apple-system", "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    html,
+    body {
+      background-color: #FAF7F2;
+      color: #141414;
+      font-family: "Inter", system-ui, -apple-system, sans-serif;
+    }
+
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Crisp print/editorial sheet presentation at wide viewports */
+    .editorial-sheet {
+      width: 100%;
+      max-width: 1540px;
+      margin: 0 auto;
+    }
+
+    svg text {
+      user-select: none;
+    }
+  </style>
+</head>
+<body class="bg-paper text-ink antialiased py-8 px-4 sm:px-6 lg:px-8">
+  <article class="editorial-sheet bg-paper border border-rule rounded-xl p-6 sm:p-8 lg:p-10 shadow-sm">
+    <!-- Top Editorial Header -->
+    <header class="border-b-2 border-ink pb-6 mb-6">
+      <div class="flex flex-wrap items-center justify-between gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-muted mb-3">
+        <span>Global Burden of Disease (GBD 2023) Research Mapping</span>
+        <span class="tabular-nums">Base: 47,096 of 56,349 Studies</span>
+      </div>
+
+      <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold tracking-[-0.02em] leading-[1.08] text-ink mb-3">
+        THE GLOBAL HEALTH RESEARCH GAP
+      </h1>
+
+      <p class="font-serif text-base sm:text-lg leading-relaxed text-[#2C2A27] max-w-6xl">
+        Share of disease-coded studies (<span class="font-semibold text-ink tabular-nums">n = 47,096</span> of
+        <span class="font-semibold text-ink tabular-nums">56,349</span> total studies), directional income lean toward
+        higher- or lower-income country settings, and specific granular research topics with the highest income concentration.
+      </p>
+    </header>
+
+    <!-- Static Summary & Group Legend Strip -->
+    <section
+      aria-label="Summary and disease group legend"
+      class="grid grid-cols-1 lg:grid-cols-12 gap-4 bg-panel border border-rule rounded-lg p-4 sm:p-5 mb-8"
+    >
+      <div class="lg:col-span-7 flex flex-col justify-center gap-2">
+        <div class="text-[11px] font-bold uppercase tracking-[0.12em] text-muted flex items-center gap-2">
+          <span>Panels 1 &amp; 2 (Unified Macro View): GBD Group Share + Directional Income Lean</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs font-medium text-ink">
+          <span class="inline-flex items-center gap-2">
+            <span class="inline-block w-3.5 h-3.5 rounded-sm bg-ncd"></span>
+            <span>Non-Communicable Diseases</span>
+          </span>
+          <span class="inline-flex items-center gap-2">
+            <span class="inline-block w-3.5 h-3.5 rounded-sm bg-comm"></span>
+            <span>Communicable &amp; Nutritional</span>
+          </span>
+          <span class="inline-flex items-center gap-2">
+            <span class="inline-block w-3.5 h-3.5 rounded-sm bg-inj"></span>
+            <span>Injuries</span>
+          </span>
+          <span class="inline-flex items-center gap-1.5 text-muted pl-2 border-l border-rule">
+            <span class="inline-block w-2.5 h-2.5 rounded-full bg-ink"></span>
+            <span>Black Dumbbell = Macro Income Skew</span>
+          </span>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 flex flex-col justify-center lg:border-l lg:border-rule lg:pl-5 gap-1">
+        <div class="text-[11px] font-bold uppercase tracking-[0.12em] text-muted">
+          Panels 3 &amp; 4 (Right Column): Topics &amp; Intervention Split
+        </div>
+        <div class="flex items-center justify-between text-xs font-semibold text-ink">
+          <span class="text-ncd">● High-Income / HIC Share</span>
+          <span class="text-comm">● LMIC Share</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Static Four-Panel SVG Visualization Container -->
+    <section aria-label="Four-panel chart of disease study share, income lean, granular topic extremes, and intervention types" class="overflow-x-auto">
+      <div class="min-w-[1380px]">
+        <svg
+          id="static-gbd-chart"
+          viewBox="0 0 1520 1320"
+          width="100%"
+          height="auto"
+          role="img"
+          aria-labelledby="chart-title chart-desc"
+          class="block w-full h-auto"
+        >
+          <title id="chart-title">THE GLOBAL HEALTH RESEARCH GAP</title>
+          <desc id="chart-desc">
+            Static editorial chart. Panels 1 and 2 are bound in a unified card showing study share by GBD group and black directional income lean; Panel 3 shows ranked dot-lollipop micro-topics; Panel 4 shows a compact 3x3 micro-dot matrix of intervention types and LMIC share.
+          </desc>
+          <!-- Populated cleanly via static SVG generation script below -->
+        </svg>
+      </div>
+    </section>
+
+    <!-- Source & Methodology Footnote -->
+    <footer class="mt-8 pt-5 border-t border-rule text-xs text-muted leading-relaxed space-y-1.5">
+      <p>
+        <strong class="text-ink">Disease groups &amp; coding:</strong> GBD 2023 causes coded from each study’s title and
+        abstract. Base is <strong class="text-ink tabular-nums">47,096</strong> disease-coded studies out of
+        <strong class="text-ink tabular-nums">56,349</strong> total studies. Multi-tag studies cause group shares to sum to >100%.
+      </p>
+      <p>
+        <strong class="text-ink">Micro-topic extremes (Panel 3):</strong> Displayed via ranked dot-lollipop range plots. Dashed vertical guide marks the 75% HIC benchmark (blue) and 27% LMIC baseline (terracotta).
+      </p>
+      <p>
+        <strong class="text-ink">Intervention types (Panel 4):</strong> Compact 3×3 micro-dot matrix (100 micro-dots per intervention) showing proportional split between LMIC settings (terracotta) and high-income settings (blue), alongside total study counts.
+      </p>
+    </footer>
+  </article>
+
+  <script>
+    /**
+     * Static SVG renderer for the editorial visualization with unified Panel 1+2 card,
+     * dot-lollipop Panel 3, and compact 3x3 micro-dot Panel 4 below Panel 3.
+     */
+    (function renderStaticEditorialChart() {
+      const svgNS = "http://www.w3.org/2000/svg";
+      const svg = document.getElementById("static-gbd-chart");
+      if (!svg) return;
+
+      const COLORS = {
+        ncd: "#1F5A7A",      // Deep editorial teal-blue
+        comm: "#C2592B",     // Warm terracotta/rust
+        inj: "#5E4B7A",      // Slate-plum
+        black: "#141414",    // Crisp black for Panel 2
+        grid: "#E2DACD",
+        boundBg: "#F2EBE0",
+        boundBorder: "#DCD2C2",
+        axisRule: "#B8AFA0",
+        panelBg: "#F5F1EA",
+        mutedText: "#5C5852"
+      };
+
+      const groups = [
+        {
+          key: "ncd",
+          title: "NON-COMMUNICABLE DISEASES (NCDs)",
+          color: COLORS.ncd,
+          items: [
+            { name: "Cancers (neoplasms)", share: 21, skew: -0.22 },
+            { name: "Cardiovascular", share: 11, skew: -0.78 },
+            { name: "Diabetes & kidney", share: 7, skew: -0.18 },
+            { name: "Other non-communicable", share: 7, skew: -0.10 },
+            { name: "Digestive", share: 7, skew: 0.25 },
+            { name: "Musculoskeletal", share: 6, skew: -0.82 },
+            { name: "Mental disorders", share: 5, skew: -0.92 },
+            { name: "Neurological", share: 4, skew: -0.74 },
+            { name: "Chronic respiratory", share: 3, skew: -0.32 },
+            { name: "Eye and ear", share: 2, skew: -0.35 },
+            { name: "Skin", share: 2, skew: -0.85 },
+            { name: "Substance use", share: 1, skew: -0.95 }
+          ]
+        },
+        {
+          key: "comm",
+          title: "COMMUNICABLE, MATERNAL, NEONATAL & NUTRITIONAL",
+          color: COLORS.comm,
+          items: [
+            { name: "Respiratory Infections & TB", share: 7, skew: 0.52 },
+            { name: "Other infectious", share: 4, skew: 0.56 },
+            { name: "HIV / AIDS & STIs", share: 3, skew: 0.96 },
+            { name: "Maternal & neonatal", share: 2, skew: 0.62 },
+            { name: "Malaria & neglected tropical diseases", share: 2, skew: 1.48 },
+            { name: "Infection, type not stated", share: 2, skew: 0.36 },
+            { name: "Enteric (diarrhoeal) infections", share: 1, skew: 1.28 },
+            { name: "Nutritional deficiencies", share: 1, skew: 1.35 }
+          ]
+        },
+        {
+          key: "inj",
+          title: "INJURIES",
+          color: COLORS.inj,
+          items: [
+            { name: "Unintentional injuries", share: 4, skew: -0.24 },
+            { name: "Injury, cause not stated", share: 3, skew: -0.20 }
+          ]
+        }
+      ];
+
+      // Granular topics dataset for Panel 3 (Dot Lollipop Range Strip)
+      const topHicTopics = [
+        { topic: "dementia; alzheimer", n: 390, pct: 96 },
+        { topic: "opioid; naloxone", n: 162, pct: 96 },
+        { topic: "weight; physical activity", n: 174, pct: 95 },
+        { topic: "ecmo; cardiac arrest", n: 124, pct: 94 },
+        { topic: "aaa; aortic", n: 117, pct: 92 },
+        { topic: "cpap; sleep", n: 116, pct: 92 },
+        { topic: "alcohol; substance", n: 196, pct: 92 },
+        { topic: "knee; arthroplasty", n: 552, pct: 91 },
+        { topic: "lumbar; fusion", n: 322, pct: 91 },
+        { topic: "incontinence; urinary", n: 231, pct: 90 },
+        { topic: "cancer; oncology", n: 199, pct: 90 },
+        { topic: "palliative; hospice", n: 148, pct: 90 }
+      ];
+
+      const topLmicTopics = [
+        { topic: "vitamin; stunting", n: 241, pct: 87 },
+        { topic: "malaria; dengue", n: 411, pct: 83 },
+        { topic: "tuberculosis; xpert", n: 485, pct: 69 },
+        { topic: "chemotherapy; plus chem.", n: 247, pct: 64 },
+        { topic: "eradication; gastric cancer", n: 154, pct: 56 },
+        { topic: "hiv; prep", n: 1082, pct: 54 },
+        { topic: "water; sanitation", n: 140, pct: 50 },
+        { topic: "pollution; air", n: 398, pct: 49 },
+        { topic: "sorafenib; hcc", n: 209, pct: 45 },
+        { topic: "hpv; vaccination", n: 323, pct: 45 },
+        { topic: "nsclc; erlotinib", n: 198, pct: 44 },
+        { topic: "vaccination; vaccine", n: 383, pct: 41 }
+      ];
+
+      // Compact Panel 4 dataset: 9 intervention categories with LMIC share and study volume
+      const interventions = [
+        { name: "Pharmaceuticals", lmicPct: 31, studies: "9,917 studies" },
+        { name: "Surgery & procedures", lmicPct: 23, studies: "3,638 studies" },
+        { name: "Screening & diagnosis", lmicPct: 24, studies: "3,575 studies" },
+        { name: "Care models & organisation", lmicPct: 23, studies: "3,272 studies" },
+        { name: "Behavioural & preventive", lmicPct: 23, studies: "2,501 studies" },
+        { name: "Devices & supplies", lmicPct: 18, studies: "2,089 studies" },
+        { name: "Vaccines", lmicPct: 42, studies: "1,667 studies" },
+        { name: "Financing & payment policy", lmicPct: 33, studies: "1,051 studies" },
+        { name: "Other", lmicPct: 29, studies: "187 studies" }
+      ];
+
+      // Geometry for Unified Card (Panels 1+2), Panel 3, and Panel 4
+      const CARD_12_X = 14;
+      const CARD_12_W = 970;
+
+      const LEFT_LABEL_X = 260;
+      const BAR_START_X = 276;
+      const BAR_MAX_WIDTH = 290;
+      const MAX_SHARE_DOMAIN = 25;
+
+      const SKEW_PANEL_X = 625;
+      const SKEW_PANEL_W = 335;
+      const SKEW_ZERO_X = SKEW_PANEL_X + SKEW_PANEL_W / 2;
+      const MAX_SKEW_DOMAIN = 1.6;
+
+      const TOPIC_PANEL_X = 1015;
+      const TOPIC_PANEL_W = 490;
+      const TOPIC_DOT_START_X = TOPIC_PANEL_X + 215;
+      const TOPIC_DOT_MAX_W = 210;
+
+      const ROW_HEIGHT = 34;
+      const BAR_HEIGHT = 18;
+      const SECTION_HEADER_H = 44;
+      const SECTION_GAP = 22;
+
+      function createEl(tag, attrs = {}, textContent = null) {
+        const el = document.createElementNS(svgNS, tag);
+        for (const [k, v] of Object.entries(attrs)) {
+          el.setAttribute(k, v);
+        }
+        if (textContent !== null) {
+          el.textContent = textContent;
+        }
+        return el;
+      }
+
+      function shareToWidth(pct) {
+        return (pct / MAX_SHARE_DOMAIN) * BAR_MAX_WIDTH;
+      }
+
+      function skewToX(val) {
+        return SKEW_ZERO_X + (val / MAX_SKEW_DOMAIN) * (SKEW_PANEL_W / 2 - 20);
+      }
+
+      function topicPctToX(pct) {
+        return TOPIC_DOT_START_X + (pct / 100) * TOPIC_DOT_MAX_W;
+      }
+
+      let totalRows = 0;
+      groups.forEach((g) => { totalRows += g.items.length; });
+      const HEADER_BLOCK_H = 68;
+      const FOOTER_AXIS_H = 54;
+      const bodyHeight =
+        groups.length * SECTION_HEADER_H +
+        (groups.length - 1) * SECTION_GAP +
+        totalRows * ROW_HEIGHT;
+
+      // Reserve clean vertical space inside the right column for Panel 3 and compact Panel 4
+      const PANEL4_H = 268;
+      const PANEL3_GAP = 14;
+      const PANEL3_H = bodyHeight - PANEL4_H - PANEL3_GAP;
+      const computedHeight = HEADER_BLOCK_H + bodyHeight + FOOTER_AXIS_H;
+
+      svg.setAttribute("viewBox", `0 0 1520 ${computedHeight}`);
+
+      // STRUCTURAL CHANGE 1: Unified Container Card for Panel 1 & Panel 2
+      svg.appendChild(
+        createEl("rect", {
+          x: CARD_12_X,
+          y: HEADER_BLOCK_H - 14,
+          width: CARD_12_W,
+          height: bodyHeight + 16,
+          rx: 10,
+          fill: COLORS.boundBg,
+          stroke: COLORS.boundBorder,
+          "stroke-width": 1.25
+        })
+      );
+
+      // Panel 3 Background Card (Upper Right)
+      const panel3TopY = HEADER_BLOCK_H - 14;
+      svg.appendChild(
+        createEl("rect", {
+          x: TOPIC_PANEL_X,
+          y: panel3TopY,
+          width: TOPIC_PANEL_W,
+          height: PANEL3_H,
+          rx: 10,
+          fill: COLORS.panelBg,
+          stroke: COLORS.boundBorder,
+          "stroke-width": 1.25
+        })
+      );
+
+      // Panel 4 Background Card (Compact Below Panel 3)
+      const panel4TopY = panel3TopY + PANEL3_H + PANEL3_GAP;
+      svg.appendChild(
+        createEl("rect", {
+          x: TOPIC_PANEL_X,
+          y: panel4TopY,
+          width: TOPIC_PANEL_W,
+          height: PANEL4_H,
+          rx: 10,
+          fill: COLORS.panelBg,
+          stroke: COLORS.boundBorder,
+          "stroke-width": 1.25
+        })
+      );
+
+      // Headers: Panel 1
+      svg.appendChild(
+        createEl("text", { x: BAR_START_X, y: 22, fill: COLORS.ink, "font-size": "12", "font-weight": "700", "letter-spacing": "0.06em" }, "PANEL 1: STUDY SHARE (%)")
+      );
+      svg.appendChild(
+        createEl("text", { x: BAR_START_X, y: 39, fill: COLORS.mutedText, "font-size": "11", "font-weight": "500" }, "Multi-tag studies sum >100%")
+      );
+
+      // Headers: Panel 2 (Bound to Panel 1)
+      svg.appendChild(
+        createEl("text", { x: SKEW_ZERO_X, y: 22, "text-anchor": "middle", fill: COLORS.black, "font-size": "12", "font-weight": "700", "letter-spacing": "0.06em" }, "PANEL 2: MACRO INCOME LEAN")
+      );
+      svg.appendChild(
+        createEl("text", { x: SKEW_PANEL_X + 10, y: 39, "text-anchor": "start", fill: COLORS.black, "font-size": "11", "font-weight": "600" }, "← HIC")
+      );
+      svg.appendChild(
+        createEl("text", { x: SKEW_ZERO_X, y: 39, "text-anchor": "middle", fill: COLORS.black, "font-size": "11", "font-weight": "700" }, "0 (Balanced)")
+      );
+      svg.appendChild(
+        createEl("text", { x: SKEW_PANEL_X + SKEW_PANEL_W - 10, y: 39, "text-anchor": "end", fill: COLORS.black, "font-size": "11", "font-weight": "600" }, "LMIC →")
+      );
+
+      // Headers: Panel 3
+      svg.appendChild(
+        createEl("text", { x: TOPIC_PANEL_X + 16, y: 22, fill: COLORS.ink, "font-size": "12", "font-weight": "700", "letter-spacing": "0.06em" }, "PANEL 3: DEEP DIVE MICRO-TOPICS")
+      );
+      svg.appendChild(
+        createEl("text", { x: TOPIC_PANEL_X + 16, y: 39, fill: COLORS.mutedText, "font-size": "11", "font-weight": "500" }, "Ranked Dot-Lollipop Range Plot (% Income Concentration)")
+      );
+
+      // Panel 1 Gridlines
+      const panel12BottomY = HEADER_BLOCK_H + bodyHeight + 2;
+      [0, 5, 10, 15, 20, 25].forEach((tick) => {
+        const xPos = BAR_START_X + shareToWidth(tick);
+        svg.appendChild(
+          createEl("line", {
+            x1: xPos,
+            x2: xPos,
+            y1: HEADER_BLOCK_H - 12,
+            y2: panel12BottomY,
+            stroke: tick === 0 ? COLORS.axisRule : COLORS.grid,
+            "stroke-width": tick === 0 ? 1.25 : 1,
+            "stroke-dasharray": tick === 0 ? "none" : "3,3"
+          })
+        );
+      });
+
+      // Panel 2 Axis & Zero Line (Unified inside Card 1+2)
+      svg.appendChild(
+        createEl("line", {
+          x1: SKEW_ZERO_X,
+          x2: SKEW_ZERO_X,
+          y1: HEADER_BLOCK_H - 12,
+          y2: panel12BottomY,
+          stroke: COLORS.black,
+          "stroke-width": 1.6
+        })
+      );
+
+      // Panel 3 Reference Guide Lines (bounded cleanly to Panel 3 card)
+      const panel3BottomY = panel3TopY + PANEL3_H - 10;
+      [0, 25, 50, 75, 100].forEach((tick) => {
+        const xPos = topicPctToX(tick);
+        svg.appendChild(
+          createEl("line", {
+            x1: xPos,
+            x2: xPos,
+            y1: panel3TopY + 12,
+            y2: panel3BottomY,
+            stroke: tick === 75 || tick === 25 ? COLORS.axisRule : COLORS.grid,
+            "stroke-width": tick === 75 ? 1.25 : 0.8,
+            "stroke-dasharray": tick === 0 || tick === 100 ? "none" : "2,3"
+          })
+        );
+      });
+
+      // Render Panels 1 & 2 (Bound Together)
+      let cursorY = HEADER_BLOCK_H;
+
+      groups.forEach((group, groupIdx) => {
+        if (groupIdx > 0) cursorY += SECTION_GAP;
+
+        // Section Header across Card 1+2
+        svg.appendChild(
+          createEl("rect", {
+            x: 24,
+            y: cursorY,
+            width: CARD_12_W - 48,
+            height: 28,
+            rx: 4,
+            fill: group.color,
+            "fill-opacity": 0.14,
+            stroke: group.color,
+            "stroke-width": 1
+          })
+        );
+
+        svg.appendChild(
+          createEl("rect", { x: 24, y: cursorY, width: 6, height: 28, rx: 2, fill: group.color })
+        );
+
+        svg.appendChild(
+          createEl("text", { x: 38, y: cursorY + 18, fill: group.color, "font-size": "11.5", "font-weight": "700", "letter-spacing": "0.06em" }, group.title)
+        );
+
+        cursorY += SECTION_HEADER_H;
+
+        group.items.forEach((item) => {
+          const rowMidY = cursorY + ROW_HEIGHT / 2;
+          const barY = rowMidY - BAR_HEIGHT / 2;
+          const barW = shareToWidth(item.share);
+          const barEndX = BAR_START_X + barW;
+          const dotX = skewToX(item.skew);
+
+          // Subtle background row strip
+          svg.appendChild(
+            createEl("rect", {
+              x: 24,
+              y: cursorY + 2,
+              width: CARD_12_W - 48,
+              height: ROW_HEIGHT - 4,
+              rx: 3,
+              fill: "#EAE3D6",
+              "fill-opacity": 0.4
+            })
+          );
+
+          // Connecting bridge line from Panel 1 bar end to Panel 2 dumbbell dot
+          svg.appendChild(
+            createEl("line", {
+              x1: barEndX + 35,
+              x2: SKEW_PANEL_X - 10,
+              y1: rowMidY,
+              y2: rowMidY,
+              stroke: COLORS.axisRule,
+              "stroke-width": 0.8,
+              "stroke-dasharray": "2,2"
+            })
+          );
+
+          // Panel 1: Disease label
+          svg.appendChild(
+            createEl("text", { x: LEFT_LABEL_X, y: rowMidY + 4, "text-anchor": "end", fill: COLORS.ink, "font-size": "12", "font-weight": "500" }, item.name)
+          );
+
+          // Panel 1: Bar & percentage
+          svg.appendChild(
+            createEl("rect", { x: BAR_START_X, y: barY, width: Math.max(barW, 4), height: BAR_HEIGHT, rx: 2.5, fill: group.color })
+          );
+          svg.appendChild(
+            createEl("text", { x: BAR_START_X + barW + 6, y: rowMidY + 4, fill: COLORS.ink, "font-size": "11.5", "font-weight": "700", class: "tabular-nums" }, `${item.share}%`)
+          );
+
+          // Panel 2: Black dumbbell stem & dot
+          svg.appendChild(
+            createEl("line", { x1: SKEW_ZERO_X, x2: dotX, y1: rowMidY, y2: rowMidY, stroke: COLORS.black, "stroke-width": 1.8 })
+          );
+          svg.appendChild(
+            createEl("circle", { cx: dotX, cy: rowMidY, r: 5, fill: COLORS.black })
+          );
+
+          cursorY += ROW_HEIGHT;
+        });
+      });
+
+      // STRUCTURAL CHANGE 2: Panel 3 Deep Dive via Ranked Dot-Lollipop Range Plot
+      let topicY = panel3TopY + 24;
+      const topicStep = Math.min(18.5, (PANEL3_H - 115) / (topHicTopics.length + topLmicTopics.length));
+
+      // Section Header: Top HIC Topics
+      svg.appendChild(
+        createEl("text", { x: TOPIC_PANEL_X + 16, y: topicY, fill: COLORS.ncd, "font-size": "10.5", "font-weight": "700", "letter-spacing": "0.06em" }, "TOP TOPICS WITH HIGHEST HIGH-INCOME SHARE")
+      );
+      topicY += 15;
+
+      topHicTopics.forEach((t) => {
+        const dotX = topicPctToX(t.pct);
+        const baselineX = topicPctToX(0);
+
+        svg.appendChild(
+          createEl("line", { x1: baselineX, x2: dotX, y1: topicY, y2: topicY, stroke: COLORS.ncd, "stroke-width": 1.4, "stroke-opacity": 0.38 })
+        );
+        svg.appendChild(
+          createEl("circle", { cx: dotX, cy: topicY, r: 4, fill: COLORS.ncd })
+        );
+        svg.appendChild(
+          createEl("text", { x: TOPIC_DOT_START_X - 10, y: topicY + 3.5, "text-anchor": "end", fill: COLORS.ink, "font-size": "10.5", "font-weight": "500" }, `${t.topic} (n=${t.n})`)
+        );
+        svg.appendChild(
+          createEl("text", { x: dotX + 7, y: topicY + 3.5, fill: COLORS.ncd, "font-size": "10", "font-weight": "700", class: "tabular-nums" }, `${t.pct}%`)
+        );
+
+        topicY += topicStep;
+      });
+
+      topicY += 10;
+
+      // Section Header: Top LMIC Topics
+      svg.appendChild(
+        createEl("text", { x: TOPIC_PANEL_X + 16, y: topicY, fill: COLORS.comm, "font-size": "10.5", "font-weight": "700", "letter-spacing": "0.06em" }, "TOP TOPICS WITH HIGHEST LOW- & MIDDLE-INCOME SHARE")
+      );
+      topicY += 15;
+
+      topLmicTopics.forEach((t) => {
+        const dotX = topicPctToX(t.pct);
+        const baselineX = topicPctToX(0);
+
+        svg.appendChild(
+          createEl("line", { x1: baselineX, x2: dotX, y1: topicY, y2: topicY, stroke: COLORS.comm, "stroke-width": 1.4, "stroke-opacity": 0.38 })
+        );
+        svg.appendChild(
+          createEl("circle", { cx: dotX, cy: topicY, r: 4, fill: COLORS.comm })
+        );
+        svg.appendChild(
+          createEl("text", { x: TOPIC_DOT_START_X - 10, y: topicY + 3.5, "text-anchor": "end", fill: COLORS.ink, "font-size": "10.5", "font-weight": "500" }, `${t.topic} (n=${t.n})`)
+        );
+        svg.appendChild(
+          createEl("text", { x: dotX + 7, y: topicY + 3.5, fill: COLORS.comm, "font-size": "10", "font-weight": "700", class: "tabular-nums" }, `${t.pct}%`)
+        );
+
+        topicY += topicStep;
+      });
+
+      // Panel 3 axis ticks inside bottom of Panel 3 card
+      const p3AxisY = panel3TopY + PANEL3_H - 8;
+      [0, 50, 100].forEach((tick) => {
+        const xPos = topicPctToX(tick);
+        svg.appendChild(
+          createEl("text", { x: xPos, y: p3AxisY, "text-anchor": "middle", fill: COLORS.mutedText, "font-size": "9.5", "font-weight": "600", class: "tabular-nums" }, `${tick}%`)
+        );
+      });
+
+      // STRUCTURAL CHANGE 3: Compact Panel 4 below Panel 3 (3x3 micro-dot matrix)
+      const p4PadX = 14;
+      const p4HeaderY = panel4TopY + 18;
+      svg.appendChild(
+        createEl("text", { x: TOPIC_PANEL_X + p4PadX, y: p4HeaderY, fill: COLORS.ink, "font-size": "11", "font-weight": "700", "letter-spacing": "0.06em" }, "PANEL 4: INTERVENTION TYPE & LMIC SHARE")
+      );
+      svg.appendChild(
+        createEl("text", { x: TOPIC_PANEL_X + TOPIC_PANEL_W - p4PadX, y: p4HeaderY, "text-anchor": "end", fill: COLORS.mutedText, "font-size": "9.5", "font-weight": "600" }, "10×10 dots · LMIC vs HIC")
+      );
+
+      const gridCols = 3;
+      const cellGapX = 10;
+      const cellGapY = 8;
+      const cellW = (TOPIC_PANEL_W - p4PadX * 2 - cellGapX * (gridCols - 1)) / gridCols;
+      const gridTopY = panel4TopY + 26;
+      const cellH = (PANEL4_H - 36 - cellGapY * 2) / 3;
+
+      const dotCols = 10;
+      const dotRows = 10;
+      const dotPitchX = 3.6;
+      const dotPitchY = 3.6;
+      const dotRadius = 1.35;
+
+      interventions.forEach((inv, idx) => {
+        const col = idx % gridCols;
+        const row = Math.floor(idx / gridCols);
+        const cx = TOPIC_PANEL_X + p4PadX + col * (cellW + cellGapX);
+        const cy = gridTopY + row * (cellH + cellGapY);
+
+        // Clean mini-card cell
+        svg.appendChild(
+          createEl("rect", {
+            x: cx,
+            y: cy,
+            width: cellW,
+            height: cellH,
+            rx: 5,
+            fill: COLORS.boundBg,
+            stroke: COLORS.boundBorder,
+            "stroke-width": 0.9
+          })
+        );
+
+        // Micro-dot block on left of cell
+        const matrixX = cx + 7;
+        const matrixY = cy + (cellH - (dotRows - 1) * dotPitchY) / 2;
+        const lmicDots = Math.round(inv.lmicPct);
+
+        for (let d = 0; d < 100; d++) {
+          const dc = d % dotCols;
+          const dr = Math.floor(d / dotCols);
+          // Fill LMIC dots from bottom-up to echo horizontal split cleanly
+          const visualIndex = (dotRows - 1 - dr) * dotCols + dc;
+          const isLmic = visualIndex < lmicDots;
+          svg.appendChild(
+            createEl("circle", {
+              cx: matrixX + dc * dotPitchX,
+              cy: matrixY + dr * dotPitchY,
+              r: dotRadius,
+              fill: isLmic ? COLORS.comm : COLORS.ncd,
+              "fill-opacity": isLmic ? 0.92 : 0.72
+            })
+          );
+        }
+
+        // Right-aligned concise label, LMIC %, and study count
+        const textX = matrixX + dotCols * dotPitchX + 7;
+        const maxTextW = cx + cellW - textX - 5;
+        const shortName = inv.name.length > 21 ? `${inv.name.slice(0, 19)}…` : inv.name;
+
+        svg.appendChild(
+          createEl("text", {
+            x: textX,
+            y: cy + 16,
+            fill: COLORS.ink,
+            "font-size": "9.5",
+            "font-weight": "700",
+            textLength: shortName.length > 18 ? Math.min(maxTextW, shortName.length * 4.7) : undefined,
+            lengthAdjust: "spacingAndGlyphs"
+          }, shortName)
+        );
+        svg.appendChild(
+          createEl("text", { x: textX, y: cy + 29, fill: COLORS.comm, "font-size": "9.5", "font-weight": "700", class: "tabular-nums" }, `${inv.lmicPct}% LMICs`)
+        );
+        svg.appendChild(
+          createEl("text", { x: textX, y: cy + 41, fill: COLORS.mutedText, "font-size": "8.8", "font-weight": "500", class: "tabular-nums" }, inv.studies)
+        );
+      });
+
+      // Bottom Axis Labels (Aligned with Panels 1 & 2 below the unified card)
+      const axisY = computedHeight - 22;
+
+      [0, 5, 10, 15, 20, 25].forEach((tick) => {
+        const xPos = BAR_START_X + shareToWidth(tick);
+        svg.appendChild(
+          createEl("text", { x: xPos, y: axisY, "text-anchor": "middle", fill: COLORS.mutedText, "font-size": "11", "font-weight": "600", class: "tabular-nums" }, `${tick}%`)
+        );
+      });
+
+      [{ val: -1.5, text: "HIC lean" }, { val: 0, text: "0 (Balanced)" }, { val: 1.5, text: "LMIC lean" }].forEach((t) => {
+        const xPos = skewToX(t.val);
+        svg.appendChild(
+          createEl("text", { x: xPos, y: axisY, "text-anchor": "middle", fill: COLORS.black, "font-size": "11", "font-weight": "700" }, t.text)
+        );
+      });
+    })();
+  </script>
+</body>
+</html>
+<!-- ... existing code -->

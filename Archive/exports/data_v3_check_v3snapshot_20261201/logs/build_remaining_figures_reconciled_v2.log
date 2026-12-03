@@ -1,0 +1,29 @@
+Warning messages:
+1: package 'dplyr' was built under R version 4.5.3 
+2: package 'tidyr' was built under R version 4.5.3 
+3: package 'readr' was built under R version 4.5.3 
+4: package 'ggplot2' was built under R version 4.5.3 
+5: package 'scales' was built under R version 4.5.3 
+6: package 'sf' was built under R version 4.5.3 
+7: package 'rnaturalearth' was built under R version 4.5.3 
+8: package 'jsonlite' was built under R version 4.5.3 
+9: package 'patchwork' was built under R version 4.5.3 
+fig_growth.webp rebuilt
+paper02.webp rebuilt
+fig_intervention_decision.webp rebuilt
+fig_intervention_map.webp rebuilt
+Warning message:
+Removed 9093 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+fig_openaccess.webp rebuilt
+paper03.webp rebuilt
+paper07.webp rebuilt
+fig_injustice.webp rebuilt
+fig_funder_capacity.webp rebuilt
+fig_map_model.webp rebuilt
+fig_worldmap.webp rebuilt
+fig_dotmap.svg rebuilt
+fig_map_burden.webp rebuilt
+fig_map_openaccess.webp rebuilt
+fig_map_growth.webp rebuilt
+15 remaining figures rebuilt from current inputs.

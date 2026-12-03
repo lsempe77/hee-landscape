@@ -1,0 +1,22 @@
+region,country,mentions
+Americas,United States,9775
+Americas,Canada,2325
+Americas,Other,1699
+Europe,United Kingdom,5142
+Europe,Netherlands,1252
+Europe,Germany,1113
+Europe,Spain,1047
+Europe,Italy,931
+Europe,Other,4200
+Western Pacific,China,3647
+Western Pacific,Australia,1330
+Western Pacific,Japan,899
+Western Pacific,Other,2191
+Africa,South Africa,442
+Africa,Other,1768
+South-East Asia,India,764
+South-East Asia,Other,719
+Eastern Mediterranean,Iran,325
+Eastern Mediterranean,Pakistan,140
+Eastern Mediterranean,Egypt,101
+Eastern Mediterranean,Other,311

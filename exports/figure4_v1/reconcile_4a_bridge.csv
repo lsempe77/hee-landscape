@@ -1,0 +1,10 @@
+step,change,unit,causes,lo,hi
+S0,"Figure 3 v5 base: single-country evaluations with a GBD row, master income",studies,any,2317,25148
+S1,income from geo file with the 4a FY(Y+1) rule,studies,any,2317,25148
+S2,retain evaluations only (standalone reviews excluded),studies,any,2317,25148
+S3,restrict to publication years 2010-2023,studies,any,1806,19348
+S4,restrict to the 154 countries (>=1 million people),studies,any,1795,19182
+S5,restrict to studies with >=1 cause in the set (drops 'not stated'),studies,16,1569,15098
+S6,+ multi-country studies: one count per study per country (4a unit),pub-country counts,16,2126,16724
+S5,restrict to studies with >=1 cause in the set (drops 'not stated'),studies,22,1752,18505
+S6,+ multi-country studies: one count per study per country (4a unit),pub-country counts,22,2363,20404

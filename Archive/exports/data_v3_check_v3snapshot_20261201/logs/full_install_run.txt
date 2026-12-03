@@ -1,0 +1,31 @@
+  [ok] install_core: 5 core JSONs + 153 drill files -> docs/data (content.json untouched; 0 stale drill files kept: none)
+  [ok] apply_study_links (3s): record_id for 59,898 studies (38,364 also in the v2.1 site); DOI 54,247 (51,656 from the v3 master, 2,591 carried from v2.1); URL 4,376 (carried)
+  [ok] build_who_regions (11s): wrote C:\Users\Sawa\hee-landscape\data\hee_geo_long_v3_site.csv: 43,994 rows (2,051 with no country; 0 rows where the input's own who_region differed)
+  [ok] build_income_pubyear (8s): wrote C:\Users\Sawa\hee-landscape\data\hee_geo_long_v3_site.csv.tmp: 43,994 rows; 1,264 with a different group at publication, 11 not classified that 
+  [ok] build_country_income_pubyear (0s):   VNM: Lower middle income (current Upper middle income; 143/155 pairs)
+  [ok] apply_review_eval_type (2s): 10,088 review-only studies moved to 'Review (no evaluation type)'; 49,810 keep their evaluation type.
+  [ok] build_daly_filter (2s): DALY outcome recorded: 1,606 / 59,898 studies
+  [ok] build_disease_gbd_data (3s): wrote C:\Users\Sawa\hee-landscape\docs\data\disease_gbd.json: 52,245 pairs, 49,681 studies, 24 groups
+  [ok] build_funder_filter (3s): wrote C:\Users\Sawa\hee-landscape\docs\data\funders.json: 15,153 studies report a funder; 581 funders with >= 5 studies, 13,803 study-funder pairs; to
+  [ok] build_language_filter (2s): wrote C:\Users\Sawa\hee-landscape\docs\data\languages.json: English 46,426, German 32, Spanish 22, French 13, Korean 10, Portuguese 4, Russian 4, Hung
+  [ok] build_study_text (23s): 59898 studies in 30 files; 0 without title, 0 without abstract
+  [ok] build_region_disease_themes_who_ee (5s): wrote C:\Users\Sawa\hee-landscape\scripts\region_disease_themes_who_ee.json
+  [ok] build_glance_regions_who_v4 (3s):   WPR n=7,594 rate=1.15 utility=49% Comm=20% Non-=74% Inju=6%
+  [ok] build_gbd_figures (73s): wrote C:\Users\Sawa\hee-landscape\docs\data\figure_copy.json
+  [ok] build_income_pubyear_figures (24s): wrote C:\Users\Sawa\hee-landscape\docs\data\figure_updates.json
+  [ok] build_income_pubyear_figures_v2 (13s): wrote C:\Users\Sawa\hee-landscape\docs\data\figure_updates.json (fig_equity_time.webp caption)
+  [ok] create_intervention_mix_v2 (24s): wrote C:\Users\Sawa\hee-landscape\docs\figures\fig_intervention_mix_pubyear_v2.webp
+  [skip] create_theme_rank_v2: writes exports/ only; the site figure is build_income_pubyear_figures_v3's paper Figure 4
+  [ok] build_intervention_redesign_v3 (21s):   Other                        n=   880 L&MIC 35%
+  [ok] build_eval_type_figures (5s): fig_decision_time.webp -> fig_decision_time_v2.svg: Study summaries increasingly report what decision-makers need
+  [ok] build_authorship_figures (9s): fig_map_authorship.webp -> fig_map_authorship_v2.svg: Studies about countries in Africa are least likely to include a local author
+  [ok] build_denominator_audit_v2 (7s): }
+  [ok] build_research_burden_ratio_v2 (3s): C:\Users\Sawa\hee-landscape\docs\figures\fig_research_burden_ratio.svg
+  [ok] build_funder_scorecard_v3 (2s): C:\Users\Sawa\hee-landscape\docs\figures\fig_funder_scorecard_v2.svg
+  [ok] build_funder_scorecard_absolute_v2 (3s): C:\Users\Sawa\hee-landscape\docs\figures\fig_funder_scorecard_absolute.svg
+  [ok] build_remaining_figures_reconciled_v2 (66s): 15 remaining figures rebuilt from current inputs.
+  [ok] install_reconciled_figures (32s): installed 15 figures (15 gallery entries); 44 gallery figures checked, 0 missing
+  [ok] build_wellcome_funder_figure (16s): 15,153 of 59,898 studies name a funder; top: NIHR HTA Programme (951), NIHR (787), US NIH (703); 2 gallery entries updated; wrote fig_funder_funders.s
+  [ok] build_wellcome_themes_v16 (5s): C:\Users\Sawa\hee-landscape\exports\wellcome_themes_v16_build\wellcome_analysis.html
+  [ok] selection_flow (4s): wrote C:\Users\Sawa\hee-landscape\docs\figures\fig_selection_v3.svg; paper01 -> fig_selection_v3.svg; funnel 14 rows; 1 gallery entries; all boxes add
+all steps done.

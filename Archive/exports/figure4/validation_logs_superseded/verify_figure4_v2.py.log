@@ -1,0 +1,38 @@
+[inputs]
+  PASS  base n = 56,349
+  PASS  154-country manifest hash  01d33542d475
+  PASS  max country-sum vs Global gap  0.385492%
+
+[16 causes] 4b/4c
+  PASS  kld_annual_16.csv: 14 rows x 16 cols  max |diff| = 1.55e-13 (chg_research_fixed_pct)
+  PASS  zero_research_causes empty in every year (16)
+  PASS  kld_cause_shares_16.csv: 224 rows x 4 cols  max |diff| = 1.11e-16 (p_dalys)
+  PASS  summary.json 4b/4c headline numbers (16)  max |diff| = 4.44e-14
+  PASS  2023 main endpoint and bias summary (16)  max |diff| = 1.10e-13
+  PASS  main/appendix role (16)
+
+[16 causes] 4a
+  PASS  4a weights sum to 1 per count (16, 20635 counts)
+  PASS  panel_a_annual_16.csv: 448 rows x 3 cols  max |diff| = 3.55e-15 (ratio)
+  PASS  panel_a_ratio_16.csv: 32 rows x 3 cols  max |diff| = 6.66e-16 (ratio)
+  PASS  summary.json 4a accounting (16)  {"counts_no_cause_in_set": 9866, "counts_low_lowermiddle": 2237, "counts_uppermiddle_high": 18398, "unique_studies_counted": 18709}
+  PASS  burden country-years excluded (16)  SSD 2010, SSD 2011, VEN 2021, VEN 2022, VEN 2023
+  headline: KLD 2010 0.218160  2019 0.151215  2021 0.164492  2023 0.173808
+
+[22 causes] 4b/4c
+  PASS  kld_annual_22.csv: 14 rows x 16 cols  max |diff| = 2.70e-13 (chg_research_fixed_pct)
+  PASS  zero_research_causes empty in every year (22)
+  PASS  kld_cause_shares_22.csv: 308 rows x 4 cols  max |diff| = 1.39e-16 (kld_term)
+  PASS  summary.json 4b/4c headline numbers (22)  max |diff| = 2.13e-14
+  PASS  2023 main endpoint and bias summary (22)  max |diff| = 6.39e-14
+  PASS  main/appendix role (22)
+
+[22 causes] 4a
+  PASS  4a weights sum to 1 per count (22, 24905 counts)
+  PASS  panel_a_annual_22.csv: 616 rows x 3 cols  max |diff| = 4.44e-15 (ratio)
+  PASS  panel_a_ratio_22.csv: 44 rows x 3 cols  max |diff| = 4.44e-16 (ratio)
+  PASS  summary.json 4a accounting (22)  {"counts_no_cause_in_set": 5596, "counts_low_lowermiddle": 2486, "counts_uppermiddle_high": 22419, "unique_studies_counted": 22704}
+  PASS  burden country-years excluded (22)  SSD 2010, SSD 2011, VEN 2021, VEN 2022, VEN 2023
+  headline: KLD 2010 0.238296  2019 0.180867  2021 0.194209  2023 0.227354
+
+ALL PASS

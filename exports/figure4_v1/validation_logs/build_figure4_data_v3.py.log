@@ -1,0 +1,7 @@
+[16 causes] KLD 2010 0.2080  2019 0.1493  2021 0.1723  2023 0.1759
+   change 2010-23: observed -15.4%  research fixed -38.2%  DALYs fixed +33.4%  (bias-adjusted observed -13.3%)
+   4a counts: {'counts_no_cause_in_set': 8605, 'counts_low_lowermiddle': 2126, 'counts_uppermiddle_high': 16724, 'unique_studies_counted': 17364}
+[22 causes] KLD 2010 0.2229  2019 0.1740  2021 0.1994  2023 0.2255
+   change 2010-23: observed +1.2%  research fixed -26.3%  DALYs fixed +34.4%  (bias-adjusted observed +4.3%)
+   4a counts: {'counts_no_cause_in_set': 4688, 'counts_uppermiddle_high': 20404, 'counts_low_lowermiddle': 2363, 'unique_studies_counted': 21063}
+wrote C:\Users\Sawa\hee-landscape\exports\figure4_v1

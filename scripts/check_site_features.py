@@ -36,6 +36,11 @@ if "--docs" in sys.argv:
 # appear in it verbatim.
 FEATURES = [
     {
+        "name": "KLD figures use evaluations only and offer publication-weighted mean views",
+        "added": "3 Dec 2026 (owner request)",
+        "needs": {"app.js": ["figure4_styled_22causes.png", "figure4_styled_16causes.png", "figure4_styled_22causes_weighted.png", "figure4_styled_16causes_weighted.png", "Economic evaluations only; standalone reviews excluded."]},
+    },
+    {
         "name": "Wellcome Trust naming in the current priority-themes analysis",
         "added": "2 Dec 2026 (owner request)",
         "needs": {

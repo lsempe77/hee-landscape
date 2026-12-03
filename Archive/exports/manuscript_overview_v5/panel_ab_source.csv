@@ -1,0 +1,23 @@
+l1,cause,label,n_studies,share_of_disease_coded,n_single_lo,n_single_hi,share_lo,share_hi,ratio_lo_hi,log2_ratio
+Non-communicable diseases,Neoplasms,Cancers (neoplasms),10108,0.2146,230,6425,0.0967,0.2378,0.407,-1.298
+Non-communicable diseases,Cardiovascular diseases,Cardiovascular,5048,0.1072,102,3047,0.0429,0.1128,0.380,-1.395
+Non-communicable diseases,Diabetes and kidney diseases,Diabetes & kidney,3324,0.0706,140,2158,0.0589,0.0799,0.737,-0.440
+Non-communicable diseases,Other non-communicable diseases,Other non-communicable,3317,0.0704,93,1768,0.0391,0.0654,0.598,-0.743
+Non-communicable diseases,Digestive diseases,Digestive,3102,0.0659,151,1647,0.0635,0.0610,1.042,0.059
+Non-communicable diseases,Musculoskeletal disorders,Musculoskeletal,2827,0.0600,33,1535,0.0139,0.0568,0.244,-2.033
+Non-communicable diseases,Mental disorders,Mental disorders,2282,0.0485,72,1329,0.0303,0.0492,0.616,-0.700
+Non-communicable diseases,Neurological disorders,Neurological,1651,0.0351,28,996,0.0118,0.0369,0.319,-1.646
+Non-communicable diseases,Chronic respiratory diseases,Chronic respiratory,1494,0.0317,19,915,0.0080,0.0339,0.236,-2.084
+Non-communicable diseases,Sense organ diseases,Eye and ear,901,0.0191,49,541,0.0206,0.0200,1.029,0.041
+Non-communicable diseases,Skin and subcutaneous diseases,Skin,887,0.0188,24,524,0.0101,0.0194,0.520,-0.942
+Non-communicable diseases,Substance use disorders,Substance use,559,0.0119,22,336,0.0093,0.0124,0.744,-0.427
+"Communicable, maternal, neonatal & nutritional",Respiratory infections and tuberculosis,Respiratory infections & TB,3274,0.0695,327,1893,0.1375,0.0701,1.963,0.973
+"Communicable, maternal, neonatal & nutritional",Other infectious diseases,Other infectious,1752,0.0372,134,1022,0.0563,0.0378,1.490,0.575
+"Communicable, maternal, neonatal & nutritional",HIV/AIDS and sexually transmitted infections,HIV/AIDS & STIs,1642,0.0349,317,825,0.1333,0.0305,4.366,2.126
+"Communicable, maternal, neonatal & nutritional",Maternal and neonatal disorders,Maternal & neonatal,1105,0.0235,185,525,0.0778,0.0194,4.004,2.001
+"Communicable, maternal, neonatal & nutritional",Neglected tropical diseases and malaria,Malaria & neglected tropical diseases,891,0.0189,283,212,0.1190,0.0078,15.167,3.923
+"Communicable, maternal, neonatal & nutritional","Infections, disease not stated","Infection, type not stated",732,0.0155,28,292,0.0118,0.0108,1.090,0.124
+"Communicable, maternal, neonatal & nutritional",Enteric infections,Enteric (diarrhoeal) infections,625,0.0133,131,240,0.0551,0.0089,6.202,2.633
+"Communicable, maternal, neonatal & nutritional",Nutritional deficiencies,Nutritional deficiencies,494,0.0105,148,145,0.0622,0.0054,11.597,3.536
+Injuries,Unintentional injuries,Unintentional injuries,1732,0.0368,40,843,0.0168,0.0312,0.539,-0.891
+Injuries,"Injuries, cause not stated","Injury, cause not stated",1375,0.0292,34,672,0.0143,0.0249,0.575,-0.799

@@ -1,0 +1,8 @@
+not ranked (broader GBD groups in gbd_l3): 4,963 codes, e.g. Injuries 1,464, Neoplasms 791, Communicable, maternal, neonatal, and nutritional diseases 790
+AFR n=1,787 coded=1,627: HIV/AIDS 27%; Tuberculosis 12%; Malaria 10%
+AMR n=12,323 coded=10,316: Diabetes 6%; Breast cancer 4%; Lower resp. infections 4%
+EMR n=824 coded=717: Diabetes 9%; Chronic liver disease 6%; Breast cancer 4%
+EUR n=11,803 coded=10,167: Diabetes 6%; Lower resp. infections 4%; Ischaemic heart disease 3%
+SEAR n=1,399 coded=1,209: Tuberculosis 8%; Diabetes 8%; HIV/AIDS 5%
+WPR n=7,594 coded=6,510: Lung cancer 6%; Diabetes 6%; Lower resp. infections 5%
+wrote C:\Users\Sawa\hee-landscape\scripts\region_disease_themes_who_ee.json

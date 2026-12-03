@@ -1,0 +1,1125 @@
+{
+ "base": "HEE v3b, economic evaluations",
+ "n_records": 56349,
+ "n_studies": 46261,
+ "n_disease_coded": 27465,
+ "n_disease_coded_any_geo": 39606,
+ "n_topics_formed": 105,
+ "grouping": {
+  "hi": [
+   "High income",
+   "Upper middle income"
+  ],
+  "lo": [
+   "Low income",
+   "Lower middle income"
+  ],
+  "income_column": "income_group_pubyear"
+ },
+ "A_B": {
+  "groups": [
+   {
+    "key": "ncd",
+    "title": "Non-communicable diseases",
+    "items": [
+     {
+      "cause": "Neoplasms",
+      "name": "Cancers (neoplasms)",
+      "n": 6167,
+      "share": 0.22454032404878937,
+      "n_lo": 214,
+      "n_hi": 5953,
+      "p_lo": 0.09236081139404402,
+      "p_hi": 0.23671862573564498,
+      "lean": -1.3578204737133288,
+      "ratio": 0.39017128925540384
+     },
+     {
+      "cause": "Cardiovascular diseases",
+      "name": "Cardiovascular",
+      "n": 2958,
+      "share": 0.1077007099945385,
+      "n_lo": 101,
+      "n_hi": 2857,
+      "p_lo": 0.04359085023737592,
+      "p_hi": 0.11360744393192301,
+      "lean": -1.3819601192709403,
+      "ratio": 0.3836971304758592
+     },
+     {
+      "cause": "Diabetes and kidney diseases",
+      "name": "Diabetes & kidney",
+      "n": 2151,
+      "share": 0.07831785909339159,
+      "n_lo": 135,
+      "n_hi": 2016,
+      "p_lo": 0.05826499784203712,
+      "p_hi": 0.08016542070940035,
+      "lean": -0.4603506075354488,
+      "ratio": 0.7268096060176337
+     },
+     {
+      "cause": "Digestive diseases",
+      "name": "Digestive",
+      "n": 1704,
+      "share": 0.06204259967231021,
+      "n_lo": 147,
+      "n_hi": 1557,
+      "p_lo": 0.0634441087613293,
+      "p_hi": 0.061913472244313664,
+      "lean": 0.035232834670964094,
+      "ratio": 1.0247221882658377
+     },
+     {
+      "cause": "Other non-communicable diseases",
+      "name": "Other non-communicable",
+      "n": 1696,
+      "share": 0.06175131986164209,
+      "n_lo": 90,
+      "n_hi": 1606,
+      "p_lo": 0.03884333189469141,
+      "p_hi": 0.06386193733100047,
+      "lean": -0.7172893622740029,
+      "ratio": 0.6082391721592153
+     },
+     {
+      "cause": "Musculoskeletal disorders",
+      "name": "Musculoskeletal",
+      "n": 1445,
+      "share": 0.05261241580192973,
+      "n_lo": 31,
+      "n_hi": 1414,
+      "p_lo": 0.013379369874838154,
+      "p_hi": 0.056227135358676635,
+      "lean": -2.071256375508887,
+      "ratio": 0.23795218784471703
+     },
+     {
+      "cause": "Mental disorders",
+      "name": "Mental disorders",
+      "n": 1285,
+      "share": 0.046786819588567265,
+      "n_lo": 72,
+      "n_hi": 1213,
+      "p_lo": 0.03107466551575313,
+      "p_hi": 0.04823445204390011,
+      "lean": -0.634325114764561,
+      "ratio": 0.6442421173867764
+     },
+     {
+      "cause": "Neurological disorders",
+      "name": "Neurological",
+      "n": 923,
+      "share": 0.0336064081558347,
+      "n_lo": 28,
+      "n_hi": 895,
+      "p_lo": 0.012084592145015106,
+      "p_hi": 0.035589311277238744,
+      "lean": -1.5582752311803778,
+      "ratio": 0.3395567857685362
+     },
+     {
+      "cause": "Chronic respiratory diseases",
+      "name": "Chronic respiratory",
+      "n": 848,
+      "share": 0.030875659930821045,
+      "n_lo": 19,
+      "n_hi": 829,
+      "p_lo": 0.008200258955545965,
+      "p_hi": 0.032964848099252424,
+      "lean": -2.007187059138528,
+      "ratio": 0.24875767456461997
+     },
+     {
+      "cause": "Sense organ diseases",
+      "name": "Eye and ear",
+      "n": 542,
+      "share": 0.019734207172765337,
+      "n_lo": 48,
+      "n_hi": 494,
+      "p_lo": 0.020716443677168753,
+      "p_hi": 0.019643709241291555,
+      "lean": 0.07670898805011515,
+      "ratio": 1.054609565978623
+     },
+     {
+      "cause": "Skin and subcutaneous diseases",
+      "name": "Skin",
+      "n": 480,
+      "share": 0.017476788640087382,
+      "n_lo": 24,
+      "n_hi": 456,
+      "p_lo": 0.010358221838584376,
+      "p_hi": 0.018132654684269126,
+      "lean": -0.8078137945299486,
+      "ratio": 0.5712468482384209
+     },
+     {
+      "cause": "Substance use disorders",
+      "name": "Substance use",
+      "n": 317,
+      "share": 0.011541962497724377,
+      "n_lo": 22,
+      "n_hi": 295,
+      "p_lo": 0.009495036685369012,
+      "p_hi": 0.011730555113726738,
+      "lean": -0.30502580669826973,
+      "ratio": 0.8094277375039318
+     }
+    ]
+   },
+   {
+    "key": "cmnn",
+    "title": "Communicable, maternal, neonatal & nutritional",
+    "items": [
+     {
+      "cause": "Respiratory infections and tuberculosis",
+      "name": "Respiratory infections & TB",
+      "n": 2123,
+      "share": 0.07729837975605316,
+      "n_lo": 322,
+      "n_hi": 1801,
+      "p_lo": 0.13897280966767372,
+      "p_hi": 0.07161603308414188,
+      "lean": 0.9564481311219777,
+      "ratio": 1.9405264950153573
+     },
+     {
+      "cause": "Other infectious diseases",
+      "name": "Other infectious",
+      "n": 1085,
+      "share": 0.03950482432186419,
+      "n_lo": 129,
+      "n_hi": 956,
+      "p_lo": 0.05567544238239102,
+      "p_hi": 0.0380149514871958,
+      "lean": 0.5504741663561422,
+      "ratio": 1.4645669717911813
+     },
+     {
+      "cause": "HIV/AIDS and sexually transmitted infections",
+      "name": "HIV/AIDS & STIs",
+      "n": 1079,
+      "share": 0.0392863644638631,
+      "n_lo": 313,
+      "n_hi": 766,
+      "p_lo": 0.13508847647820457,
+      "p_hi": 0.030459678702083666,
+      "lean": 2.148931983921298,
+      "ratio": 4.434993481036408
+     },
+     {
+      "cause": "Maternal and neonatal disorders",
+      "name": "Maternal & neonatal",
+      "n": 668,
+      "share": 0.024321864190788276,
+      "n_lo": 180,
+      "n_hi": 488,
+      "p_lo": 0.07768666378938283,
+      "p_hi": 0.019405121679656433,
+      "lean": 2.0012294776804254,
+      "ratio": 4.003410288884015
+     },
+     {
+      "cause": "Neglected tropical diseases and malaria",
+      "name": "Malaria & neglected tropical diseases",
+      "n": 487,
+      "share": 0.017731658474421992,
+      "n_lo": 281,
+      "n_hi": 206,
+      "p_lo": 0.12127751402675874,
+      "p_hi": 0.00819150628280579,
+      "lean": 3.8880395119513445,
+      "ratio": 14.805276324004508
+     },
+     {
+      "cause": "Enteric infections",
+      "name": "Enteric (diarrhoeal) infections",
+      "n": 345,
+      "share": 0.012561441835062807,
+      "n_lo": 122,
+      "n_hi": 223,
+      "p_lo": 0.05265429434613725,
+      "p_hi": 0.008867504374105297,
+      "lean": 2.5699511565562183,
+      "ratio": 5.937893247608338
+     },
+     {
+      "cause": "Infections, disease not stated",
+      "name": "Infection, type not stated",
+      "n": 294,
+      "share": 0.010704533042053523,
+      "n_lo": 27,
+      "n_hi": 267,
+      "p_lo": 0.011652999568407424,
+      "p_hi": 0.010617146492762844,
+      "lean": 0.13430528938955147,
+      "ratio": 1.097564169087303
+     },
+     {
+      "cause": "Nutritional deficiencies",
+      "name": "Nutritional deficiencies",
+      "n": 267,
+      "share": 0.009721463681048608,
+      "n_lo": 145,
+      "n_hi": 122,
+      "p_lo": 0.06258092360811394,
+      "p_hi": 0.004851280419914108,
+      "lean": 3.689285471365685,
+      "ratio": 12.899877597515161
+     }
+    ]
+   },
+   {
+    "key": "inj",
+    "title": "Injuries",
+    "items": [
+     {
+      "cause": "Unintentional injuries",
+      "name": "Unintentional injuries",
+      "n": 837,
+      "share": 0.030475150191152375,
+      "n_lo": 35,
+      "n_hi": 802,
+      "p_lo": 0.015105740181268883,
+      "p_hi": 0.031891204071894386,
+      "lean": -1.078061690596317,
+      "ratio": 0.4736647806465709
+     },
+     {
+      "cause": "Injuries, cause not stated",
+      "name": "Injury, cause not stated",
+      "n": 672,
+      "share": 0.024467504096122337,
+      "n_lo": 33,
+      "n_hi": 639,
+      "p_lo": 0.014242555028053518,
+      "p_hi": 0.02540957531414029,
+      "lean": -0.8351642826749043,
+      "ratio": 0.5605192078959153
+     }
+    ]
+   }
+  ],
+  "left_out_below_1pct": [
+   "Self-harm & violence",
+   "Transport injuries"
+  ],
+  "n_single_coded": {
+   "lo": 2317,
+   "hi": 25148
+  }
+ },
+ "C": {
+  "topics": [
+   {
+    "cluster": "1",
+    "label": "hiv; prep",
+    "n": 988,
+    "n_lo": 302,
+    "p_lo": 0.305668016194332
+   },
+   {
+    "cluster": "36",
+    "label": "malaria; dengue",
+    "n": 391,
+    "n_lo": 212,
+    "p_lo": 0.5421994884910486
+   },
+   {
+    "cluster": "99",
+    "label": "alcohol; substance",
+    "n": 171,
+    "n_lo": 7,
+    "p_lo": 0.04093567251461988
+   },
+   {
+    "cluster": "45",
+    "label": "lumbar; fusion",
+    "n": 297,
+    "n_lo": 4,
+    "p_lo": 0.013468013468013467
+   },
+   {
+    "cluster": "49",
+    "label": "stroke; thrombectomy",
+    "n": 384,
+    "n_lo": 7,
+    "p_lo": 0.018229166666666668
+   },
+   {
+    "cluster": "89",
+    "label": "mammography; breast",
+    "n": 185,
+    "n_lo": 13,
+    "p_lo": 0.07027027027027027
+   },
+   {
+    "cluster": "61",
+    "label": "coronary; chest pain",
+    "n": 111,
+    "n_lo": 2,
+    "p_lo": 0.018018018018018018
+   },
+   {
+    "cluster": "93",
+    "label": "pain; pregabalin",
+    "n": 265,
+    "n_lo": 10,
+    "p_lo": 0.03773584905660377
+   },
+   {
+    "cluster": "42",
+    "label": "cholecystectomy; laparoscopic cholecystectomy",
+    "n": 135,
+    "n_lo": 15,
+    "p_lo": 0.1111111111111111
+   },
+   {
+    "cluster": "60",
+    "label": "laparoscopic; surgery",
+    "n": 309,
+    "n_lo": 10,
+    "p_lo": 0.032362459546925564
+   },
+   {
+    "cluster": "63",
+    "label": "appendicitis; appendectomy",
+    "n": 139,
+    "n_lo": 24,
+    "p_lo": 0.17266187050359713
+   },
+   {
+    "cluster": "51",
+    "label": "ppi; ppis",
+    "n": 115,
+    "n_lo": 6,
+    "p_lo": 0.05217391304347826
+   },
+   {
+    "cluster": "53",
+    "label": "incontinence; urinary incontinence",
+    "n": 212,
+    "n_lo": 4,
+    "p_lo": 0.018867924528301886
+   },
+   {
+    "cluster": "2",
+    "label": "tuberculosis; xpert",
+    "n": 453,
+    "n_lo": 141,
+    "p_lo": 0.31125827814569534
+   },
+   {
+    "cluster": "29",
+    "label": "hearing; hearing loss",
+    "n": 130,
+    "n_lo": 13,
+    "p_lo": 0.1
+   },
+   {
+    "cluster": "41",
+    "label": "atrial; fibrillation",
+    "n": 160,
+    "n_lo": 4,
+    "p_lo": 0.025
+   },
+   {
+    "cluster": "100",
+    "label": "mental; depression",
+    "n": 719,
+    "n_lo": 48,
+    "p_lo": 0.06675938803894298
+   },
+   {
+    "cluster": "50",
+    "label": "aneurysms; shunt",
+    "n": 141,
+    "n_lo": 3,
+    "p_lo": 0.02127659574468085
+   },
+   {
+    "cluster": "104",
+    "label": "hospital; review",
+    "n": 1143,
+    "n_lo": 55,
+    "p_lo": 0.048118985126859144
+   },
+   {
+    "cluster": "35",
+    "label": "prostate; prostate cancer",
+    "n": 389,
+    "n_lo": 7,
+    "p_lo": 0.017994858611825194
+   },
+   {
+    "cluster": "5",
+    "label": "ivf; live birth",
+    "n": 161,
+    "n_lo": 8,
+    "p_lo": 0.049689440993788817
+   },
+   {
+    "cluster": "94",
+    "label": "vitamin; stunting",
+    "n": 220,
+    "n_lo": 164,
+    "p_lo": 0.7454545454545455
+   },
+   {
+    "cluster": "68",
+    "label": "opioid; naloxone",
+    "n": 139,
+    "n_lo": 1,
+    "p_lo": 0.007194244604316547
+   },
+   {
+    "cluster": "64",
+    "label": "wound; dressing",
+    "n": 398,
+    "n_lo": 35,
+    "p_lo": 0.08793969849246232
+   },
+   {
+    "cluster": "92",
+    "label": "knee; arthroplasty",
+    "n": 489,
+    "n_lo": 8,
+    "p_lo": 0.016359918200409
+   },
+   {
+    "cluster": "12",
+    "label": "hpv; vaccination",
+    "n": 291,
+    "n_lo": 46,
+    "p_lo": 0.15807560137457044
+   },
+   {
+    "cluster": "58",
+    "label": "women; maternal",
+    "n": 606,
+    "n_lo": 165,
+    "p_lo": 0.2722772277227723
+   },
+   {
+    "cluster": "6",
+    "label": "pneumococcal; vaccine",
+    "n": 310,
+    "n_lo": 34,
+    "p_lo": 0.10967741935483871
+   },
+   {
+    "cluster": "57",
+    "label": "osteoporosis; denosumab",
+    "n": 260,
+    "n_lo": 4,
+    "p_lo": 0.015384615384615385
+   },
+   {
+    "cluster": "103",
+    "label": "dementia; alzheimer",
+    "n": 349,
+    "n_lo": 0,
+    "p_lo": 0.0
+   },
+   {
+    "cluster": "9",
+    "label": "iron; txa",
+    "n": 236,
+    "n_lo": 17,
+    "p_lo": 0.07203389830508475
+   },
+   {
+    "cluster": "3",
+    "label": "hcv; hepatitis",
+    "n": 1026,
+    "n_lo": 90,
+    "p_lo": 0.08771929824561403
+   },
+   {
+    "cluster": "54",
+    "label": "hysterectomy; endometrial",
+    "n": 180,
+    "n_lo": 8,
+    "p_lo": 0.044444444444444446
+   },
+   {
+    "cluster": "25",
+    "label": "psoriasis; adalimumab",
+    "n": 166,
+    "n_lo": 5,
+    "p_lo": 0.030120481927710843
+   },
+   {
+    "cluster": "72",
+    "label": "influenza; vaccination",
+    "n": 262,
+    "n_lo": 12,
+    "p_lo": 0.04580152671755725
+   },
+   {
+    "cluster": "71",
+    "label": "vaccination; vaccine",
+    "n": 345,
+    "n_lo": 60,
+    "p_lo": 0.17391304347826086
+   },
+   {
+    "cluster": "102",
+    "label": "insulin; semaglutide",
+    "n": 543,
+    "n_lo": 24,
+    "p_lo": 0.04419889502762431
+   },
+   {
+    "cluster": "73",
+    "label": "antibiotic; mrsa",
+    "n": 519,
+    "n_lo": 40,
+    "p_lo": 0.07707129094412331
+   },
+   {
+    "cluster": "56",
+    "label": "pancreatic; pancreatic cancer",
+    "n": 132,
+    "n_lo": 0,
+    "p_lo": 0.0
+   },
+   {
+    "cluster": "87",
+    "label": "sorafenib; hcc",
+    "n": 200,
+    "n_lo": 3,
+    "p_lo": 0.015
+   },
+   {
+    "cluster": "13",
+    "label": "tavi; valve",
+    "n": 209,
+    "n_lo": 4,
+    "p_lo": 0.019138755980861243
+   },
+   {
+    "cluster": "10",
+    "label": "smoking; smoking cessation",
+    "n": 327,
+    "n_lo": 27,
+    "p_lo": 0.08256880733944955
+   },
+   {
+    "cluster": "8",
+    "label": "ckd; dialysis",
+    "n": 543,
+    "n_lo": 24,
+    "p_lo": 0.04419889502762431
+   },
+   {
+    "cluster": "7",
+    "label": "screening; prenatal",
+    "n": 361,
+    "n_lo": 17,
+    "p_lo": 0.04709141274238227
+   },
+   {
+    "cluster": "76",
+    "label": "breast cancer; breast",
+    "n": 537,
+    "n_lo": 19,
+    "p_lo": 0.035381750465549346
+   },
+   {
+    "cluster": "18",
+    "label": "asthma; omalizumab",
+    "n": 233,
+    "n_lo": 2,
+    "p_lo": 0.008583690987124463
+   },
+   {
+    "cluster": "44",
+    "label": "catheters; catheter",
+    "n": 114,
+    "n_lo": 7,
+    "p_lo": 0.06140350877192982
+   },
+   {
+    "cluster": "75",
+    "label": "pci; coronary",
+    "n": 197,
+    "n_lo": 13,
+    "p_lo": 0.06598984771573604
+   },
+   {
+    "cluster": "0",
+    "label": "glaucoma; cataract",
+    "n": 600,
+    "n_lo": 42,
+    "p_lo": 0.07
+   },
+   {
+    "cluster": "84",
+    "label": "hypertension; blood pressure",
+    "n": 440,
+    "n_lo": 57,
+    "p_lo": 0.12954545454545455
+   },
+   {
+    "cluster": "101",
+    "label": "diabetes; type diabetes",
+    "n": 605,
+    "n_lo": 31,
+    "p_lo": 0.0512396694214876
+   },
+   {
+    "cluster": "16",
+    "label": "infliximab; ibd",
+    "n": 272,
+    "n_lo": 4,
+    "p_lo": 0.014705882352941176
+   },
+   {
+    "cluster": "62",
+    "label": "fractures; fixation",
+    "n": 255,
+    "n_lo": 16,
+    "p_lo": 0.06274509803921569
+   },
+   {
+    "cluster": "11",
+    "label": "hpv; cervical",
+    "n": 201,
+    "n_lo": 28,
+    "p_lo": 0.13930348258706468
+   },
+   {
+    "cluster": "17",
+    "label": "hernia; hernia repair",
+    "n": 96,
+    "n_lo": 13,
+    "p_lo": 0.13541666666666666
+   },
+   {
+    "cluster": "21",
+    "label": "caries; dental",
+    "n": 158,
+    "n_lo": 7,
+    "p_lo": 0.04430379746835443
+   },
+   {
+    "cluster": "46",
+    "label": "warfarin; dabigatran",
+    "n": 273,
+    "n_lo": 8,
+    "p_lo": 0.029304029304029304
+   },
+   {
+    "cluster": "69",
+    "label": "heart failure; valsartan",
+    "n": 240,
+    "n_lo": 12,
+    "p_lo": 0.05
+   },
+   {
+    "cluster": "74",
+    "label": "clopidogrel; aspirin",
+    "n": 167,
+    "n_lo": 10,
+    "p_lo": 0.059880239520958084
+   },
+   {
+    "cluster": "59",
+    "label": "bariatric; bariatric surgery",
+    "n": 149,
+    "n_lo": 2,
+    "p_lo": 0.013422818791946308
+   },
+   {
+    "cluster": "28",
+    "label": "vats; lobectomy",
+    "n": 96,
+    "n_lo": 1,
+    "p_lo": 0.010416666666666666
+   },
+   {
+    "cluster": "66",
+    "label": "nsclc; erlotinib",
+    "n": 179,
+    "n_lo": 2,
+    "p_lo": 0.0111731843575419
+   },
+   {
+    "cluster": "82",
+    "label": "schizophrenia; antipsychotics",
+    "n": 163,
+    "n_lo": 7,
+    "p_lo": 0.04294478527607362
+   },
+   {
+    "cluster": "15",
+    "label": "rituximab; lymphoma",
+    "n": 451,
+    "n_lo": 14,
+    "p_lo": 0.031042128603104215
+   },
+   {
+    "cluster": "95",
+    "label": "obesity; tax",
+    "n": 303,
+    "n_lo": 8,
+    "p_lo": 0.026402640264026403
+   },
+   {
+    "cluster": "47",
+    "label": "vte; rivaroxaban",
+    "n": 208,
+    "n_lo": 5,
+    "p_lo": 0.02403846153846154
+   },
+   {
+    "cluster": "85",
+    "label": "analgesia; pain",
+    "n": 80,
+    "n_lo": 0,
+    "p_lo": 0.0
+   },
+   {
+    "cluster": "86",
+    "label": "radiotherapy; proton",
+    "n": 101,
+    "n_lo": 5,
+    "p_lo": 0.04950495049504951
+   },
+   {
+    "cluster": "39",
+    "label": "pollution; air",
+    "n": 370,
+    "n_lo": 38,
+    "p_lo": 0.10270270270270271
+   },
+   {
+    "cluster": "90",
+    "label": "metastatic colorectal; cetuximab",
+    "n": 188,
+    "n_lo": 5,
+    "p_lo": 0.026595744680851064
+   },
+   {
+    "cluster": "37",
+    "label": "multiple sclerosis; sclerosis",
+    "n": 208,
+    "n_lo": 6,
+    "p_lo": 0.028846153846153848
+   },
+   {
+    "cluster": "22",
+    "label": "teeth; dental",
+    "n": 103,
+    "n_lo": 10,
+    "p_lo": 0.0970873786407767
+   },
+   {
+    "cluster": "32",
+    "label": "epilepsy; seizure",
+    "n": 138,
+    "n_lo": 6,
+    "p_lo": 0.043478260869565216
+   },
+   {
+    "cluster": "83",
+    "label": "statin; statins",
+    "n": 260,
+    "n_lo": 7,
+    "p_lo": 0.026923076923076925
+   },
+   {
+    "cluster": "26",
+    "label": "rheumatoid; rheumatoid arthritis",
+    "n": 252,
+    "n_lo": 7,
+    "p_lo": 0.027777777777777776
+   },
+   {
+    "cluster": "14",
+    "label": "multiple myeloma; myeloma",
+    "n": 121,
+    "n_lo": 3,
+    "p_lo": 0.024793388429752067
+   },
+   {
+    "cluster": "20",
+    "label": "palliative; hospice",
+    "n": 141,
+    "n_lo": 3,
+    "p_lo": 0.02127659574468085
+   },
+   {
+    "cluster": "88",
+    "label": "colonoscopy; crc",
+    "n": 341,
+    "n_lo": 6,
+    "p_lo": 0.017595307917888565
+   },
+   {
+    "cluster": "65",
+    "label": "nsclc; lung cancer",
+    "n": 443,
+    "n_lo": 3,
+    "p_lo": 0.006772009029345372
+   },
+   {
+    "cluster": "33",
+    "label": "water; sanitation",
+    "n": 128,
+    "n_lo": 39,
+    "p_lo": 0.3046875
+   },
+   {
+    "cluster": "91",
+    "label": "cancer; oncology",
+    "n": 141,
+    "n_lo": 5,
+    "p_lo": 0.03546099290780142
+   },
+   {
+    "cluster": "40",
+    "label": "crash; road",
+    "n": 209,
+    "n_lo": 6,
+    "p_lo": 0.028708133971291867
+   },
+   {
+    "cluster": "24",
+    "label": "thyroid; thyroidectomy",
+    "n": 97,
+    "n_lo": 6,
+    "p_lo": 0.061855670103092786
+   },
+   {
+    "cluster": "77",
+    "label": "ventilation; cpap",
+    "n": 113,
+    "n_lo": 20,
+    "p_lo": 0.17699115044247787
+   },
+   {
+    "cluster": "31",
+    "label": "nephrectomy; bladder",
+    "n": 157,
+    "n_lo": 1,
+    "p_lo": 0.006369426751592357
+   },
+   {
+    "cluster": "81",
+    "label": "mdd; antidepressant",
+    "n": 160,
+    "n_lo": 8,
+    "p_lo": 0.05
+   },
+   {
+    "cluster": "52",
+    "label": "pah; lvad",
+    "n": 118,
+    "n_lo": 6,
+    "p_lo": 0.05084745762711865
+   },
+   {
+    "cluster": "70",
+    "label": "cardiac rehabilitation; heart failure",
+    "n": 189,
+    "n_lo": 2,
+    "p_lo": 0.010582010582010581
+   },
+   {
+    "cluster": "23",
+    "label": "ecmo; cardiac arrest",
+    "n": 115,
+    "n_lo": 1,
+    "p_lo": 0.008695652173913044
+   },
+   {
+    "cluster": "79",
+    "label": "breast; flap",
+    "n": 230,
+    "n_lo": 7,
+    "p_lo": 0.030434782608695653
+   },
+   {
+    "cluster": "97",
+    "label": "weight; physical activity",
+    "n": 153,
+    "n_lo": 0,
+    "p_lo": 0.0
+   },
+   {
+    "cluster": "78",
+    "label": "copd; pulmonary",
+    "n": 126,
+    "n_lo": 4,
+    "p_lo": 0.031746031746031744
+   },
+   {
+    "cluster": "43",
+    "label": "copd; exacerbations",
+    "n": 157,
+    "n_lo": 2,
+    "p_lo": 0.012738853503184714
+   },
+   {
+    "cluster": "67",
+    "label": "covid-; optimal control",
+    "n": 387,
+    "n_lo": 60,
+    "p_lo": 0.15503875968992248
+   },
+   {
+    "cluster": "48",
+    "label": "aaa; aortic",
+    "n": 105,
+    "n_lo": 1,
+    "p_lo": 0.009523809523809525
+   },
+   {
+    "cluster": "19",
+    "label": "allergic; rhinitis",
+    "n": 90,
+    "n_lo": 8,
+    "p_lo": 0.08888888888888889
+   },
+   {
+    "cluster": "38",
+    "label": "eradication; gastric cancer",
+    "n": 139,
+    "n_lo": 9,
+    "p_lo": 0.06474820143884892
+   },
+   {
+    "cluster": "80",
+    "label": "chemotherapy; plus chemotherapy",
+    "n": 243,
+    "n_lo": 1,
+    "p_lo": 0.00411522633744856
+   },
+   {
+    "cluster": "4",
+    "label": "growth hormone; phosphate",
+    "n": 107,
+    "n_lo": 1,
+    "p_lo": 0.009345794392523364
+   },
+   {
+    "cluster": "30",
+    "label": "stone; stones",
+    "n": 78,
+    "n_lo": 5,
+    "p_lo": 0.0641025641025641
+   },
+   {
+    "cluster": "27",
+    "label": "lung cancer; lung",
+    "n": 140,
+    "n_lo": 3,
+    "p_lo": 0.02142857142857143
+   },
+   {
+    "cluster": "34",
+    "label": "cpap; sleep",
+    "n": 100,
+    "n_lo": 1,
+    "p_lo": 0.01
+   },
+   {
+    "cluster": "55",
+    "label": "pancreatic; pancreatectomy",
+    "n": 105,
+    "n_lo": 3,
+    "p_lo": 0.02857142857142857
+   },
+   {
+    "cluster": "96",
+    "label": "telemedicine; telehealth",
+    "n": 80,
+    "n_lo": 9,
+    "p_lo": 0.1125
+   },
+   {
+    "cluster": "98",
+    "label": "sickness absence; work",
+    "n": 63,
+    "n_lo": 2,
+    "p_lo": 0.031746031746031744
+   }
+  ],
+  "n_single_with_topic": 27522,
+  "p_lo_all_topics": 0.08356950802993969,
+  "n_topics": 105,
+  "min_n": 30
+ },
+ "D": {
+  "interventions": [
+   {
+    "key": "pharma",
+    "name": "Pharmaceuticals",
+    "n": 10271,
+    "n_lo": 619,
+    "p_lo": 0.060266770518936814
+   },
+   {
+    "key": "screening_diagnostic",
+    "name": "Screening & diagnosis",
+    "n": 4586,
+    "n_lo": 414,
+    "p_lo": 0.09027474923680767
+   },
+   {
+    "key": "surgical_procedural",
+    "name": "Surgery & procedures",
+    "n": 4008,
+    "n_lo": 203,
+    "p_lo": 0.05064870259481038
+   },
+   {
+    "key": "care_model_organisational",
+    "name": "Care models & organisation",
+    "n": 3819,
+    "n_lo": 295,
+    "p_lo": 0.07724535218643624
+   },
+   {
+    "key": "behavioural_preventive",
+    "name": "Behavioural & preventive",
+    "n": 2903,
+    "n_lo": 399,
+    "p_lo": 0.1374440234240441
+   },
+   {
+    "key": "device_or_supply",
+    "name": "Devices & supplies",
+    "n": 2396,
+    "n_lo": 130,
+    "p_lo": 0.05425709515859766
+   },
+   {
+    "key": "vaccine",
+    "name": "Vaccines",
+    "n": 1773,
+    "n_lo": 279,
+    "p_lo": 0.15736040609137056
+   },
+   {
+    "key": "financing_payment_policy",
+    "name": "Financing & payment policy",
+    "n": 1565,
+    "n_lo": 197,
+    "p_lo": 0.12587859424920128
+   },
+   {
+    "key": "other",
+    "name": "Other",
+    "n": 753,
+    "n_lo": 90,
+    "p_lo": 0.11952191235059761
+   }
+  ],
+  "n_single": 32074,
+  "p_lo_all": 0.08187316829831016
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "spec": "methods/figure4_formula_sheet_v4.md",
+ "base_n": 56349,
+ "presentation": {
+  "main": "22",
+  "appendix": "16",
+  "panel_c_axis": "KLD",
+  "baseline": 2010,
+  "endpoint": 2023
+ },
+ "disease_rows_outside_base_dropped": 0,
+ "country_manifest_sha256": "01d33542d47530546c3033517b0c5709216096c4a89f3beff6a77cfc2c68ccf0",
+ "max_abs_country_sum_gap_pct": 0.3854920310783605,
+ "paper": {
+  "kld_2021": 0.18,
+  "change_1999_2019_pct": -48,
+  "change_1999_2021_pct": -60
+ },
+ "versions": {
+  "16": {
+   "role": "appendix",
+   "causes": [
+    "Cardiovascular diseases",
+    "Maternal and neonatal disorders",
+    "Respiratory infections and tuberculosis",
+    "Neoplasms",
+    "Enteric infections",
+    "Musculoskeletal disorders",
+    "Chronic respiratory diseases",
+    "Neglected tropical diseases and malaria",
+    "Neurological disorders",
+    "Digestive diseases",
+    "Diabetes and kidney diseases",
+    "HIV/AIDS and sexually transmitted infections",
+    "Nutritional deficiencies",
+    "Sense organ diseases",
+    "Skin and subcutaneous diseases",
+    "Substance use disorders"
+   ],
+   "kld_2010": 0.21816020629795924,
+   "kld_2019": 0.15121510199190863,
+   "kld_2021": 0.1644922217134525,
+   "kld_2023": 0.17380784903131286,
+   "chg_2010_2019_pct": {
+    "observed": -30.68621241337579,
+    "research_fixed": -29.397883912915546,
+    "dalys_fixed": 0.9216202783442151
+   },
+   "chg_2010_2019_bias_adj_pct": -29.710709488922404,
+   "bias_2010": 0.0089036889061032,
+   "bias_2019": 0.004130180568983354,
+   "links_2010": 1233,
+   "links_2019": 2399,
+   "links_2023": 2880,
+   "chg_2010_2023_pct": {
+    "observed": -20.330177542127338,
+    "research_fixed": -39.33626586167258,
+    "dalys_fixed": 28.331281860826984
+   },
+   "chg_2010_2023_bias_adj_pct": -18.782387905121865,
+   "panel_a_accounting": {
+    "counts_no_cause_in_set": 9866,
+    "counts_low_lowermiddle": 2237,
+    "counts_uppermiddle_high": 18398,
+    "unique_studies_counted": 18709,
+    "excluded_country_years_burden": [
+     "SSD 2010",
+     "SSD 2011",
+     "VEN 2021",
+     "VEN 2022",
+     "VEN 2023"
+    ]
+   }
+  },
+  "22": {
+   "role": "main",
+   "causes": [
+    "Cardiovascular diseases",
+    "Maternal and neonatal disorders",
+    "Respiratory infections and tuberculosis",
+    "Neoplasms",
+    "Enteric infections",
+    "Musculoskeletal disorders",
+    "Chronic respiratory diseases",
+    "Neglected tropical diseases and malaria",
+    "Neurological disorders",
+    "Digestive diseases",
+    "Diabetes and kidney diseases",
+    "HIV/AIDS and sexually transmitted infections",
+    "Nutritional deficiencies",
+    "Sense organ diseases",
+    "Skin and subcutaneous diseases",
+    "Substance use disorders",
+    "Mental disorders",
+    "Transport injuries",
+    "Unintentional injuries",
+    "Self-harm and interpersonal violence",
+    "Other infectious diseases",
+    "Other non-communicable diseases"
+   ],
+   "kld_2010": 0.23829560615145054,
+   "kld_2019": 0.18086724623592493,
+   "kld_2021": 0.1942093428474076,
+   "kld_2023": 0.22735365621576434,
+   "chg_2010_2019_pct": {
+    "observed": -24.099630221056866,
+    "research_fixed": -21.05275301398013,
+    "dalys_fixed": -2.898372768493551
+   },
+   "chg_2010_2019_bias_adj_pct": -22.72403194413136,
+   "bias_2010": 0.011911641924720289,
+   "bias_2019": 0.0059268463564677715,
+   "links_2010": 1553,
+   "links_2019": 3020,
+   "links_2023": 3478,
+   "chg_2010_2023_pct": {
+    "observed": -4.591754800855186,
+    "research_fixed": -26.96562217190558,
+    "dalys_fixed": 28.475587706567417
+   },
+   "chg_2010_2023_bias_adj_pct": -2.317017404406052,
+   "panel_a_accounting": {
+    "counts_no_cause_in_set": 5596,
+    "counts_uppermiddle_high": 22419,
+    "counts_low_lowermiddle": 2486,
+    "unique_studies_counted": 22704,
+    "excluded_country_years_burden": [
+     "SSD 2010",
+     "SSD 2011",
+     "VEN 2021",
+     "VEN 2022",
+     "VEN 2023"
+    ]
+   }
+  }
+ }
+}

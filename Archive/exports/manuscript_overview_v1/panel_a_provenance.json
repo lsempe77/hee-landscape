@@ -1,0 +1,11 @@
+{
+  "base": "v3b",
+  "base_studies": 56349,
+  "displayed_studies": 52902,
+  "period": [
+    2010,
+    2025
+  ],
+  "baseline": 2042.0,
+  "omitted_2026": 3447
+}

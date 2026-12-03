@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="518.4pt" height="331.2pt" viewBox="0 0 518.4 331.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T21:50:06.700924</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 331.2 
+L 518.4 331.2 
+L 518.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 44.064 298.08 
+L 419.904 298.08 
+L 419.904 72.864 
+L 44.064 72.864 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #7a7a7a" x="44.064" y="309.99626" transform="rotate(-0 44.064 309.99626)">2010</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #7a7a7a" x="169.344" y="309.99626" transform="rotate(-0 169.344 309.99626)">2015</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #7a7a7a" x="294.624" y="309.99626" transform="rotate(-0 294.624 309.99626)">2020</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: middle; fill: #7a7a7a" x="419.904" y="309.99626" transform="rotate(-0 419.904 309.99626)">2025</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: end; fill: #7a7a7a" x="39.064" y="301.53813" transform="rotate(-0 39.064 301.53813)">0%</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: end; fill: #7a7a7a" x="39.064" y="245.23413" transform="rotate(-0 39.064 245.23413)">25%</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: end; fill: #7a7a7a" x="39.064" y="188.93013" transform="rotate(-0 39.064 188.93013)">50%</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_8"/>
+     <g id="text_8">
+      <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: end; fill: #7a7a7a" x="39.064" y="132.62613" transform="rotate(-0 39.064 132.62613)">75%</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_9"/>
+     <g id="text_9">
+      <text style="font-size: 9.5px; font-family: 'Arial'; text-anchor: end; fill: #7a7a7a" x="39.064" y="76.32213" transform="rotate(-0 39.064 76.32213)">100%</text>
+     </g>
+    </g>
+   </g>
+   <g id="FillBetweenPolyCollection_1">
+    <defs>
+     <path id="m0446caf87c" d="M 44.064 -117.357767 
+L 44.064 -33.12 
+L 69.12 -33.12 
+L 94.176 -33.12 
+L 119.232 -33.12 
+L 144.288 -33.12 
+L 169.344 -33.12 
+L 194.4 -33.12 
+L 219.456 -33.12 
+L 244.512 -33.12 
+L 269.568 -33.12 
+L 294.624 -33.12 
+L 319.68 -33.12 
+L 344.736 -33.12 
+L 369.792 -33.12 
+L 394.848 -33.12 
+L 419.904 -33.12 
+L 419.904 -136.115832 
+L 419.904 -136.115832 
+L 394.848 -135.538718 
+L 369.792 -134.731256 
+L 344.736 -135.7575 
+L 319.68 -132.620363 
+L 294.624 -128.587283 
+L 269.568 -128.204529 
+L 244.512 -127.104673 
+L 219.456 -122.738544 
+L 194.4 -122.819461 
+L 169.344 -121.869586 
+L 144.288 -115.608752 
+L 119.232 -117.46855 
+L 94.176 -117.395152 
+L 69.12 -105.55546 
+L 44.064 -117.357767 
+z
+" style="stroke: #ffffff; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#p3b5b3576df)">
+     <use xlink:href="#m0446caf87c" x="0" y="331.2" style="fill: #2f5597; stroke: #ffffff; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="FillBetweenPolyCollection_2">
+    <defs>
+     <path id="mb9b71c2fdf" d="M 44.064 -202.90493 
+L 44.064 -117.357767 
+L 69.12 -105.55546 
+L 94.176 -117.395152 
+L 119.232 -117.46855 
+L 144.288 -115.608752 
+L 169.344 -121.869586 
+L 194.4 -122.819461 
+L 219.456 -122.738544 
+L 244.512 -127.104673 
+L 269.568 -128.204529 
+L 294.624 -128.587283 
+L 319.68 -132.620363 
+L 344.736 -135.7575 
+L 369.792 -134.731256 
+L 394.848 -135.538718 
+L 419.904 -136.115832 
+L 419.904 -200.371717 
+L 419.904 -200.371717 
+L 394.848 -199.566851 
+L 369.792 -197.837193 
+L 344.736 -199.946667 
+L 319.68 -199.564103 
+L 294.624 -195.559029 
+L 269.568 -193.6455 
+L 244.512 -197.652362 
+L 219.456 -197.756768 
+L 194.4 -199.239884 
+L 169.344 -199.664725 
+L 144.288 -196.360898 
+L 119.232 -198.593588 
+L 94.176 -199.861824 
+L 69.12 -198.944473 
+L 44.064 -202.90493 
+z
+" style="stroke: #ffffff; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#p3b5b3576df)">
+     <use xlink:href="#mb9b71c2fdf" x="0" y="331.2" style="fill: #8fa3c8; stroke: #ffffff; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="FillBetweenPolyCollection_3">
+    <defs>
+     <path id="m7cf9bbc874" d="M 44.064 -244.369116 
+L 44.064 -202.90493 
+L 69.12 -198.944473 
+L 94.176 -199.861824 
+L 119.232 -198.593588 
+L 144.288 -196.360898 
+L 169.344 -199.664725 
+L 194.4 -199.239884 
+L 219.456 -197.756768 
+L 244.512 -197.652362 
+L 269.568 -193.6455 
+L 294.624 -195.559029 
+L 319.68 -199.564103 
+L 344.736 -199.946667 
+L 369.792 -197.837193 
+L 394.848 -199.566851 
+L 419.904 -200.371717 
+L 419.904 -246.277099 
+L 419.904 -246.277099 
+L 394.848 -245.648701 
+L 369.792 -244.63185 
+L 344.736 -246.345333 
+L 319.68 -245.130301 
+L 294.624 -245.028439 
+L 269.568 -244.15212 
+L 244.512 -245.788928 
+L 219.456 -245.590968 
+L 194.4 -244.617259 
+L 169.344 -245.710536 
+L 144.288 -242.923628 
+L 119.232 -244.904702 
+L 94.176 -242.059683 
+L 69.12 -244.59824 
+L 44.064 -244.369116 
+z
+" style="stroke: #ffffff; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#p3b5b3576df)">
+     <use xlink:href="#m7cf9bbc874" x="0" y="331.2" style="fill: #c3cde0; stroke: #ffffff; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="FillBetweenPolyCollection_4">
+    <defs>
+     <path id="m8adbd09b43" d="M 44.064 -258.336 
+L 44.064 -244.369116 
+L 69.12 -244.59824 
+L 94.176 -242.059683 
+L 119.232 -244.904702 
+L 144.288 -242.923628 
+L 169.344 -245.710536 
+L 194.4 -244.617259 
+L 219.456 -245.590968 
+L 244.512 -245.788928 
+L 269.568 -244.15212 
+L 294.624 -245.028439 
+L 319.68 -245.130301 
+L 344.736 -246.345333 
+L 369.792 -244.63185 
+L 394.848 -245.648701 
+L 419.904 -246.277099 
+L 419.904 -258.336 
+L 419.904 -258.336 
+L 394.848 -258.336 
+L 369.792 -258.336 
+L 344.736 -258.336 
+L 319.68 -258.336 
+L 294.624 -258.336 
+L 269.568 -258.336 
+L 244.512 -258.336 
+L 219.456 -258.336 
+L 194.4 -258.336 
+L 169.344 -258.336 
+L 144.288 -258.336 
+L 119.232 -258.336 
+L 94.176 -258.336 
+L 69.12 -258.336 
+L 44.064 -258.336 
+z
+" style="stroke: #ffffff; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#p3b5b3576df)">
+     <use xlink:href="#m8adbd09b43" x="0" y="331.2" style="fill: #e3e8f1; stroke: #ffffff; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; fill: #2f5597" transform="translate(428.6736 244.194655)">Cost-utility</text>
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; fill: #2f5597" transform="translate(428.6736 254.140568)">46%</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.5px; font-family: 'Arial'; fill: #4a4a4a" transform="translate(428.6736 161.411492)">Cost-effectiveness</text>
+    <text style="font-size: 8.5px; font-family: 'Arial'; fill: #4a4a4a" transform="translate(428.6736 170.52467)">29%</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.5px; font-family: 'Arial'; fill: #4a4a4a" transform="translate(428.6736 105.537968)">Cost-consequence</text>
+    <text style="font-size: 8.5px; font-family: 'Arial'; fill: #4a4a4a" transform="translate(428.6736 115.444037)">20%</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8.5px; font-family: 'Arial'; fill: #4a4a4a" transform="translate(428.6736 77.348717)">Cost-benefit</text>
+    <text style="font-size: 8.5px; font-family: 'Arial'; fill: #4a4a4a" transform="translate(428.6736 86.461895)">5%</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial'; text-anchor: start; fill: #ffffff" x="51.5808" y="258.549007" transform="rotate(-0 51.5808 258.549007)">37%</text>
+   </g>
+  </g>
+  <g id="text_15">
+   <text style="font-weight: 700; font-size: 15px; font-family: 'Arial'; text-anchor: start; fill: #2f5597" x="12.96" y="23.184" transform="rotate(-0 12.96 23.184)">2c</text>
+  </g>
+  <g id="text_16">
+   <text style="font-weight: 700; font-size: 15px; font-family: 'Arial'; text-anchor: start; fill: #1a1a1a" x="40.4352" y="23.184" transform="rotate(-0 40.4352 23.184)">Cost-utility analyses hold a growing share</text>
+  </g>
+  <g id="text_17">
+   <text style="font-size: 10.5px; font-family: 'Arial'; text-anchor: start; fill: #7a7a7a" x="40.4352" y="44.712" transform="rotate(-0 40.4352 44.712)">Share of economic evaluations by type, per year</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3b5b3576df">
+   <rect x="44.064" y="72.864" width="375.84" height="225.216"/>
+  </clipPath>
+ </defs>
+</svg>

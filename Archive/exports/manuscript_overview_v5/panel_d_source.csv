@@ -1,0 +1,10 @@
+intervention_class,label,n_single,n_single_lo,share_lo
+pharma,Pharmaceuticals,11196,631,0.0564
+screening_diagnostic,Screening & diagnosis,4877,431,0.0884
+surgical_procedural,Surgery & procedures,4194,204,0.0486
+care_model_organisational,Care models & organisation,4126,302,0.0732
+behavioural_preventive,Behavioural & preventive,3068,405,0.1320
+device_or_supply,Devices & supplies,2606,132,0.0507
+vaccine,Vaccines,1887,293,0.1553
+financing_payment_policy,Financing & payment policy,1700,205,0.1206
+other,Other,1052,122,0.1160

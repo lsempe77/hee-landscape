@@ -1,0 +1,8 @@
+Success: 154 countries; 2 zero-evidence countries; 41,569 study-country counts.
+Summary: 111 of 154 countries have a smaller research share than burden share, including 24 of 25 low-income countries.
+  Low income: n=25, median 0.089
+  Lower middle income: n=40, median 0.222
+  Upper middle income: n=41, median 0.385
+  High income: n=48, median 2.297
+Caption: Base: 154 countries with positive burden data; 41,569 study-country counts. 1 country excluded because burden is unavailable. Eritrea and Mauritius have no identified studies. Studies published 2010–2026 (final year partial); GBD 2023 all-cause DALYs. A study naming multiple countries counts once for each country. Ratios compare shares, so countries well above proportional push others below it. Proportional is a reference point, not a measure of adequacy. Income group: the country's current World Bank income group (manuscript rule for country-level comparisons). Horizontal position within a group is random jitter. Full country values: research_burden_ratios.csv.
+C:\Users\Sawa\hee-landscape\docs\figures\fig_research_burden_ratio.svg

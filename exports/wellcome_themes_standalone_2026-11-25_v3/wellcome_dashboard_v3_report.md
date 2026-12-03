@@ -6,9 +6,9 @@ This section is the up-to-date summary. The sections after it are the version hi
 
 ### Final page and how to rebuild it
 
-- **Final design:** v3.9 (the owner chose it as the final design, wording and scope on 30 Nov 2026; builder v14, page now in `Archive/`).
-- **Current page:** `wellcome_priority_themes-v3.16.html` (2 Dec 2026), the v3.9 design with the owner-requested Wellcome Trust naming, rebuilt on the HEE v3b data (56,349 publications, after the sense-check fix; v3.14 on 56,373 is archived; `methods/sense_check_v3b.md`) with builder v17 run with `HEE_BASE=v3b`. It is the only HTML page in this folder. v3.13 (builder v16 on v3 data, 59,898; 30 Nov 2026) is in `Archive/`. v3.11 and v3.12 were same-day v3 builds superseded by funder-rule fixes (`Archive/`).
-- **Superseded:** v3.10 (builder v15), which only removed the "About the thematic mapping" link from the top banner. The final page keeps that link. v3.10 is in `Archive/`.
+- **Final design:** v3.9 (the owner chose it as the final design, wording and scope on 30 Nov 2026; builder v14, page now in `../../Archive/exports/wellcome_priority_themes/`).
+- **Current page:** `wellcome_priority_themes-v3.16.html` (2 Dec 2026), the v3.9 design with the owner-requested Wellcome Trust naming, rebuilt on the HEE v3b data (56,349 publications, after the sense-check fix; v3.14 on 56,373 is archived; `methods/sense_check_v3b.md`) with builder v17 run with `HEE_BASE=v3b`. It is the only HTML page in this folder. v3.13 (builder v16 on v3 data, 59,898; 30 Nov 2026) is in `../../Archive/exports/wellcome_priority_themes/`. v3.11 and v3.12 were same-day v3 builds superseded by funder-rule fixes (`../../Archive/exports/wellcome_priority_themes/`).
+- **Superseded:** v3.10 (builder v15), which only removed the "About the thematic mapping" link from the top banner. The final page keeps that link. v3.10 is in `../../Archive/exports/wellcome_priority_themes/`.
 - **On the live map:** a byte-identical copy is `docs/figures/wellcome_priority_themes.html`, the last Thematic analysis section (`WELLCOME_FINAL_SECTION` in `docs/app.js`; thumbnail `docs/figures/fig_wellcome_priority_themes_thumb.png`). If the page ever changes, replace that copy with the new export and bump `BUILD` in `docs/app.js` and `docs/index.html`.
 - **Rebuild:**
   ```
@@ -20,11 +20,11 @@ This section is the up-to-date summary. The sections after it are the version hi
 
 Naming update (owner, 2 Dec 2026): display **Wellcome Trust** throughout; compact condition-count labels
 use **WT-funded**, defined in the introduction. Burroughs Wellcome Fund keeps its separate identity.
-All analysis counts match v3.15; v3.15 is now in Archive/. Builder v17 is the current source.
+All analysis counts match v3.15; v3.15 is now under the central archive. Builder v17 is the current source.
 
-### Earlier pages (all kept unchanged, in `Archive/`)
+### Earlier pages (all kept unchanged, in `../../Archive/exports/wellcome_priority_themes/`)
 
-The main folder holds only the final page, the spec, this report and the evidence files. Every other HTML version is in `Archive/`, inside this folder.
+The main folder holds only the final page, the spec, this report and the evidence files. Every other HTML version is in `../../Archive/exports/wellcome_priority_themes/`, under the central repository archive.
 
 | Page | Builder | What it was |
 |---|---|---|
@@ -48,7 +48,7 @@ The main folder holds only the final page, the spec, this report and the evidenc
 3. **Build.** Run `python scripts/build_wellcome_analysis_gbd_v18.py`. It must print all checks `True`; if it stops, fix the cause, and do not weaken a check.
 4. **Export to a new file name.** Run `python scripts/export_wellcome_standalone_v3.py --build exports/wellcome_themes_v18_build --out exports/wellcome_themes_standalone_2026-11-25_v3/wellcome_priority_themes-v3.17.html`. Use the next free number; the export refuses to overwrite.
 5. **Check the page in a browser.** Look at desktop and phone width, both theme tabs, the trend toggle, the technical note and the downloads.
-6. **Archive the previous page.** Move it into `Archive/`, so the main folder keeps only the current page.
+6. **Archive the previous page.** Move it into `../../Archive/exports/wellcome_priority_themes/`, so the main folder keeps only the current page.
 7. **Update the docs:**
    - this "Start here" section: current page, rebuild commands, table of earlier pages, and any new rule;
    - add a short history entry at the end of this report;
@@ -455,11 +455,11 @@ Output: `wellcome_priority_themes-v3.8.html`. Built by `scripts/build_wellcome_a
 
 ## Housekeeping (27 Nov 2026): older pages archived
 
-Moved, not deleted: v2, v3 and v3.1–v3.7 are now in `Archive/`. The main folder holds the current page (v3.8), the spec, this report and the evidence files. File names in the history sections above refer to `Archive/` copies.
+Moved, not deleted: v2, v3 and v3.1–v3.7 are now in `../../Archive/exports/wellcome_priority_themes/`. The main folder holds the current page (v3.8), the spec, this report and the evidence files. File names in the history sections above refer to `../../Archive/exports/wellcome_priority_themes/` copies.
 
 ## v3.9 update (27 Nov 2026): visual refresh (counts and wording unchanged)
 
-Output: `wellcome_priority_themes-v3.9.html`. Built by `scripts/build_wellcome_analysis_gbd_v14.py`. v3.8 has been moved to `Archive/`.
+Output: `wellcome_priority_themes-v3.9.html`. Built by `scripts/build_wellcome_analysis_gbd_v14.py`. v3.8 has been moved to `../../Archive/exports/wellcome_priority_themes/`.
 
 **Why v3.8 looked flat.** Most of the overview bars are "funder not identified" grey (about 68%) and pale lavender; Wellcome is a 2% sliver. Colour appeared only in thin marks on an off-white page. The warm cream background and beige grey also muddied the cool violets.
 
@@ -478,7 +478,7 @@ Checked in headless Chrome at desktop and phone width: the chart draws, both tab
 
 ## v3.10 update (27 Nov 2026): banner link removed
 
-Output: `wellcome_priority_themes-v3.10.html`. Built by `scripts/build_wellcome_analysis_gbd_v15.py`. v3.9 has been moved to `Archive/`.
+Output: `wellcome_priority_themes-v3.10.html`. Built by `scripts/build_wellcome_analysis_gbd_v15.py`. v3.9 has been moved to `../../Archive/exports/wellcome_priority_themes/`.
 
 **Change:** the "About the thematic mapping" link is removed from the top banner, at the owner's request. The introductory text itself is unchanged.
 
@@ -494,7 +494,7 @@ Counts, wording and design are otherwise unchanged.
 
 **Files:**
 - `wellcome_priority_themes-v3.9-final.html` is the only page in this folder. It is byte-identical to the v3.9 export (builder v14).
-- v3.10 has been moved to `Archive/`. v2, v3 and v3.1–v3.8 were already there.
+- v3.10 has been moved to `../../Archive/exports/wellcome_priority_themes/`. v2, v3 and v3.1–v3.8 were already there.
 
 **Live map:** the page is now the last Thematic analysis section, "Wellcome priority themes", shown in a frame.
 - Page copy: `docs/figures/wellcome_priority_themes.html`.

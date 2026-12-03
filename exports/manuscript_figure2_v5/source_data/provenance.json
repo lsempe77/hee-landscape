@@ -1,0 +1,47 @@
+[
+  {
+    "source_before_reorganisation": "exports/manuscript_figure2_v2/panel_a_source.csv",
+    "current_path": "exports/manuscript_figure2_v5/source_data/panel_a_source.csv",
+    "sha256": "a39b32b8801353419fa0c10c091dc373af48e4b9550dae6bce7bad442441ec61"
+  },
+  {
+    "source_before_reorganisation": "exports/manuscript_figure2_v2/panel_a_note.txt",
+    "current_path": "exports/manuscript_figure2_v5/source_data/panel_a_note.txt",
+    "sha256": "8260a8d3b4b72c67e0b8961e8fdf9144194fdbeffbfb269478a382d4b0f8a7ac"
+  },
+  {
+    "source_before_reorganisation": "exports/manuscript_figure2_v2/panel_b_source.csv",
+    "current_path": "exports/manuscript_figure2_v5/source_data/panel_b_source.csv",
+    "sha256": "03f5c2512428fbac29e7d0b17b18816dfbc02c7df8901386e7b6333d1de7f82f"
+  },
+  {
+    "source_before_reorganisation": "exports/manuscript_figure2_v2/panel_b_note.txt",
+    "current_path": "exports/manuscript_figure2_v5/source_data/panel_b_note.txt",
+    "sha256": "bc1d30ced4b92bef50572021e26f49782cf04a6bb8b141c6c21a712b062e5fc6"
+  },
+  {
+    "source_before_reorganisation": "exports/manuscript_figure2_v2/panel_c_source.csv",
+    "current_path": "exports/manuscript_figure2_v5/source_data/panel_c_source.csv",
+    "sha256": "b333507dfaf8e82b71af8cfd254a7fda91c34119d001ff5c85c106af5a4c31ac"
+  },
+  {
+    "source_before_reorganisation": "exports/manuscript_figure2_v2/panel_c_note.txt",
+    "current_path": "exports/manuscript_figure2_v5/source_data/panel_c_note.txt",
+    "sha256": "56f0b2a4a4f76e8e8a06e3e30e8cd8fec87e33121ea6ae8c78e57444c998e043"
+  },
+  {
+    "source_before_reorganisation": "exports/manuscript_overview_v4/panel_d_source.csv",
+    "current_path": "exports/manuscript_figure2_v5/source_data/panel_d_source.csv",
+    "sha256": "0af9ccf4528004ae92319effcd0190a7b2c8daea15ccee1e7740b5b5d7d888f8"
+  },
+  {
+    "source_before_reorganisation": "exports/manuscript_overview_v4/panel_d_note.txt",
+    "current_path": "exports/manuscript_figure2_v5/source_data/panel_d_note.txt",
+    "sha256": "b4091554fb41047425980e1b5948380d5cd676c6b10e1498f7b33c50310b311c"
+  },
+  {
+    "source_before_reorganisation": "manuscript figures Oct 19/source data/natural_earth_countries.geojson",
+    "current_path": "exports/manuscript_figure2_v5/source_data/natural_earth_countries.geojson",
+    "sha256": "6866c877d39cba9c357620878839b336d569f8c662d3cfab4cb1dbe2d39c977f"
+  }
+]

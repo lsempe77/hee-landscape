@@ -1,0 +1,13 @@
+Warning messages:
+1: package 'dplyr' was built under R version 4.5.3 
+2: package 'tidyr' was built under R version 4.5.3 
+3: package 'readr' was built under R version 4.5.3 
+Warning messages:
+1: package 'stringr' was built under R version 4.5.3 
+2: package 'sf' was built under R version 4.5.3 
+3: package 'rnaturalearth' was built under R version 4.5.3 
+Warning message:
+package 'countrycode' was built under R version 4.5.3 
+country_universe(): 1 countries fall back to the Natural Earth population estimate: Taiwan
+bundle: 59898 studies | 155 countries | 41731 study-country rows | 52245 study-disease rows | (v3: figure/WebP step skipped)
+size: 0.87 MB

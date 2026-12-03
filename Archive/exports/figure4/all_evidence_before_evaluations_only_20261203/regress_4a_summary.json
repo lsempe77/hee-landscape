@@ -1,0 +1,168 @@
+{
+ "spec": "methods/figure4_formula_sheet_v4.md (B1, panel 4a)",
+ "checks": [
+  {
+   "check": "B1.0a step 0 = hee_country_base_v3 (44 ratios)",
+   "result": "PASS",
+   "detail": "max |diff| 2.66e-15"
+  },
+  {
+   "check": "B1.0b step 0 counts = old module",
+   "result": "PASS",
+   "detail": "HIC 23,505, L&MIC 9,087"
+  },
+  {
+   "check": "B1.0c step 0 = 1 Dec v3b manuscript printed ratios (16 values, 2 dp)",
+   "result": "PASS",
+   "detail": "all match"
+  },
+  {
+   "check": "B1.0d step 0 = manuscript counts (23,505 / 9,087)",
+   "result": "PASS",
+   "detail": "23,505 / 9,087"
+  },
+  {
+   "check": "B1.3b step 3b = builder panel_a_ratio_22.csv (44 ratios)",
+   "result": "PASS",
+   "detail": "max |diff| 8.88e-16"
+  },
+  {
+   "check": "B1.4 step 4 = builder panel_a_ratio_16.csv (32 ratios)",
+   "result": "PASS",
+   "detail": "max |diff| 1.33e-15"
+  }
+ ],
+ "step0_counts": {
+  "rich": 23505,
+  "poor": 9087
+ },
+ "moves": {
+  "1": {
+   "label": "Grouping: LIC+LMIC vs UMIC+HIC",
+   "counts": {
+    "poor": 2788,
+    "rich": 29804,
+    "no_income_group": 0
+   },
+   "poor_median_abs_pct_change": 46.10102397747369,
+   "rich_median_abs_pct_change": 21.723736013518447,
+   "poor_max": [
+    "Chronic respiratory diseases",
+    0.5006858177626513,
+    0.10313184648171064
+   ],
+   "rich_max": [
+    "Enteric infections",
+    4.121605390004948,
+    1.7056230498050295
+   ],
+   "n_crossing_1": 2
+  },
+  "2a": {
+   "label": "Publication-year income for research",
+   "counts": {
+    "poor": 3234,
+    "rich": 29350,
+    "no_income_group": 8
+   },
+   "poor_median_abs_pct_change": 8.945498881584268,
+   "rich_median_abs_pct_change": 0.6363865013120362,
+   "poor_max": [
+    "Cardiovascular diseases",
+    0.17696551088315635,
+    0.2621145183395065
+   ],
+   "rich_max": [
+    "Neglected tropical diseases and malaria",
+    2.1417699386952513,
+    1.9610831467917622
+   ],
+   "n_crossing_1": 0
+  },
+  "2b": {
+   "label": "Burden-year (2023) income for burden",
+   "counts": {
+    "poor": 3234,
+    "rich": 29350,
+    "no_income_group": 8
+   },
+   "poor_median_abs_pct_change": 4.693730506170857,
+   "rich_median_abs_pct_change": 2.3686424306339937,
+   "poor_max": [
+    "Substance use disorders",
+    0.781327620691387,
+    0.7161860935338605
+   ],
+   "rich_max": [
+    "Other infectious diseases",
+    6.05019219172035,
+    6.654764130133701
+   ],
+   "n_crossing_1": 0
+  },
+  "3a": {
+   "label": "Publications 2010-2023 only (pooled, 2023 burden)",
+   "counts": {
+    "poor": 2486,
+    "rich": 22419,
+    "no_income_group": 0
+   },
+   "poor_median_abs_pct_change": 8.645336963921025,
+   "rich_median_abs_pct_change": 3.3564587368064336,
+   "poor_max": [
+    "Skin and subcutaneous diseases",
+    0.6902828396934187,
+    0.5694498194060537
+   ],
+   "rich_max": [
+    "Transport injuries",
+    0.22326988642052534,
+    0.26584335169302825
+   ],
+   "n_crossing_1": 0
+  },
+  "3b": {
+   "label": "Annual shares 2010-2023 both sides, equal-year average",
+   "counts": {
+    "poor": 2486,
+    "rich": 22419,
+    "no_income_group": 0
+   },
+   "poor_median_abs_pct_change": 12.579124003599972,
+   "rich_median_abs_pct_change": 5.276860631533475,
+   "poor_max": [
+    "Enteric infections",
+    1.1937105129860222,
+    0.8967553312115838
+   ],
+   "rich_max": [
+    "Maternal and neonatal disorders",
+    1.2558276255506282,
+    0.9318732829737731
+   ],
+   "n_crossing_1": 3
+  },
+  "4": {
+   "label": "16-cause set (Figure 4 main)",
+   "counts": {
+    "poor": 2237,
+    "rich": 18398,
+    "no_income_group": 0
+   },
+   "poor_median_abs_pct_change": 17.79671692680782,
+   "rich_median_abs_pct_change": 8.339463228515886,
+   "poor_max": [
+    "Skin and subcutaneous diseases",
+    0.6023023821509411,
+    0.5027848222115228
+   ],
+   "rich_max": [
+    "Sense organ diseases",
+    0.6418203250931416,
+    0.5884060387300198
+   ],
+   "n_crossing_1": 2
+  }
+ },
+ "october_kld_regression": "NOT PERFORMED: October KLD work archived 2 Dec 2026; not used or compared"
+}

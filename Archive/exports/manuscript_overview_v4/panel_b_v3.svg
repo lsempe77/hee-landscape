@@ -1,0 +1,444 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="518.4pt" height="331.2pt" viewBox="0 0 518.4 331.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T19:42:03.645528</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 331.2 
+L 518.4 331.2 
+L 518.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 34.877952 131.659415 
+L 229.506048 131.659415 
+" style="fill: none; stroke: #eef1f6; stroke-width: 5.5; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 34.877952 162.307773 
+L 229.506048 162.307773 
+" style="fill: none; stroke: #eef1f6; stroke-width: 5.5; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 34.877952 192.956131 
+L 229.506048 192.956131 
+" style="fill: none; stroke: #eef1f6; stroke-width: 5.5; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 34.877952 223.60449 
+L 229.506048 223.60449 
+" style="fill: none; stroke: #eef1f6; stroke-width: 5.5; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 34.877952 254.252848 
+L 229.506048 254.252848 
+" style="fill: none; stroke: #eef1f6; stroke-width: 5.5; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 34.877952 284.901206 
+L 229.506048 284.901206 
+" style="fill: none; stroke: #eef1f6; stroke-width: 5.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial'; text-anchor: start; fill: #1a1a1a" x="33.696" y="98.388629" transform="rotate(-0 33.696 98.388629)">By WHO region</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #1a1a1a" x="33.696" y="121.906262" transform="rotate(-0 33.696 121.906262)">Americas</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #1a1a1a" x="230.688" y="121.906262" transform="rotate(-0 230.688 121.906262)">37%</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #8a8a8a" x="208.03392" y="121.776868" transform="rotate(-0 208.03392 121.776868)">13,452</text>
+   </g>
+   <g id="line2d_7">
+    <path d="M 34.877952 131.659415 
+L 215.089152 131.659415 
+" style="fill: none; stroke: #7d8db0; stroke-width: 5.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #1a1a1a" x="33.696" y="152.55462" transform="rotate(-0 33.696 152.55462)">Europe</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #1a1a1a" x="230.688" y="152.55462" transform="rotate(-0 230.688 152.55462)">34%</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #8a8a8a" x="208.03392" y="152.425226" transform="rotate(-0 208.03392 152.425226)">12,296</text>
+   </g>
+   <g id="line2d_8">
+    <path d="M 34.877952 162.307773 
+L 199.602671 162.307773 
+" style="fill: none; stroke: #7d8db0; stroke-width: 5.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #1a1a1a" x="33.696" y="183.202979" transform="rotate(-0 33.696 183.202979)">Western Pacific</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #1a1a1a" x="230.688" y="183.202979" transform="rotate(-0 230.688 183.202979)">21%</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #8a8a8a" x="208.03392" y="183.073584" transform="rotate(-0 208.03392 183.073584)">7,814</text>
+   </g>
+   <g id="line2d_9">
+    <path d="M 34.877952 192.956131 
+L 139.559064 192.956131 
+" style="fill: none; stroke: #7d8db0; stroke-width: 5.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #1a1a1a" x="33.696" y="213.851337" transform="rotate(-0 33.696 213.851337)">Africa</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #1a1a1a" x="230.688" y="213.851337" transform="rotate(-0 230.688 213.851337)">5%</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #8a8a8a" x="208.03392" y="213.721942" transform="rotate(-0 208.03392 213.721942)">1,780</text>
+   </g>
+   <g id="line2d_10">
+    <path d="M 34.877952 223.60449 
+L 58.723918 223.60449 
+" style="fill: none; stroke: #7d8db0; stroke-width: 5.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #1a1a1a" x="33.696" y="244.499695" transform="rotate(-0 33.696 244.499695)">South-East Asia</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #1a1a1a" x="230.688" y="244.499695" transform="rotate(-0 230.688 244.499695)">4%</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #8a8a8a" x="208.03392" y="244.370301" transform="rotate(-0 208.03392 244.370301)">1,431</text>
+   </g>
+   <g id="line2d_11">
+    <path d="M 34.877952 254.252848 
+L 54.048501 254.252848 
+" style="fill: none; stroke: #7d8db0; stroke-width: 5.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #1a1a1a" x="33.696" y="275.148053" transform="rotate(-0 33.696 275.148053)">Eastern Mediterranean</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #1a1a1a" x="230.688" y="275.148053" transform="rotate(-0 230.688 275.148053)">2%</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #8a8a8a" x="208.03392" y="275.018659" transform="rotate(-0 208.03392 275.018659)">840</text>
+   </g>
+   <g id="line2d_12">
+    <path d="M 34.877952 284.901206 
+L 46.131105 284.901206 
+" style="fill: none; stroke: #7d8db0; stroke-width: 5.5; stroke-linecap: round"/>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="line2d_13">
+    <path d="M 288.987264 117.108606 
+L 498.980736 117.108606 
+" style="fill: none; stroke: #eef1f6; stroke-width: 5.5; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 288.987264 136.299634 
+L 498.980736 136.299634 
+" style="fill: none; stroke: #eef1f6; stroke-width: 5.5; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 288.987264 155.490662 
+L 498.980736 155.490662 
+" style="fill: none; stroke: #eef1f6; stroke-width: 5.5; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 288.987264 174.68169 
+L 498.980736 174.68169 
+" style="fill: none; stroke: #eef1f6; stroke-width: 5.5; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_17">
+    <path d="M 288.987264 193.872718 
+L 498.980736 193.872718 
+" style="fill: none; stroke: #eef1f6; stroke-width: 5.5; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 288.987264 213.063746 
+L 498.980736 213.063746 
+" style="fill: none; stroke: #eef1f6; stroke-width: 5.5; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_19">
+    <path d="M 288.987264 232.254774 
+L 498.980736 232.254774 
+" style="fill: none; stroke: #eef1f6; stroke-width: 5.5; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_20">
+    <path d="M 288.987264 251.445802 
+L 498.980736 251.445802 
+" style="fill: none; stroke: #eef1f6; stroke-width: 5.5; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_21">
+    <path d="M 288.987264 270.63683 
+L 498.980736 270.63683 
+" style="fill: none; stroke: #eef1f6; stroke-width: 5.5; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_22">
+    <path d="M 288.987264 289.827858 
+L 498.980736 289.827858 
+" style="fill: none; stroke: #eef1f6; stroke-width: 5.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial'; text-anchor: start; fill: #1a1a1a" x="287.712" y="97.242993" transform="rotate(-0 287.712 97.242993)">Top 10 countries</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #1a1a1a" x="287.712" y="111.823812" transform="rotate(-0 287.712 111.823812)">United States</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #1a1a1a" x="500.256" y="111.823812" transform="rotate(-0 500.256 111.823812)">27%</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #8a8a8a" x="475.81344" y="111.694417" transform="rotate(-0 475.81344 111.694417)">9,775</text>
+   </g>
+   <g id="line2d_23">
+    <path d="M 288.987264 117.108606 
+L 483.425664 117.108606 
+" style="fill: none; stroke: #2f5597; stroke-width: 5.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #1a1a1a" x="287.712" y="131.014757" transform="rotate(-0 287.712 131.014757)">United Kingdom</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #1a1a1a" x="500.256" y="131.01484" transform="rotate(-0 500.256 131.01484)">14%</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #8a8a8a" x="475.81344" y="130.885445" transform="rotate(-0 475.81344 130.885445)">5,142</text>
+   </g>
+   <g id="line2d_24">
+    <path d="M 288.987264 136.299634 
+L 391.268824 136.299634 
+" style="fill: none; stroke: #2f5597; stroke-width: 5.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #1a1a1a" x="287.712" y="150.205868" transform="rotate(-0 287.712 150.205868)">China</text>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #1a1a1a" x="500.256" y="150.205868" transform="rotate(-0 500.256 150.205868)">10%</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #8a8a8a" x="475.81344" y="150.076473" transform="rotate(-0 475.81344 150.076473)">3,647</text>
+   </g>
+   <g id="line2d_25">
+    <path d="M 288.987264 155.490662 
+L 361.531187 155.490662 
+" style="fill: none; stroke: #62a89b; stroke-width: 5.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #1a1a1a" x="287.712" y="169.396896" transform="rotate(-0 287.712 169.396896)">Canada</text>
+   </g>
+   <g id="text_31">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #1a1a1a" x="500.256" y="169.396896" transform="rotate(-0 500.256 169.396896)">6%</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #8a8a8a" x="475.81344" y="169.267501" transform="rotate(-0 475.81344 169.267501)">2,325</text>
+   </g>
+   <g id="line2d_26">
+    <path d="M 288.987264 174.68169 
+L 335.234761 174.68169 
+" style="fill: none; stroke: #2f5597; stroke-width: 5.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #1a1a1a" x="287.712" y="188.587924" transform="rotate(-0 287.712 188.587924)">Australia</text>
+   </g>
+   <g id="text_34">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #1a1a1a" x="500.256" y="188.587924" transform="rotate(-0 500.256 188.587924)">4%</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #8a8a8a" x="475.81344" y="188.458529" transform="rotate(-0 475.81344 188.458529)">1,330</text>
+   </g>
+   <g id="line2d_27">
+    <path d="M 288.987264 193.872718 
+L 315.442821 193.872718 
+" style="fill: none; stroke: #2f5597; stroke-width: 5.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #1a1a1a" x="287.712" y="207.778952" transform="rotate(-0 287.712 207.778952)">Netherlands</text>
+   </g>
+   <g id="text_37">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #1a1a1a" x="500.256" y="207.778952" transform="rotate(-0 500.256 207.778952)">3%</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #8a8a8a" x="475.81344" y="207.649557" transform="rotate(-0 475.81344 207.649557)">1,252</text>
+   </g>
+   <g id="line2d_28">
+    <path d="M 288.987264 213.063746 
+L 313.891292 213.063746 
+" style="fill: none; stroke: #2f5597; stroke-width: 5.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #1a1a1a" x="287.712" y="226.969897" transform="rotate(-0 287.712 226.969897)">Germany</text>
+   </g>
+   <g id="text_40">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #1a1a1a" x="500.256" y="226.96998" transform="rotate(-0 500.256 226.96998)">3%</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #8a8a8a" x="475.81344" y="226.840585" transform="rotate(-0 475.81344 226.840585)">1,113</text>
+   </g>
+   <g id="line2d_29">
+    <path d="M 288.987264 232.254774 
+L 311.126388 232.254774 
+" style="fill: none; stroke: #2f5597; stroke-width: 5.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #1a1a1a" x="287.712" y="246.161008" transform="rotate(-0 287.712 246.161008)">Spain</text>
+   </g>
+   <g id="text_43">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #1a1a1a" x="500.256" y="246.161008" transform="rotate(-0 500.256 246.161008)">3%</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #8a8a8a" x="475.81344" y="246.031613" transform="rotate(-0 475.81344 246.031613)">1,047</text>
+   </g>
+   <g id="line2d_30">
+    <path d="M 288.987264 251.445802 
+L 309.813556 251.445802 
+" style="fill: none; stroke: #2f5597; stroke-width: 5.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #1a1a1a" x="287.712" y="265.351953" transform="rotate(-0 287.712 265.351953)">Italy</text>
+   </g>
+   <g id="text_46">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #1a1a1a" x="500.256" y="265.352036" transform="rotate(-0 500.256 265.352036)">3%</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #8a8a8a" x="475.81344" y="265.222641" transform="rotate(-0 475.81344 265.222641)">931</text>
+   </g>
+   <g id="line2d_31">
+    <path d="M 288.987264 270.63683 
+L 307.506154 270.63683 
+" style="fill: none; stroke: #2f5597; stroke-width: 5.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 8.5px; font-family: 'Arial'; text-anchor: start; fill: #1a1a1a" x="287.712" y="284.543064" transform="rotate(-0 287.712 284.543064)">Japan</text>
+   </g>
+   <g id="text_49">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Arial'; text-anchor: end; fill: #1a1a1a" x="500.256" y="284.543064" transform="rotate(-0 500.256 284.543064)">2%</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 8px; font-family: 'Arial'; text-anchor: end; fill: #8a8a8a" x="475.81344" y="284.41367" transform="rotate(-0 475.81344 284.41367)">899</text>
+   </g>
+   <g id="line2d_32">
+    <path d="M 288.987264 289.827858 
+L 306.869629 289.827858 
+" style="fill: none; stroke: #2f5597; stroke-width: 5.5; stroke-linecap: round"/>
+   </g>
+  </g>
+  <g id="text_51">
+   <text style="font-weight: 700; font-size: 15px; font-family: 'Arial'; text-anchor: start; fill: #2f5597" x="15.552" y="23.184" transform="rotate(-0 15.552 23.184)">B</text>
+  </g>
+  <g id="text_52">
+   <text style="font-weight: 700; font-size: 15px; font-family: 'Arial'; text-anchor: start; fill: #1a1a1a" x="33.696" y="23.184" transform="rotate(-0 33.696 23.184)">Look north for economic evidence (mostly)</text>
+  </g>
+  <g id="text_53">
+   <text style="font-size: 10.5px; font-family: 'Arial'; text-anchor: start; fill: #8a8a8a" x="33.696" y="44.712" transform="rotate(-0 33.696 44.712)">Share of studies naming a country, by WHO region and for the 10 most-named countries</text>
+  </g>
+  <g id="text_54">
+   <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: start; fill: #8a8a8a" x="33.696" y="319.608" transform="rotate(-0 33.696 319.608)">Share of the 36,365 studies that name a country (count in grey); a study can name several, so shares overlap.</text>
+  </g>
+  <g id="legend_1">
+   <g id="line2d_33">
+    <defs>
+     <path id="ma77b437f7f" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #000000; stroke-opacity: 0"/>
+    </defs>
+    <g>
+     <use xlink:href="#ma77b437f7f" x="39.6408" y="65.555845" style="fill: #2f5597; stroke: #000000; stroke-opacity: 0"/>
+    </g>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: start; fill: #4a4a4a" x="49.0158" y="68.180845" transform="rotate(-0 49.0158 68.180845)">High income</text>
+   </g>
+   <g id="line2d_34">
+    <defs>
+     <path id="m24d2d43c2c" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #000000; stroke-opacity: 0"/>
+    </defs>
+    <g>
+     <use xlink:href="#m24d2d43c2c" x="105.699394" y="65.555845" style="fill: #62a89b; stroke: #000000; stroke-opacity: 0"/>
+    </g>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: start; fill: #4a4a4a" x="115.074394" y="68.180845" transform="rotate(-0 115.074394 68.180845)">Upper middle income</text>
+   </g>
+   <g id="line2d_35">
+    <defs>
+     <path id="m6574aecc99" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #000000; stroke-opacity: 0"/>
+    </defs>
+    <g>
+     <use xlink:href="#m6574aecc99" x="200.935331" y="65.555845" style="fill: #d6b264; stroke: #000000; stroke-opacity: 0"/>
+    </g>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: start; fill: #4a4a4a" x="210.310331" y="68.180845" transform="rotate(-0 210.310331 68.180845)">Lower middle income</text>
+   </g>
+   <g id="line2d_36">
+    <defs>
+     <path id="m5e42b6f79e" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #000000; stroke-opacity: 0"/>
+    </defs>
+    <g>
+     <use xlink:href="#m5e42b6f79e" x="296.171269" y="65.555845" style="fill: #d98f7a; stroke: #000000; stroke-opacity: 0"/>
+    </g>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 7.5px; font-family: 'Arial'; text-anchor: start; fill: #4a4a4a" x="305.546269" y="68.180845" transform="rotate(-0 305.546269 68.180845)">Low income</text>
+   </g>
+  </g>
+ </g>
+</svg>

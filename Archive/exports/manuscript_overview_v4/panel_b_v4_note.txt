@@ -1,0 +1,1 @@
+B: tiles show 40,121 study–country mentions by 36,365 studies that name a country, grouped by WHO region; countries with at least 2% of all mentions or 10% of their region's are named (up to five per region) and the rest is shown as 'Other'.

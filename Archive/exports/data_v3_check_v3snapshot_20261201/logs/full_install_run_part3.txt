@@ -1,0 +1,18 @@
+  [ok] build_gbd_figures (58s): wrote C:\Users\Sawa\hee-landscape\docs\data\figure_copy.json
+  [ok] build_income_pubyear_figures (23s): wrote C:\Users\Sawa\hee-landscape\docs\data\figure_updates.json
+  [ok] build_income_pubyear_figures_v2 (11s): wrote C:\Users\Sawa\hee-landscape\docs\data\figure_updates.json (fig_equity_time.webp caption)
+  [ok] create_intervention_mix_v2 (11s): wrote C:\Users\Sawa\hee-landscape\docs\figures\fig_intervention_mix_pubyear_v2.webp
+  [skip] create_theme_rank_v2: writes exports/ only; the site figure is build_income_pubyear_figures_v3's paper Figure 4
+  [ok] build_intervention_redesign_v3 (15s):   Other                        n=   880 L&MIC 35%
+  [ok] build_eval_type_figures (5s): fig_decision_time.webp -> fig_decision_time_v2.svg: Study summaries increasingly report what decision-makers need
+  [ok] build_authorship_figures (11s): fig_map_authorship.webp -> fig_map_authorship_v2.svg: Studies about countries in Africa are least likely to include a local author
+  [ok] build_denominator_audit_v2 (7s): }
+  [ok] build_research_burden_ratio_v2 (2s): C:\Users\Sawa\hee-landscape\docs\figures\fig_research_burden_ratio.svg
+  [ok] build_funder_scorecard_v3 (2s): C:\Users\Sawa\hee-landscape\docs\figures\fig_funder_scorecard_v2.svg
+  [ok] build_funder_scorecard_absolute_v2 (2s): C:\Users\Sawa\hee-landscape\docs\figures\fig_funder_scorecard_absolute.svg
+  [ok] build_remaining_figures_reconciled_v2 (50s): 15 remaining figures rebuilt from current inputs.
+  [ok] install_reconciled_figures (25s): installed 15 figures (15 gallery entries); 44 gallery figures checked, 0 missing
+  [ok] build_wellcome_funder_figure (14s): 15,153 of 59,898 studies name a funder; top: NIHR HTA Programme (951), NIHR (787), US NIH (703); 2 gallery entries updated; wrote fig_funder_funders.s
+  [ok] build_wellcome_themes_v16 (6s): C:\Users\Sawa\hee-landscape\exports\wellcome_themes_v16_build\wellcome_analysis.html
+  [ok] selection_flow (4s): wrote C:\Users\Sawa\hee-landscape\docs\figures\fig_selection_v3.svg; paper01 -> fig_selection_v3.svg; funnel 14 rows; 1 gallery entries; all boxes add
+all steps done.

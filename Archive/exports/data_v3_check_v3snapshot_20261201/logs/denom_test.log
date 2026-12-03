@@ -1,0 +1,55 @@
+{
+  "counts": {
+    "countries_known_oa_at_least_5": 137,
+    "countries_at_least_5": 143,
+    "website_burden_and_studies": 152,
+    "website_with_studies": 153,
+    "website_with_burden": 154,
+    "website_country_list": 155,
+    "full_geography_countries": 191,
+    "full_geography_pairs": 41942,
+    "website_pairs": 41731,
+    "website_burden_pairs": 41569,
+    "national_gbd_country_list": 204,
+    "national_gbd_pairs": 41774,
+    "national_gbd_countries_with_studies": 186
+  },
+  "inequality": {
+    "countries": 106,
+    "pairs": 11033,
+    "top_study_countries": [
+      "CHN",
+      "IND",
+      "BRA",
+      "THA",
+      "ZAF"
+    ],
+    "top_study_evidence_share": 0.5563310069790628,
+    "top_study_burden_share": 0.4332863899566732,
+    "top_burden_countries": [
+      "IND",
+      "CHN",
+      "NGA",
+      "IDN",
+      "PAK"
+    ],
+    "top_burden_evidence_share": 0.46206834043324574,
+    "top_burden_burden_share": 0.5172795362071521,
+    "least_served_countries_crossing_half": 41,
+    "least_served_burden_share": 0.5166252199497597,
+    "least_served_evidence_share": 0.16205927671530862,
+    "least_served_pairs": 1788,
+    "interpolated_evidence_share_at_half": 0.1537059915794943,
+    "gini": 0.480746187821689
+  },
+  "reach_2025": {
+    "Website country list": {
+      "countries": 153,
+      "unreached": 2
+    },
+    "Natural Earth countries, no population floor": {
+      "countries": 196,
+      "unreached": 19
+    }
+  }
+}

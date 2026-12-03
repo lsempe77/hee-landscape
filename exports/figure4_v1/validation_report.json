@@ -1,0 +1,100 @@
+{
+  "started_utc": "2026-12-03T11:38:18.172561+00:00",
+  "status": "passed",
+  "main": "22",
+  "appendix": "16",
+  "panel_c_axis": "KLD",
+  "period": [
+    2010,
+    2023
+  ],
+  "steps": [
+    {
+      "script": "build_figure4_data_v3.py",
+      "exit_code": 0,
+      "log": "validation_logs/build_figure4_data_v3.py.log"
+    },
+    {
+      "script": "test_figure4_v3.py",
+      "exit_code": 0,
+      "log": "validation_logs/test_figure4_v3.py.log"
+    },
+    {
+      "script": "verify_figure4_v3.py",
+      "exit_code": 0,
+      "log": "validation_logs/verify_figure4_v3.py.log"
+    },
+    {
+      "script": "reconcile_figure4_v2.py",
+      "exit_code": 0,
+      "log": "validation_logs/reconcile_figure4_v2.py.log"
+    },
+    {
+      "script": "regress_figure4_4a_v2.py",
+      "exit_code": 0,
+      "log": "validation_logs/regress_figure4_4a_v2.py.log"
+    },
+    {
+      "script": "plot_figure4_v7.py",
+      "exit_code": 0,
+      "log": "validation_logs/plot_figure4_v7.py.log"
+    },
+    {
+      "script": "verify_figure4_render_v2.py",
+      "exit_code": 0,
+      "log": "validation_logs/verify_figure4_render_v2.py.log"
+    },
+    {
+      "script": "test_figure4_render_v2.py",
+      "exit_code": 0,
+      "log": "validation_logs/test_figure4_render_v2.py.log"
+    }
+  ],
+  "limits": [
+    "Numerical agreement does not validate modelling assumptions.",
+    "Bias diagnostic assumes multinomial links; not an exact correction.",
+    "Optional sensitivities and total uncertainty are not certified by this run."
+  ],
+  "sha256": {
+    "scripts/build_figure4_data_v3.py": "3c2d28d498460cbc070ed60d6ae62723869a3438874dc5e420cd63e96f2fa4b8",
+    "scripts/test_figure4_v3.py": "d694afd82da284c77003e76bd814a94c60e1e767be3b77d5dd209d4ceed10744",
+    "scripts/verify_figure4_v3.py": "16adbd6b1d4fe55e347194872c6fe44d4ded1dda857089b6f6eb26b2f0691c4a",
+    "scripts/reconcile_figure4_v2.py": "f7e748e21317bb04cc62a335cf5d0a0462740853063f09c601c9f458508170a7",
+    "scripts/regress_figure4_4a_v2.py": "edd30f96d230bb9406478b2054213b984effe93e306b483f454178e3ed191817",
+    "scripts/plot_figure4_v7.py": "ab0586893b55c2e63613e4fa70186e5af908bcda68fc1bdbd8b084bee67ef554",
+    "scripts/verify_figure4_render_v2.py": "adb1c082695801e13fa6469fc860afe25391ced27368513baf3b9d3a7a179090",
+    "scripts/test_figure4_render_v2.py": "ab3d9811756711228f97df5b45df4b6b63c0ac0b25193573c4264fc3b033ae46",
+    "scripts/run_figure4_validation_v2.py": "00b79a1c530f98cd3ece253d91b286fceab40f4111cb67df47bdb0a7e6bf763c",
+    "exports/figure4_v1/figure4_country_manifest.csv": "71f5e32b02ccf6204573c2b9e4d22c2a9471180f0e1eb38f67d9eb4966632653",
+    "exports/figure4_v1/gbd_global_vs_country_sum.csv": "8dfc4bd693f1ec133eedd3ed8554b9f37a89c6193a759bdfef41a211c5bd014c",
+    "exports/figure4_v1/kld_annual_16.csv": "ed8f6a1b90c0c10fc504f527587da1f25dee57a61d9f3ca0236f2b8df3efa6ca",
+    "exports/figure4_v1/kld_annual_22.csv": "ec76d9a2f9ba88d63f26c5f564f4e2d45ae4819d289ccf1c51981afbf0f5deee",
+    "exports/figure4_v1/kld_cause_shares_16.csv": "81ecf74e9d61ffe22d1683290492fc2b8283c7942cf0b55938fc2f31fb05a683",
+    "exports/figure4_v1/kld_cause_shares_22.csv": "fa55de2b3b37cbad358608445d56894e5ec2f713581d0d5b2cc0efe130630692",
+    "exports/figure4_v1/panel_a_annual_16.csv": "3adb6551b17983fdd6058aa743525b4bdafb04958c85c2016c4b2fec638bc172",
+    "exports/figure4_v1/panel_a_annual_22.csv": "051a7c3269b9dd1427579037aca31f7741de1b21fccae988537ed28fbe03155f",
+    "exports/figure4_v1/panel_a_ratio_16.csv": "d5f55e1f8bca0a18808d6c2e2d6e8f50808941886a66060c1f7f7beda5a967a5",
+    "exports/figure4_v1/panel_a_ratio_22.csv": "a40d8f49fa4a90100581e9143b51b39ffa03ef84a3ddfac52d9d0a0068896bf0",
+    "exports/figure4_v1/reconcile_4a_bridge.csv": "03a02c1d7ff438e4dd73634b3931b21312c173cf17b6335506631e3ddfd78d43",
+    "exports/figure4_v1/reconcile_base_by_year_16.csv": "79d96608bdbbb53ed35ecab0d86b6baa9a1ab82efa86913a308860edef7dff49",
+    "exports/figure4_v1/reconcile_base_by_year_22.csv": "4a00f10efcee268e659c147214e5a12646f8f5b16d917fce4a9ef680caad9310",
+    "exports/figure4_v1/regress_4a_steps.csv": "961d8abe2b321fa5c08022c121508ddf336e2f77811c17f374cdf0b4f98eece2",
+    "exports/figure4_v1/figure4_summary.json": "c3d9e48dcd9766b0d847c96969004ba55c64afb712e6e889113bb1f5c98fa2f9",
+    "exports/figure4_v1/figure4_styled_22causes.png": "357f0a6507cfae552d9582ff5b1f1e70e96c557bde6287c0e87657c20ce1c6b8",
+    "exports/figure4_v1/figure4_styled_22causes.pdf": "ba024e3844a6196eaa73fb9d16e9e20cfc4ff5c3f6de4762ceb43656619cf214",
+    "exports/figure4_v1/figure4_styled_22causes.svg": "d6b39aba2c50a62518cb0e55da0e6571421b80552eda1374e9a51592e70463c0",
+    "exports/figure4_v1/figure4_styled_16causes.png": "de4ef7a6039c184d2cff3ccc402718ebf65360f31fcfcc108b2bc5119a7d1b80",
+    "exports/figure4_v1/figure4_styled_16causes.pdf": "ccfc0bf21ea464f93c93d2c1c33c804030f5e7220b2fc94bffee8bc9c57255a4",
+    "exports/figure4_v1/figure4_styled_16causes.svg": "8fc8bb8968afc4162cf6fa132553e67c2fa524c31d47d224a87ef137f4ed20d8",
+    "exports/figure4_v1/figure4_styled_22causes_weighted.png": "06df3e5c540f9fb773cf95a4fa3ab43828923367d65d72a8d41855d87e0aa36f",
+    "exports/figure4_v1/figure4_styled_22causes_weighted.pdf": "e247515ae5d4290180b1132c22127d8a8b639f13fc1f1048dfca5b8d91672765",
+    "exports/figure4_v1/figure4_styled_22causes_weighted.svg": "69682ebcbdd8177d070f18a7cdec6615cb741b624efcc8cecd7ce2f5902287ae",
+    "exports/figure4_v1/figure4_styled_16causes_weighted.png": "91e9a997a2b740f4680817e320ce9040616b9ed2cd6ae051f018967916248a4c",
+    "exports/figure4_v1/figure4_styled_16causes_weighted.pdf": "187f2653a01a86463f6882f45b9dcfe6fcabb1ef98dc2402730021980933aac8",
+    "exports/figure4_v1/figure4_styled_16causes_weighted.svg": "a5cfcc5ce29fbffc36bdc2523edfa5c852fb6cc9e0f4039099dac343fa0c0440",
+    "methods/figure4_current_decisions.md": "b32077461fc58e364ac89c33c2baf4645bafcc84feae5db2a0f421d6c82d75bd",
+    "methods/figure4_kld_plan_v3.md": "afad100e042e91c55cd297e94f09c8cddd82084febdb98581d33fe7af84d154c",
+    "methods/figure4_formula_sheet_v4.md": "6d7bcc91e29c06285be2db9c23bb513532d38408b7ecaa7b4f8bf34cf54cf8ae"
+  },
+  "finished_utc": "2026-12-03T11:40:21.919139+00:00"
+}

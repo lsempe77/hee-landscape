@@ -1,0 +1,4 @@
+wrote C:\Users\Sawa\hee-landscape\scripts\income_pubyear.csv: 155 countries x 2010-2026
+updated C:\Users\Sawa\hee-landscape\docs\data\countries.json: income_y for 155 countries (63 change group over 2010-2026)
+wrote C:\Users\Sawa\hee-landscape\data\hee_analysis_master_v3_site.csv.tmp: 59,898 rows; 1,005 with a different group at publication, 9 not classified that year
+wrote C:\Users\Sawa\hee-landscape\data\hee_geo_long_v3_site.csv.tmp: 43,994 rows; 1,264 with a different group at publication, 11 not classified that year

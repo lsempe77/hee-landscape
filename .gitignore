@@ -37,3 +37,6 @@ exports/wellcome_themes_v17_build/
 exports/wellcome_themes_standalone_2026-11-25_v3/*.pdf
 # rebuild_v3_v1.py run logs (local only)
 exports/data_v3_check/logs/
+
+# Local screenshots, scratch scripts and inspection material are not deliverables.
+/tmp/

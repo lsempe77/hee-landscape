@@ -1,0 +1,1 @@
+B: 40,121 study–country counts for 189 countries and territories named by 36,365 studies; a study naming several countries counts once for each. Colour: current World Bank income group (Taiwan high income); high-income countries hold 73% of the counts. Small countries without a map outline are placed at approximate centroids.

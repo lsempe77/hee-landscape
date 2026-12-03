@@ -4,6 +4,10 @@ Static site for the health economic evaluation (HEE) evidence map, published at
 <https://3ieimpact.pages.dev/hee/>. Plain HTML/JS served from `docs/`: no server, no build step.
 **Anything pushed to `main` goes live.**
 
+## Current figures, analyses and verification
+
+Open [CURRENT_ANALYSES.md](CURRENT_ANALYSES.md) for the current figures, source code, population definitions and verification records. Superseded versions are consolidated in [Archive/](Archive/README.md). Required older code dependencies are listed in [the organisation report](methods/repository_organisation.md).
+
 ## Before you push
 
 Several people push here, so it is easy to undo someone's recent design work (for example the
@@ -34,7 +38,7 @@ Overview cards' links) by editing an old copy of `docs/app.js`. To guard against
 `build_wellcome_analysis_gbd_v6_v3data.py` and the funder rule in `scripts/funder_rule_v3.py`).
 `exports/wellcome_themes_standalone_2026-11-25_v3/wellcome_priority_themes-v3.16.html` is the only page in that
 folder; every other version (v2, v3–v3.10, v3.9-final on v2.1 data, v3.13 on v3 data, v3.14 on the first v3b base, and v3.11–v3.12, same-day v3 builds superseded by
-funder-rule fixes) is in its `Archive/` subfolder. v3.10 only removed the "About the thematic mapping" link from the
+funder-rule fixes) is in `Archive/exports/wellcome_priority_themes/`. v3.10 only removed the "About the thematic mapping" link from the
 top banner; the final design keeps that link, so v3.10 is superseded.
 It follows `wellcome_dashboard_v3_spec.md` in the same folder. The full record of what was decided and why is in
 `wellcome_dashboard_v3_report.md` in that folder. Read its "Start here" section before changing anything.
@@ -109,7 +113,7 @@ Burroughs Wellcome Fund remains a separate funder. v3.15 is archived; v3.16 chan
   headline figures as tinted tiles, violet accents on section headings, cool greys (not identified #E3E4EC;
   multi-country/unavailable #CDD3DD) and a light fill under the trend line. Theme tabs open with a two-line
   summary; the detail stays in "Definition and matching criteria". Keep this look unless the owner asks to
-  change it. The top banner has no "About the thematic mapping" link (removed in v3.10 at the owner's request).
+  change it. The top banner keeps the "About the thematic mapping" link; v3.10, which removed it, is superseded.
 - **Look and downloads (v3.5):**
   - Colours were checked with a palette validator: Wellcome #5530C8, other funders #B9A6F2, not identified
     #E2DFE8; high-income #0B7FA3, low- and middle-income #E5793A, other #D8D2C6. Re-validate if you change them.
@@ -123,44 +127,23 @@ Burroughs Wellcome Fund remains a separate funder. v3.15 is archived; v3.16 chan
   as a .txt file, and its URL is in the report.
 - The PTSD/OCD coding fix in the shared GBD coding, which needs team approval.
 
-### History: v2 page (superseded by v3; kept for reference)
-
-The notes below describe `Archive/wellcome_priority_themes-v2.html` (built with v6), which is kept unchanged. **v3 reversed
-several of these choices on purpose** (the 17 review additions, Climate & Health and broad Mental Health). Do not
-restore them from these notes.
-
-v2 page: `Archive/wellcome_priority_themes-v2.html` (renamed from `wellcome_priority_themes.html`).
-
-- **Build it from the scripts, never by hand.** Run `python scripts/build_wellcome_analysis_gbd_v6.py`, then
-  `python scripts/export_wellcome_standalone_v2.py`. v6 writes only to `exports/wellcome_themes_v6_build/`
-  (git-ignored), and the export goes to a new dated folder; neither touches `docs/`. Do not rebuild the
-  standalone with v5 or `export_wellcome_standalone.py`: that brings back the old wording and drops the
-  additions below.
-- **17 studies added on review are counted in the themes.** These are Wellcome-funded publications that GBD
-  codes to another condition, judged from title and abstract to fit a theme: 13 Infectious Diseases
-  (antimicrobial stewardship, 4 HPV vaccine, 5 hepatitis C, 2 Group B strep vaccine, AIMS antibiotic
-  prophylaxis), 1 Mental Health (MENISCUS), and 3 Climate & Health (palm-oil tax, red-meat tax, walking to
-  work; sub-area "Mitigation with health co-benefits"). They are listed by record ID, with a reason for
-  each, in `REVIEW_ADDED` in the v6 script. Totals: Infectious 6,346, Mental Health 1,913, Climate 105.
-  129 Wellcome-funded publications are in the themes and 45 are beyond them (previously 112 and 62).
-- **One integrated view, no toggle.** The ◆ marker appears only beside those 17 titles in each theme's
-  "What the N publications cover" lists, with a hover note giving their GBD code and the reason. In
-  Infectious Diseases and Mental Health they form an "Added on review (GBD codes another condition)" group.
-  There is no ◆ note on the theme cards. A toggle version exists (`--toggle`) but was not chosen.
-- **Technical details and sources** uses the wording agreed on 25 Nov 2026:
-  - the funding share sentence ("Funding is recorded for X% of the current evidence base");
-  - a shorter World Bank income sentence;
-  - "Theme mapping." as its own heading, then one paragraph each for Infectious Diseases, Mental Health,
-    HPV/hepatitis C classification and Climate & Health;
-  - one ◆ "Added on review" line, which notes that other funders' publications were not reviewed this way.
-
-  The old "Source: …" paragraph and the paragraph on how themes were defined were removed on purpose.
-- Only Wellcome-funded publications were reviewed for additions, so Wellcome's theme counts are not
-  directly comparable with other funders'. Keep that caveat if the page changes.
-- **The live map is unchanged.** `docs/figures/wellcome_analysis.html` is still the v5, GBD-only page, which
-  matches the manuscript. Changing the live page is a separate decision.
-
 ## Latest updates
+
+- **3 Dec 2026: repository organisation.** Superseded figure packages, scripts and methods are consolidated under `Archive/`. Current manuscript outputs remain in their existing latest folders. Figure 2 source tables and its map boundary asset now live in `exports/manuscript_figure2_v5/source_data/`. See `CURRENT_ANALYSES.md` and the organisation/verification records in `methods/`.
+
+
+- **3 Dec 2026: all current KLD figures use economic evaluations only**, excluding standalone reviews.
+  Figure 4 keeps 22 causes main and 16 supplementary, with annual 2010–2023 curves and companion views
+  showing publication-weighted mean annual KLD. The map displays these current analyses instead of the
+  archived October replication. Rebuild with `python scripts/run_figure4_validation_v2.py`.
+
+
+- **2 Dec 2026: Figure 4 consolidated and validated.** Current KLD-axis figures: 22 causes main, 16 appendix.
+  Use [the handoff](methods/figure4_current_decisions.md) and `python scripts/run_figure4_validation_v2.py`.
+  Earlier Figure 4 scripts/specs/presentations are archived and labelled OLD.
+
+- **2 Dec 2026: Figure 4 main/appendix decision.** The team chose 22 causes as main and 16 as appendix.
+  Current instructions and figure locations: [Figure 4 handoff](methods/figure4_current_decisions.md).
 
 - **2 Dec 2026: Wellcome Trust naming.** Priority-themes page v3.16 (builder v17) uses Wellcome Trust throughout,
   with WT in compact count labels. Counts and scope are unchanged; the embedded page and thumbnail match.
@@ -271,10 +254,10 @@ Newest first; add a line here when you push something colleagues should know abo
 - **21 Oct 2026: Infectious Diseases scope candidates.** `scripts/build_infectious_candidates.py` lists
   hepatitis, vaccine and antimicrobial-resistance publications that GBD codes outside the infectious
   theme. The scope decision is pending; theme counts are unchanged.
-- **21 Oct 2026: Old site builds unpublished.** `docs/v1`–`v3` moved to `archive/site_builds/`.
+- **21 Oct 2026: Old site builds unpublished.** `docs/v1`–`v3` moved to `Archive/site_builds/`.
 - **20 Oct 2026: Wellcome-funded publications by year** figure in `exports/wellcome_by_year_2026-10-20/`.
 - **20 Oct 2026: Repository tidied.** Every script is indexed by purpose in
-  [scripts/README.md](scripts/README.md); superseded scripts are in `scripts/archive/`, older exports
+  [scripts/README.md](scripts/README.md); superseded scripts are in `Archive/scripts/`, older exports
   in `archive/exports/`.
 
 **Current data: HEE dataset v3, 59,898 included publications** (2010–2026; `hee_analysis_master.csv`,
@@ -290,7 +273,7 @@ v2.1 data (41,610) is kept in `data/raw/` so the old site can still be rebuilt.
 | `manuscript figures Oct 19/` | figures for the interim manuscript | no |
 | `exports/` | dated exploratory outputs and review records (e.g. the Climate & Health decisions the Wellcome view cites) | no |
 | `output/` | figures written by the country concentration scripts | no |
-| `archive/` | superseded outputs and the earlier site builds `site_builds/v1`–`v3`; see [archive/README.md](archive/README.md) | no |
+| `archive/` | superseded outputs and the earlier site builds `site_builds/v1`–`v3`; see [Archive/README.md](Archive/README.md) | no |
 | `tests/` | tests for the denominator audit, review screening and Wellcome analysis | no |
 | `data/` | the HEE v3 share (master, geo, GBD, outcomes, affiliation, topic files) and World Bank / GBD / IHME lookups; `data/raw/` holds the v2.1 inputs; all git-ignored, ask the team for a copy | no |
 

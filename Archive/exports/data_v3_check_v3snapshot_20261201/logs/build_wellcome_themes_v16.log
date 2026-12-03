@@ -1,0 +1,9 @@
+note: 24 reviewed Climate & Health records are not in the v3 base; dropped
+note: 2 added-on-review records no longer qualify on v3 and are dropped: 131199142, 132530578
+H=59,898 F=15,153 W=244
+Union: n=3,395 funded=1,066 wellcome=64 other_only=1,002 none=2,329
+Infectious Diseases: n=1,950 funded=622 wellcome=56 other_only=566 none=1,328
+Mental Health: n=1,446 funded=444 wellcome=8 other_only=436 none=1,002
+Wellcome captured 64 / not captured 180; overlap I&M 1
+Checks: W_subset_F=True, theme_segments_sum=True, union_segments_sum=True, captured_plus_not_captured_equals_W=True, union_equals_sum_minus_overlap=True, trend_sums_to_W=True, unmatched_lists_sum_to_W_minus_T=True, unique_record_ids=True, wellcome_list_equals_W=True
+C:\Users\Sawa\hee-landscape\exports\wellcome_themes_v16_build\wellcome_analysis.html

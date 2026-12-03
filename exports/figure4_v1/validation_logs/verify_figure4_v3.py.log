@@ -1,0 +1,42 @@
+[inputs]
+  PASS  base n = 46,261
+  PASS  154-country manifest hash  01d33542d475
+  PASS  max country-sum vs Global gap  0.385492%
+
+[16 causes] 4b/4c
+  PASS  kld_annual_16.csv: 14 rows x 16 cols  max |diff| = 9.99e-14 (chg_observed_pct)
+  PASS  zero_research_causes empty in every year (16)
+  PASS  kld_cause_shares_16.csv: 224 rows x 4 cols  max |diff| = 1.32e-16 (kld_term)
+  PASS  publication-weighted mean annual KLD (16)
+  PASS  unique evaluation weights (16)
+  PASS  summary.json 4b/4c headline numbers (16)  max |diff| = 2.49e-14
+  PASS  2023 main endpoint and bias summary (16)  max |diff| = 8.88e-14
+  PASS  main/appendix role (16)
+
+[16 causes] 4a
+  PASS  4a weights sum to 1 per count (16, 18850 counts)
+  PASS  panel_a_annual_16.csv: 448 rows x 3 cols  max |diff| = 3.55e-15 (ratio)
+  PASS  panel_a_ratio_16.csv: 32 rows x 3 cols  max |diff| = 8.88e-16 (ratio)
+  PASS  summary.json 4a accounting (16)  {"counts_no_cause_in_set": 8605, "counts_low_lowermiddle": 2126, "counts_uppermiddle_high": 16724, "unique_studies_counted": 17364}
+  PASS  burden country-years excluded (16)  SSD 2010, SSD 2011, VEN 2021, VEN 2022, VEN 2023
+  headline: KLD 2010 0.207988  2019 0.149264  2021 0.172320  2023 0.175886
+
+[22 causes] 4b/4c
+  PASS  kld_annual_22.csv: 14 rows x 16 cols  max |diff| = 2.98e-13 (chg_research_fixed_pct)
+  PASS  zero_research_causes empty in every year (22)
+  PASS  kld_cause_shares_22.csv: 308 rows x 4 cols  max |diff| = 1.46e-16 (kld_term)
+  PASS  publication-weighted mean annual KLD (22)
+  PASS  unique evaluation weights (22)
+  PASS  summary.json 4b/4c headline numbers (22)  max |diff| = 4.44e-14
+  PASS  2023 main endpoint and bias summary (22)  max |diff| = 2.13e-14
+  PASS  main/appendix role (22)
+
+[22 causes] 4a
+  PASS  4a weights sum to 1 per count (22, 22767 counts)
+  PASS  panel_a_annual_22.csv: 616 rows x 3 cols  max |diff| = 4.44e-15 (ratio)
+  PASS  panel_a_ratio_22.csv: 44 rows x 3 cols  max |diff| = 8.88e-16 (ratio)
+  PASS  summary.json 4a accounting (22)  {"counts_no_cause_in_set": 4688, "counts_low_lowermiddle": 2363, "counts_uppermiddle_high": 20404, "unique_studies_counted": 21063}
+  PASS  burden country-years excluded (22)  SSD 2010, SSD 2011, VEN 2021, VEN 2022, VEN 2023
+  headline: KLD 2010 0.222912  2019 0.174046  2021 0.199386  2023 0.225528
+
+ALL PASS

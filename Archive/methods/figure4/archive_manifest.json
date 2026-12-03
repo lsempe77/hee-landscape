@@ -1,0 +1,157 @@
+[
+  {
+    "old": "scripts\\build_figure4_data_v1.py",
+    "archived": "scripts\\archive\\figure4\\build_figure4_data_v1.py",
+    "sha256": "7c68f1ff4e1ba90122cfe7afd714561e1fed4f1c2990a28d1943a6b7d3cedd93"
+  },
+  {
+    "old": "scripts\\test_figure4_v1.py",
+    "archived": "scripts\\archive\\figure4\\test_figure4_v1.py",
+    "sha256": "69393a838456a4c0db54676fc23f301084de66060c55f5b532fbf17a7e6164a8"
+  },
+  {
+    "old": "scripts\\verify_figure4_v1.py",
+    "archived": "scripts\\archive\\figure4\\verify_figure4_v1.py",
+    "sha256": "ab9224b16a7f378770d960bb9bef7217bf76031754a369446ec8063e56ef11a0"
+  },
+  {
+    "old": "scripts\\plot_figure4_v1.py",
+    "archived": "scripts\\archive\\figure4\\plot_figure4_v1.py",
+    "sha256": "8e9a81b2168719d7bd46294aeabc2652d55f5e8b5c5ba17881f7142146c60d65"
+  },
+  {
+    "old": "scripts\\plot_figure4_v2.py",
+    "archived": "scripts\\archive\\figure4\\plot_figure4_v2.py",
+    "sha256": "8e5b967d8b75045160f535d79b23726daf3ffec4bab5c601f4e232ce517360e4"
+  },
+  {
+    "old": "scripts\\plot_figure4_v3.py",
+    "archived": "scripts\\archive\\figure4\\plot_figure4_v3.py",
+    "sha256": "7914fbd0a662388068ba218655c7be4b870b66bffaafab1417725fdba81c2a1a"
+  },
+  {
+    "old": "scripts\\plot_figure4_v4.py",
+    "archived": "scripts\\archive\\figure4\\plot_figure4_v4.py",
+    "sha256": "1c372032635194e37b1137436bc1c75e79586aa696fd816c583f749fe4dd1551"
+  },
+  {
+    "old": "scripts\\plot_figure4_v5.py",
+    "archived": "scripts\\archive\\figure4\\plot_figure4_v5.py",
+    "sha256": "01507bd49f628310f4b9b5e21fb276398b4ab600379ad5687665d0a06e094c0b"
+  },
+  {
+    "old": "methods\\figure4_formula_sheet_v1.md",
+    "archived": "methods\\archive\\figure4\\figure4_formula_sheet_v1.md",
+    "sha256": "c37476492c8f74f0980e6897072185fe2b61fa5da9d32989cdd9f85b06525d7c"
+  },
+  {
+    "old": "methods\\figure4_formula_sheet_v2.md",
+    "archived": "methods\\archive\\figure4\\figure4_formula_sheet_v2.md",
+    "sha256": "edfadb5321bcd2c6e19e2fcea33ea967dce01a0181db95316137e16e35711459"
+  },
+  {
+    "old": "methods\\figure4_formula_sheet_v3.md",
+    "archived": "methods\\archive\\figure4\\figure4_formula_sheet_v3.md",
+    "sha256": "79caac07408d984cb9e9c4ccd0272402de5e65bda7086f91c3c45c1f5d1fe75e"
+  },
+  {
+    "old": "methods\\figure4_kld_plan_v1.md",
+    "archived": "methods\\archive\\figure4\\figure4_kld_plan_v1.md",
+    "sha256": "c37ee7cba7facec193f77b791162638652e3fe422c5eb08c81907f06435397e3"
+  },
+  {
+    "old": "methods\\figure4_kld_plan_v2.md",
+    "archived": "methods\\archive\\figure4\\figure4_kld_plan_v2.md",
+    "sha256": "2f0876a44e5fbbb670b349ed653aa19052fb64d217edb4b6763b78b4989ac66d"
+  },
+  {
+    "old": "methods\\figure4_own_decisions_v1.md",
+    "archived": "methods\\archive\\figure4\\figure4_own_decisions_v1.md",
+    "sha256": "7c4c00264f61f3cf3e2c9b28eba5ea9a6841c2d2f84986288895d11d4cc8e3bb"
+  },
+  {
+    "old": "methods\\figure4_own_decisions_v2.md",
+    "archived": "methods\\archive\\figure4\\figure4_own_decisions_v2.md",
+    "sha256": "09a94f91562871527c714a5148f8f854111abaa7b791319078a9590da7a67d3c"
+  },
+  {
+    "old": "methods\\figure4_code_review_v1.md",
+    "archived": "methods\\archive\\figure4\\figure4_code_review_v1.md",
+    "sha256": "75a0bc0b7e6ac7b77fab43fbfb22893e44312b12ad55aaec4d00d9091f067882"
+  },
+  {
+    "old": "methods\\figure4_code_review_v2.md",
+    "archived": "methods\\archive\\figure4\\figure4_code_review_v2.md",
+    "sha256": "8880bd033e386dcecc6fa3aaf8a26dfab0dbbb560b257192ba10d45cb486f627"
+  },
+  {
+    "old": "exports\\figure4_v1\\figure4_draft_16causes.png",
+    "archived": "exports\\figure4_v1\\archive\\figure4_draft_16causes.png",
+    "sha256": "623efddfd4d03b7f8d9077cf387fd4d91d1cf061385321e8b1e6ce0620289b8d"
+  },
+  {
+    "old": "exports\\figure4_v1\\figure4_draft_22causes.png",
+    "archived": "exports\\figure4_v1\\archive\\figure4_draft_22causes.png",
+    "sha256": "9d4e3f4986b828ed275117c2814ac44cfc8c77ad53d04e3d86e75981fc5bad74"
+  },
+  {
+    "old": "exports\\figure4_v1\\figure4_styled_16causes_kld_axis.pdf",
+    "archived": "exports\\figure4_v1\\archive\\figure4_styled_16causes_kld_axis.pdf",
+    "sha256": "b8908a61744ea99458d4add61b267837138d991d84c5a8bd7cd437c34f65549d"
+  },
+  {
+    "old": "exports\\figure4_v1\\figure4_styled_16causes_kld_axis.png",
+    "archived": "exports\\figure4_v1\\archive\\figure4_styled_16causes_kld_axis.png",
+    "sha256": "890729fb0eb33d856f55fdef121ca4b7fa2a6383fefc54184326d43e0ef6eaad"
+  },
+  {
+    "old": "exports\\figure4_v1\\figure4_styled_16causes_kld_axis.svg",
+    "archived": "exports\\figure4_v1\\archive\\figure4_styled_16causes_kld_axis.svg",
+    "sha256": "98ea0a3aa977b4d2332fc6f08951e72d4fea15c6869fa6cdf187884d455cbb00"
+  },
+  {
+    "old": "exports\\figure4_v1\\figure4_styled_16causes_pct_change.pdf",
+    "archived": "exports\\figure4_v1\\archive\\figure4_styled_16causes_pct_change.pdf",
+    "sha256": "dc99fb2668557ea66f772f190628a58f67707d48e6bb5b10a5463527e6d7c904"
+  },
+  {
+    "old": "exports\\figure4_v1\\figure4_styled_16causes_pct_change.png",
+    "archived": "exports\\figure4_v1\\archive\\figure4_styled_16causes_pct_change.png",
+    "sha256": "73a458f609fb411678f9ddbb8236d0aad1260a9a9a472abab246877e449aa281"
+  },
+  {
+    "old": "exports\\figure4_v1\\figure4_styled_16causes_pct_change.svg",
+    "archived": "exports\\figure4_v1\\archive\\figure4_styled_16causes_pct_change.svg",
+    "sha256": "390d61d13304f068bac8a77a9ec7956acc47aed06f204418f22d5c7326740b3f"
+  },
+  {
+    "old": "exports\\figure4_v1\\figure4_styled_22causes_kld_axis.pdf",
+    "archived": "exports\\figure4_v1\\archive\\figure4_styled_22causes_kld_axis.pdf",
+    "sha256": "72cff8ac78f2ba490f201c89ad84b5e88d34deab962f07afa0fa3e863a47fc97"
+  },
+  {
+    "old": "exports\\figure4_v1\\figure4_styled_22causes_kld_axis.png",
+    "archived": "exports\\figure4_v1\\archive\\figure4_styled_22causes_kld_axis.png",
+    "sha256": "f0a3a480fc174f8de6ec93b79b03e0ae5b26a00e94f8ef93a401ffa0706838e8"
+  },
+  {
+    "old": "exports\\figure4_v1\\figure4_styled_22causes_kld_axis.svg",
+    "archived": "exports\\figure4_v1\\archive\\figure4_styled_22causes_kld_axis.svg",
+    "sha256": "5dff455a4693768e001e920680f150221155eceb6d855d0085a47b4ac706e714"
+  },
+  {
+    "old": "exports\\figure4_v1\\figure4_styled_22causes_pct_change.pdf",
+    "archived": "exports\\figure4_v1\\archive\\figure4_styled_22causes_pct_change.pdf",
+    "sha256": "26eb8ac4a263fdcd4c2e3f3a367e1c24729f744207aa07760c86811705912ddd"
+  },
+  {
+    "old": "exports\\figure4_v1\\figure4_styled_22causes_pct_change.png",
+    "archived": "exports\\figure4_v1\\archive\\figure4_styled_22causes_pct_change.png",
+    "sha256": "2ebdf773faf4fd00e5b8ce33da246a9981067a027bd5cd2562e0506f374e939a"
+  },
+  {
+    "old": "exports\\figure4_v1\\figure4_styled_22causes_pct_change.svg",
+    "archived": "exports\\figure4_v1\\archive\\figure4_styled_22causes_pct_change.svg",
+    "sha256": "b8326942a7a388bd917a9afb025ac13e21108bec64ff3a467dbe557839a8f618"
+  }
+]

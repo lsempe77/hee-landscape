@@ -81,3 +81,11 @@ The repo, the fork and the site are public, and git history keeps everything eve
 
 Wellcome Trust naming (owner, 2 Dec 2026): the current v3.16 page uses Wellcome Trust; WT is permitted
 in compact labels after definition. Builder v17 preserves v3.9 design and v3b counts. Copy v17 to v18 for future changes.
+
+Figure 4: read `methods/figure4_current_decisions.md` first. Current outputs use **22 causes MAIN,
+16 causes APPENDIX**, absolute KLD in panel 4c, 2010-2023, no COVID shading/source-paper dot.
+Rebuild/validate with `python scripts/run_figure4_validation_v2.py` (builder v3, renderer v7,
+independent verifier v3 plus actual SVG-curve checks). Old scripts, specs and figures are in
+Figure 4 archive subfolders; do not restore old axes/roles or use archived renderers.
+
+Figure 4 population (owner, 3 Dec 2026): all current KLD figures use economic evaluations only, excluding standalone reviews; retain hybrid papers reporting an original evaluation. Weighted companions retain annual curves and add publication-weighted mean annual KLD. See the current decisions file.

@@ -1,0 +1,268 @@
+PASS  main 22/16 reproduced from builder functions
+PASS  generic 4a reproduces builder panel_a_ratio_{22,16}.csv
+                                                       analysis cause_set  kld_base  kld_end  chg_observed_pct  chg_research_fixed_pct  chg_dalys_fixed_pct  zero_research_cells
+                                              main (reproduced)        22    0.2229   0.2255            1.1737                -26.2926              34.3580                    0
+                                              main (reproduced)        16    0.2080   0.1759          -15.4345                -38.2408              33.4153                    0
+                                                   20-cause set        20    0.2407   0.2415            0.3141                -30.3989              35.4531                    0
+                                            fractional counting        22    0.2231   0.2306            3.3695                -28.8544              38.7008                    0
+                                   add-one smoothing (research)        22    0.2123   0.2185            2.9205                -26.8322              37.2432                    0
+                   rare-cause exclusion (>=1% both, every year)        22    0.1588   0.1562           -1.6375                -25.8936              30.3278                    0
+                                            fractional counting        16    0.2106   0.1797          -14.6976                -39.5100              34.9429                    0
+                                   add-one smoothing (research)        16    0.2018   0.1729          -14.3315                -38.3600              35.3107                    0
+                   rare-cause exclusion (>=1% both, every year)        16    0.2003   0.1734          -13.4457                -37.9470              37.2866                    0
+                          all evidence incl. standalone reviews        22    0.2383   0.2274           -4.5918                -26.9656              28.4756                    0
+                          all evidence incl. standalone reviews        16    0.2182   0.1738          -20.3302                -39.3363              28.3313                    0
+                                          3-year pooled windows        22    0.2208   0.1938          -12.2200                -21.2836              19.5933                    0
+                                          3-year pooled windows        16    0.2103   0.1622          -22.8569                -30.6339              20.7758                    0
+         income setting: Low- and lower-middle-income countries        22       inf      inf               inf                     inf                  inf                   50
+income setting, add-one: Low- and lower-middle-income countries        22    0.2307   0.3045           32.0307                  4.4637              33.5343                    0
+        income setting: Upper-middle- and high-income countries        22    0.2076   0.2394           15.2698                 -8.2168              33.2565                    0
+         income setting: Low- and lower-middle-income countries        16       inf      inf               inf                     inf                  inf                   24
+income setting, add-one: Low- and lower-middle-income countries        16    0.2217   0.2854           28.7594                  3.9024              26.6135                    0
+        income setting: Upper-middle- and high-income countries        16    0.1240   0.1584           27.7319                  8.1845              35.5559                    0
+{
+ "22": {
+  "main_counts": 22767,
+  "cumulative_allocation_vs_main": {
+   "low_lowermiddle": {
+    "causes": 22,
+    "causes_crossing_1": 1,
+    "median_abs_pct_change": 7.831763042333523,
+    "spearman_log_ratio": 0.9954827780914738,
+    "largest_mover": "Self-harm and interpersonal violence 0.095 -> 0.130"
+   },
+   "uppermiddle_high": {
+    "causes": 22,
+    "causes_crossing_1": 0,
+    "median_abs_pct_change": 2.1545920065213107,
+    "spearman_log_ratio": 0.9920948616600791,
+    "largest_mover": "Nutritional deficiencies 0.502 -> 0.565"
+   }
+  },
+  "fixed_2010_income_vs_publication_year_on_common_geography": {
+   "counts_common": 22762,
+   "counts_fixed": 22762,
+   "common_country_years": 2139,
+   "compare": {
+    "low_lowermiddle": {
+     "causes": 22,
+     "causes_crossing_1": 1,
+     "median_abs_pct_change": 23.162535407212175,
+     "spearman_log_ratio": 0.9503105590062113,
+     "largest_mover": "Chronic respiratory diseases 0.160 -> 0.346"
+    },
+    "uppermiddle_high": {
+     "causes": 22,
+     "causes_crossing_1": 0,
+     "median_abs_pct_change": 7.786545464651418,
+     "spearman_log_ratio": 0.9695087521174479,
+     "largest_mover": "HIV/AIDS and sexually transmitted infections 2.585 -> 2.032"
+    }
+   }
+  },
+  "broader_204_locations_vs_154": {
+   "counts_204": 22882,
+   "compare": {
+    "low_lowermiddle": {
+     "causes": 22,
+     "causes_crossing_1": 0,
+     "median_abs_pct_change": 0.8687750379661963,
+     "spearman_log_ratio": 1.0,
+     "largest_mover": "Musculoskeletal disorders 0.262 -> 0.271"
+    },
+    "uppermiddle_high": {
+     "causes": 22,
+     "causes_crossing_1": 0,
+     "median_abs_pct_change": 0.3214546317281297,
+     "spearman_log_ratio": 1.0,
+     "largest_mover": "Neglected tropical diseases and malaria 2.228 -> 2.286"
+    }
+   }
+  }
+ },
+ "16": {
+  "main_counts": 18850,
+  "cumulative_allocation_vs_main": {
+   "low_lowermiddle": {
+    "causes": 16,
+    "causes_crossing_1": 1,
+    "median_abs_pct_change": 7.083434076459944,
+    "spearman_log_ratio": 0.9970588235294118,
+    "largest_mover": "HIV/AIDS and sexually transmitted infections 5.501 -> 4.860"
+   },
+   "uppermiddle_high": {
+    "causes": 16,
+    "causes_crossing_1": 0,
+    "median_abs_pct_change": 2.869146202149697,
+    "spearman_log_ratio": 0.988235294117647,
+    "largest_mover": "Nutritional deficiencies 0.462 -> 0.520"
+   }
+  },
+  "fixed_2010_income_vs_publication_year_on_common_geography": {
+   "counts_common": 18845,
+   "counts_fixed": 18845,
+   "common_country_years": 2139,
+   "compare": {
+    "low_lowermiddle": {
+     "causes": 16,
+     "causes_crossing_1": 2,
+     "median_abs_pct_change": 22.535145784945378,
+     "spearman_log_ratio": 0.961764705882353,
+     "largest_mover": "Chronic respiratory diseases 0.136 -> 0.295"
+    },
+    "uppermiddle_high": {
+     "causes": 16,
+     "causes_crossing_1": 0,
+     "median_abs_pct_change": 9.307754743250518,
+     "spearman_log_ratio": 0.9323529411764706,
+     "largest_mover": "HIV/AIDS and sexually transmitted infections 2.421 -> 1.915"
+    }
+   }
+  },
+  "broader_204_locations_vs_154": {
+   "counts_204": 18945,
+   "compare": {
+    "low_lowermiddle": {
+     "causes": 16,
+     "causes_crossing_1": 0,
+     "median_abs_pct_change": 0.7745152204125194,
+     "spearman_log_ratio": 1.0,
+     "largest_mover": "Musculoskeletal disorders 0.227 -> 0.234"
+    },
+    "uppermiddle_high": {
+     "causes": 16,
+     "causes_crossing_1": 0,
+     "median_abs_pct_change": 0.43219025142293144,
+     "spearman_log_ratio": 1.0,
+     "largest_mover": "Neglected tropical diseases and malaria 2.059 -> 2.112"
+    }
+   }
+  }
+ }
+}
+{
+ "22": {
+  "independent_years": {
+   "kld_2010_2.5_97.5": [
+    0.20996971730236738,
+    0.24564159475767236
+   ],
+   "kld_2023_2.5_97.5": [
+    0.21168334925578414,
+    0.25323547320600254
+   ],
+   "chg_pct_2.5_97.5": [
+    -9.60775987164532,
+    14.740023756116132
+   ]
+  },
+  "shared_across_years": {
+   "kld_2010_2.5_97.5": [
+    0.2088231361881406,
+    0.24538127428716494
+   ],
+   "kld_2023_2.5_97.5": [
+    0.21096982302969533,
+    0.2513760114880757
+   ],
+   "chg_pct_2.5_97.5": [
+    -4.771595649147414,
+    9.441846421363731
+   ]
+  }
+ },
+ "16": {
+  "independent_years": {
+   "kld_2010_2.5_97.5": [
+    0.1917768898900251,
+    0.23211179641058385
+   ],
+   "kld_2023_2.5_97.5": [
+    0.16244040526242776,
+    0.2014643831152678
+   ],
+   "chg_pct_2.5_97.5": [
+    -25.898566194895377,
+    -1.4411802895624195
+   ]
+  },
+  "shared_across_years": {
+   "kld_2010_2.5_97.5": [
+    0.19253681510645038,
+    0.23315358611538167
+   ],
+   "kld_2023_2.5_97.5": [
+    0.16253426896207476,
+    0.20078782423676386
+   ],
+   "chg_pct_2.5_97.5": [
+    -20.12632314857261,
+    -8.689745464149905
+   ]
+  }
+ }
+}
+ year  evaluations  pct_any_level2_cause  pct_hybrid_reviews  pct_with_country  pct_multi_cause_among_coded  mean_causes_per_coded  pct_cause_in_22  pct_cause_in_16
+ 2010         1548                  80.6                 0.6              66.7                          3.4                    1.0             80.6             64.7
+ 2011         1623                  81.8                 0.5              64.6                          3.1                    1.0             81.8             64.9
+ 2012         1868                  81.2                 0.2              65.3                          3.9                    1.0             81.2             65.4
+ 2013         2096                  82.3                 0.1              66.6                          3.8                    1.0             82.3             64.9
+ 2014         2075                  82.0                 0.1              65.9                          3.7                    1.1             82.0             64.9
+ 2015         2426                  82.6                 0.3              68.9                          2.8                    1.0             82.6             64.3
+ 2016         2561                  82.1                 0.3              71.3                          3.3                    1.0             82.1             66.2
+ 2017         2792                  83.0                 0.3              71.1                          3.7                    1.1             83.0             66.6
+ 2018         2854                  80.6                 0.4              71.6                          3.0                    1.0             80.6             64.6
+ 2019         3001                  80.8                 0.3              71.9                          3.6                    1.0             80.8             65.2
+ 2020         3114                  82.0                 0.4              73.0                          3.1                    1.0             82.0             67.1
+ 2021         3445                  81.4                 0.3              72.5                          3.1                    1.0             81.4             67.4
+ 2022         3456                  82.3                 0.1              76.2                          2.7                    1.0             82.3             67.1
+ 2023         3369                  82.3                 0.2              74.5                          3.3                    1.0             82.3             69.4
+{
+ "22": {
+  "kld_observed": {
+   "slope_per_year": -0.0019229558864550112,
+   "fitted_2010": 0.21682806000198163,
+   "fitted_2023": 0.1918296334780667,
+   "fitted_chg_pct": -11.529147345452639
+  },
+  "kld_research_fixed": {
+   "slope_per_year": -0.003895869331539507,
+   "fitted_2010": 0.22046781231509005,
+   "fitted_2023": 0.16982151100507625,
+   "fitted_chg_pct": -22.972197518624938
+  },
+  "kld_dalys_fixed": {
+   "slope_per_year": 0.0040661322307658804,
+   "fitted_2010": 0.21238654343129415,
+   "fitted_2023": 0.2652462624312504,
+   "fitted_chg_pct": 24.88845015600343
+  },
+  "annual_sd_observed": 0.022332690916831727,
+  "mean_2010_2012": 0.22777395548590984,
+  "mean_2021_2023": 0.20577215782372038
+ },
+ "16": {
+  "kld_observed": {
+   "slope_per_year": -0.004027871108919955,
+   "fitted_2010": 0.20867207414845979,
+   "fitted_2023": 0.15630974973250034,
+   "fitted_chg_pct": -25.09311542027721
+  },
+  "kld_research_fixed": {
+   "slope_per_year": -0.005055729122584864,
+   "fitted_2010": 0.20381042812278416,
+   "fitted_2023": 0.13808594952918085,
+   "fitted_chg_pct": -32.24784874795908
+  },
+  "kld_dalys_fixed": {
+   "slope_per_year": 0.003764689659661715,
+   "fitted_2010": 0.20484179655028623,
+   "fitted_2023": 0.2537827621258888,
+   "fitted_chg_pct": 23.89207983908115
+  },
+  "annual_sd_observed": 0.024202090827003395,
+  "mean_2010_2012": 0.2170620652129506,
+  "mean_2021_2023": 0.1728001891560713
+ }
+}
+wrote C:\Users\Sawa\hee-landscape\exports\figure4_v1\sensitivity

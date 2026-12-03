@@ -1,0 +1,23 @@
+cause,label,n_single_hi,share_hi,n_single_lo,share_lo,diff_lo_minus_hi_pp
+Neoplasms,Cancers (neoplasms),6425,0.2378,230,0.0967,-14.1
+Cardiovascular diseases,Cardiovascular,3047,0.1128,102,0.0429,-7.0
+Musculoskeletal disorders,Musculoskeletal,1535,0.0568,33,0.0139,-4.3
+Other non-communicable diseases,Other non-communicable,1768,0.0654,93,0.0391,-2.6
+Chronic respiratory diseases,Chronic respiratory,915,0.0339,19,0.0080,-2.6
+Neurological disorders,Neurological,996,0.0369,28,0.0118,-2.5
+Diabetes and kidney diseases,Diabetes & kidney,2158,0.0799,140,0.0589,-2.1
+Mental disorders,Mental disorders,1329,0.0492,72,0.0303,-1.9
+Unintentional injuries,Unintentional injuries,843,0.0312,40,0.0168,-1.4
+"Injuries, cause not stated","Injury, cause not stated",672,0.0249,34,0.0143,-1.1
+Skin and subcutaneous diseases,Skin,524,0.0194,24,0.0101,-0.9
+Substance use disorders,Substance use,336,0.0124,22,0.0093,-0.3
+Sense organ diseases,Eye and ear,541,0.0200,49,0.0206,0.1
+"Infections, disease not stated","Infection, type not stated",292,0.0108,28,0.0118,0.1
+Digestive diseases,Digestive,1647,0.0610,151,0.0635,0.3
+Other infectious diseases,Other infectious,1022,0.0378,134,0.0563,1.9
+Enteric infections,Enteric (diarrhoeal) infections,240,0.0089,131,0.0551,4.6
+Nutritional deficiencies,Nutritional deficiencies,145,0.0054,148,0.0622,5.7
+Maternal and neonatal disorders,Maternal & neonatal,525,0.0194,185,0.0778,5.8
+Respiratory infections and tuberculosis,Respiratory infections & TB,1893,0.0701,327,0.1375,6.7
+HIV/AIDS and sexually transmitted infections,HIV/AIDS & STIs,825,0.0305,317,0.1333,10.3
+Neglected tropical diseases and malaria,Malaria & neglected tropical diseases,212,0.0078,283,0.1190,11.1

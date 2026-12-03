@@ -1,0 +1,63 @@
+[files: Figure 3 vs Figure 4 inputs]
+  PASS  disease file: Figure 4 = Figure 3 restricted to the base  49,531 pairs; Figure 3 file has 595 rows outside the base
+  PASS  geo file: Figure 4 = Figure 3 restricted to the base  42,099 rows; only-in-3 0, only-in-4 0
+  PASS  evaluations-only subset = 46,261  46,261
+
+[Part 1: 4b/4c base accounting, 16 causes]
+  PASS  all 56,349 IDs in exactly one category (16)  with_cause_in_set 28,380; outside_2010_2023 12,427; no_disease_row 7,214; only_outside_set 6,741; only_not_stated 1,587
+  PASS  per-year studies and studies-with-cause match kld_annual_16.csv
+      studies  with_cause_in_set  pct_any_level2_cause  pct_cause_in_set  pct_reviews
+year                                                                                 
+2010     1870               1187                  78.9              63.5         17.8
+2011     1952               1251                  80.2              64.1         17.3
+2012     2304               1465                  79.5              63.6         19.1
+2013     2548               1609                  80.4              63.1         17.9
+2014     2547               1618                  80.3              63.5         18.6
+2015     2955               1860                  80.4              62.9         18.1
+2016     3108               1997                  79.7              64.3         17.8
+2017     3346               2166                  80.6              64.7         16.8
+2018     3458               2197                  79.0              63.5         17.8
+2019     3625               2314                  79.2              63.8         17.4
+2020     3726               2430                  79.8              65.2         16.7
+2021     4146               2730                  80.0              65.8         17.1
+2022     4228               2773                  80.3              65.6         18.4
+2023     4109               2783                  80.7              67.7         18.2
+
+[Part 1: 4b/4c base accounting, 22 causes]
+  PASS  all 56,349 IDs in exactly one category (22)  with_cause_in_set 35,121; outside_2010_2023 12,427; no_disease_row 7,214; only_not_stated 1,587
+  PASS  per-year studies and studies-with-cause match kld_annual_22.csv
+      studies  with_cause_in_set  pct_any_level2_cause  pct_cause_in_set  pct_reviews
+year                                                                                 
+2010     1870               1476                  78.9              78.9         17.8
+2011     1952               1565                  80.2              80.2         17.3
+2012     2304               1831                  79.5              79.5         19.1
+2013     2548               2049                  80.4              80.4         17.9
+2014     2547               2045                  80.3              80.3         18.6
+2015     2955               2375                  80.4              80.4         18.1
+2016     3108               2476                  79.7              79.7         17.8
+2017     3346               2697                  80.6              80.6         16.8
+2018     3458               2733                  79.0              79.0         17.8
+2019     3625               2871                  79.2              79.2         17.4
+2020     3726               2974                  79.8              79.8         16.7
+2021     4146               3316                  80.0              80.0         17.1
+2022     4228               3397                  80.3              80.3         18.4
+2023     4109               3316                  80.7              80.7         18.2
+
+[Part 2: 4a bridge from Figure 3 v5]
+  PASS  site master eligible IDs = v3b base  56,349
+  note  non-special geo rows with blank iso3 (no country; never counted in 4a): 31
+   S0  Figure 3 v5 base: single-country evaluations with a GBD row, master income  any  LIC/LMIC  2,317  UMIC/HIC 25,148  (studies)
+  PASS  S0 reproduces Figure 3 v5 (2,317 / 25,148)
+  PASS  single-country: master income_group_pubyear = 4a FY(Y+1) lookup  agreement 100.000% of 34,706; single-country studies without exactly one country row: 0
+   S1  income from geo file with the 4a FY(Y+1) rule                             any  LIC/LMIC  2,317  UMIC/HIC 25,148  (studies)
+   S2  + reviews without an own evaluation (all economic evidence)               any  LIC/LMIC  2,378  UMIC/HIC 27,019  (studies)
+   S3  restrict to publication years 2010-2023                                   any  LIC/LMIC  1,842  UMIC/HIC 20,811  (studies)
+   S4  restrict to the 154 countries (>=1 million people)                        any  LIC/LMIC  1,831  UMIC/HIC 20,641  (studies)
+   S5  restrict to studies with >=1 cause in the set (drops 'not stated')         16  LIC/LMIC  1,597  UMIC/HIC 16,246  (studies)
+   S6  + multi-country studies: one count per study per country (4a unit)         16  LIC/LMIC  2,237  UMIC/HIC 18,398  (pub-country counts)
+  PASS  S6 equals 4a counts in figure4_summary.json (16)  2,237 / 18,398
+   S5  restrict to studies with >=1 cause in the set (drops 'not stated')         22  LIC/LMIC  1,787  UMIC/HIC 19,917  (studies)
+   S6  + multi-country studies: one count per study per country (4a unit)         22  LIC/LMIC  2,486  UMIC/HIC 22,419  (pub-country counts)
+  PASS  S6 equals 4a counts in figure4_summary.json (22)  2,486 / 22,419
+
+ALL PASS

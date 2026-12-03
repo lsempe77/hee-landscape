@@ -1,0 +1,6 @@
+wrote C:\Users\Sawa\hee-landscape\scripts\who_regions.csv (231 places)
+updated C:\Users\Sawa\hee-landscape\docs\data\countries.json: who_region for 155 countries (2 by UN M49 fallback)
+updated C:\Users\Sawa\hee-landscape\docs\data\dict.json: REGIONS = WHO, REGIONS_UN archived
+updated C:\Users\Sawa\hee-landscape\docs\data\content.json: trend 'Colour by' region uses who_region
+wrote C:\Users\Sawa\hee-landscape\data\hee_analysis_master_v3_site.csv: 59,898 rows (23,566 with no country; 0 rows where the input's own who_region differed)
+wrote C:\Users\Sawa\hee-landscape\data\hee_geo_long_v3_site.csv: 43,994 rows (2,051 with no country; 0 rows where the input's own who_region differed)

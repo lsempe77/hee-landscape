@@ -1,0 +1,428 @@
+{
+ "base": "v3b",
+ "n": 56373,
+ "single": 34715,
+ "single_classified": 34708,
+ "single_unclassified": 7,
+ "by_income": {
+  "Low income": {
+   "n": 695,
+   "pct_of": 2.0,
+   "orig": 684,
+   "aff": 625,
+   "oa_n": 634,
+   "funded": 244,
+   "local": 439,
+   "local_pct": 70.2,
+   "oa": 540,
+   "oa_pct": 85.2,
+   "funded_pct": 35.1,
+   "qaly_pct": 6.2,
+   "daly_pct": 31.2,
+   "generic_pct": 36.5,
+   "cua_pct": 36.8,
+   "pharma_pct": 15.1,
+   "pharma_pct_cls": 15.1
+  },
+  "Lower middle income": {
+   "n": 2030,
+   "pct_of": 5.8,
+   "orig": 1942,
+   "aff": 1680,
+   "oa_n": 1765,
+   "funded": 583,
+   "local": 1367,
+   "local_pct": 81.4,
+   "oa": 1408,
+   "oa_pct": 79.8,
+   "funded_pct": 28.7,
+   "qaly_pct": 19.7,
+   "daly_pct": 17.7,
+   "generic_pct": 37.0,
+   "cua_pct": 38.2,
+   "pharma_pct": 25.9,
+   "pharma_pct_cls": 25.9
+  },
+  "Upper middle income": {
+   "n": 6344,
+   "pct_of": 18.3,
+   "orig": 6081,
+   "aff": 4742,
+   "oa_n": 4893,
+   "funded": 1655,
+   "local": 4525,
+   "local_pct": 95.4,
+   "oa": 3613,
+   "oa_pct": 73.8,
+   "funded_pct": 26.1,
+   "qaly_pct": 41.3,
+   "daly_pct": 4.8,
+   "generic_pct": 46.0,
+   "cua_pct": 48.0,
+   "pharma_pct": 42.4,
+   "pharma_pct_cls": 42.4
+  },
+  "High income": {
+   "n": 25639,
+   "pct_of": 73.9,
+   "orig": 23369,
+   "aff": 21937,
+   "oa_n": 22564,
+   "funded": 7541,
+   "local": 20999,
+   "local_pct": 95.7,
+   "oa": 15210,
+   "oa_pct": 67.4,
+   "funded_pct": 29.4,
+   "qaly_pct": 43.9,
+   "daly_pct": 0.8,
+   "generic_pct": 44.6,
+   "cua_pct": 48.9,
+   "pharma_pct": 30.7,
+   "pharma_pct_cls": 30.7
+  }
+ },
+ "pharma_pct_single_classified": 32.3,
+ "pharma_pct_single_incgroup": 32.3,
+ "by_system": {
+  "Private health system (United States)": {
+   "n": 9162,
+   "pct_of": 26.5,
+   "orig": 8564,
+   "aff": 8195,
+   "oa_n": 8459,
+   "funded": 2015,
+   "local": 7724,
+   "local_pct": 94.3,
+   "oa": 4880,
+   "oa_pct": 57.7,
+   "funded_pct": 22.0,
+   "qaly_pct": 35.6,
+   "daly_pct": 0.4,
+   "generic_pct": 35.9,
+   "cua_pct": 37.5,
+   "pharma_pct": 29.3,
+   "pharma_pct_cls": 29.3
+  },
+  "National health service or insurance": {
+   "n": 15303,
+   "pct_of": 44.3,
+   "orig": 13692,
+   "aff": 12517,
+   "oa_n": 12938,
+   "funded": 4980,
+   "local": 11780,
+   "local_pct": 94.1,
+   "oa": 9690,
+   "oa_pct": 74.9,
+   "funded_pct": 32.5,
+   "qaly_pct": 43.8,
+   "daly_pct": 4.1,
+   "generic_pct": 47.8,
+   "cua_pct": 53.8,
+   "pharma_pct": 31.8,
+   "pharma_pct_cls": 31.8
+  },
+  "Etatist social health insurance": {
+   "n": 8179,
+   "pct_of": 23.7,
+   "orig": 7859,
+   "aff": 6580,
+   "oa_n": 6734,
+   "funded": 2412,
+   "local": 6368,
+   "local_pct": 96.8,
+   "oa": 4900,
+   "oa_pct": 72.8,
+   "funded_pct": 29.5,
+   "qaly_pct": 46.2,
+   "daly_pct": 2.7,
+   "generic_pct": 48.7,
+   "cua_pct": 50.9,
+   "pharma_pct": 38.3,
+   "pharma_pct_cls": 38.3
+  },
+  "Social health insurance": {
+   "n": 1319,
+   "pct_of": 3.8,
+   "orig": 1225,
+   "aff": 1023,
+   "oa_n": 1048,
+   "funded": 324,
+   "local": 956,
+   "local_pct": 93.5,
+   "oa": 731,
+   "oa_pct": 69.8,
+   "funded_pct": 24.6,
+   "qaly_pct": 32.8,
+   "daly_pct": 1.5,
+   "generic_pct": 34.1,
+   "cua_pct": 36.6,
+   "pharma_pct": 28.7,
+   "pharma_pct_cls": 28.7
+  },
+  "Out-of-pocket financed": {
+   "n": 67,
+   "pct_of": 0.2,
+   "orig": 67,
+   "aff": 56,
+   "oa_n": 58,
+   "funded": 24,
+   "local": 39,
+   "local_pct": 69.6,
+   "oa": 49,
+   "oa_pct": 84.5,
+   "funded_pct": 35.8,
+   "qaly_pct": 1.5,
+   "daly_pct": 22.4,
+   "generic_pct": 23.9,
+   "cua_pct": 22.4,
+   "pharma_pct": 16.4,
+   "pharma_pct_cls": 16.4
+  },
+  "Donor financed": {
+   "n": 498,
+   "pct_of": 1.4,
+   "orig": 491,
+   "aff": 451,
+   "oa_n": 456,
+   "funded": 207,
+   "local": 322,
+   "local_pct": 71.4,
+   "oa": 402,
+   "oa_pct": 88.2,
+   "funded_pct": 41.6,
+   "qaly_pct": 8.6,
+   "daly_pct": 32.9,
+   "generic_pct": 40.6,
+   "cua_pct": 40.9,
+   "pharma_pct": 14.9,
+   "pharma_pct_cls": 14.9
+  }
+ },
+ "system_classified": 34528,
+ "system_orig": {
+  "Private health system (United States)": 8564,
+  "National health service or insurance": 13692,
+  "Etatist social health insurance": 7859,
+  "Social health insurance": 1225,
+  "Out-of-pocket financed": 67,
+  "Donor financed": 491
+ },
+ "funder_recorded": 14572,
+ "no_funder": 41801,
+ "funder_pct": {
+  "NIHR": 12.0,
+  "NSFC": 4.0,
+  "NIH": 4.0,
+  "Gates": 3.0,
+  "Gates_any": 3.0
+ },
+ "funder_by_income": {
+  "Low income": {
+   "NIHR": 3.3,
+   "NSFC": 0.8,
+   "NIH": 7.4,
+   "Gates": 24.6,
+   "Gates_any": 24.2
+  },
+  "Lower middle income": {
+   "NIHR": 2.9,
+   "NSFC": 0.5,
+   "NIH": 4.3,
+   "Gates": 19.2,
+   "Gates_any": 19.2
+  },
+  "Upper middle income": {
+   "NIHR": 1.2,
+   "NSFC": 23.3,
+   "NIH": 2.7,
+   "Gates": 3.6,
+   "Gates_any": 3.6
+  },
+  "High income": {
+   "NIHR": 18.3,
+   "NSFC": 0.7,
+   "NIH": 4.1,
+   "Gates": 0.2,
+   "Gates_any": 0.2
+  }
+ },
+ "gbd_status": {
+  "disease": 47113,
+  "no_specific_disease": 5307,
+  "risk_factor_only": 2476,
+  "disease_unattributable": 1380,
+  "none_coded": 93,
+  "not_coded": 4
+ },
+ "gbd_disease_pubs": 47113,
+ "gbd_disease_pct": 83.6,
+ "gbd_long_cols": [
+  "record_id",
+  "grp",
+  "l1"
+ ],
+ "topics": 105,
+ "topic_unassigned_pct": 15.1,
+ "topic_base": 29693,
+ "topic_hic_pct": 73.4,
+ "topics_ge30": 105,
+ "topic_top_hic": [
+  [
+   "dementia / alzheimer / alzheimer disease",
+   96.0,
+   372
+  ],
+  [
+   "opioid / naloxone / buprenorphine",
+   95.6,
+   160
+  ],
+  [
+   "weight / physical activity / weight loss",
+   95.3,
+   171
+  ],
+  [
+   "ecmo / cardiac arrest / arrest",
+   93.3,
+   119
+  ]
+ ],
+ "topic_top_lmic": [
+  [
+   "vitamin / stunting / children",
+   87.6,
+   226
+  ],
+  [
+   "malaria / dengue / control",
+   82.5,
+   394
+  ],
+  [
+   "tuberculosis / xpert / screening",
+   68.5,
+   467
+  ],
+  [
+   "chemotherapy / plus chemotherapy / pembrolizumab",
+   64.5,
+   245
+  ]
+ ],
+ "orig_no_country_pct": 26.4,
+ "orig_no_country_nomodel_pct": 37.0,
+ "orig_no_country_model_pct": 17.0,
+ "reviews_with_orig": 135,
+ "amr_us_pct": 72.0,
+ "gbd_l2_counts": {
+  "Neoplasms": 10112,
+  "Cardiovascular diseases": 5050,
+  "Diabetes and kidney diseases": 3324,
+  "Other non-communicable diseases": 3319,
+  "Respiratory infections and tuberculosis": 3276,
+  "Digestive diseases": 3103,
+  "Musculoskeletal disorders": 2828,
+  "Mental disorders": 2283
+ },
+ "communicable_pct_by_region": {
+  "African Region": 80.0,
+  "Eastern Mediterranean Region": 25.0,
+  "European Region": 16.0,
+  "NA": 20.0,
+  "Region of the Americas": 18.0,
+  "South-East Asia Region": 39.0,
+  "Western Pacific Region": 21.0
+ },
+ "country_by_income": {
+  "Low income": {
+   "countries": 25,
+   "pairs": 826,
+   "pop": 767490169,
+   "dalys": 338049675,
+   "per_10m": 10.8,
+   "ratio": 0.17
+  },
+  "Lower middle income": {
+   "countries": 40,
+   "pairs": 2404,
+   "pop": 2936638953,
+   "dalys": 1061887058,
+   "per_10m": 8.2,
+   "ratio": 0.16
+  },
+  "Upper middle income": {
+   "countries": 41,
+   "pairs": 7369,
+   "pop": 3040932544,
+   "dalys": 905216890,
+   "per_10m": 24.2,
+   "ratio": 0.57
+  },
+  "High income": {
+   "countries": 48,
+   "pairs": 29192,
+   "pop": 1396426629,
+   "dalys": 471905587,
+   "per_10m": 209.0,
+   "ratio": 4.32
+  }
+ },
+ "country_pairs": 39791,
+ "largest_abs_gaps": [
+  "India",
+  "China",
+  "Nigeria"
+ ],
+ "largest_rel_gaps": [
+  "North Korea",
+  "Angola",
+  "Yemen"
+ ],
+ "zero_pub_countries": [
+  "Eritrea",
+  "Mauritius"
+ ],
+ "system_countries": 152,
+ "system_pairs": 39779,
+ "country_by_system": {
+  "Private health system (United States)": {
+   "countries": 1,
+   "pairs": 9780,
+   "per_10m": 286.1,
+   "ratio": 5.5
+  },
+  "National health service or insurance": {
+   "countries": 91,
+   "pairs": 18194,
+   "per_10m": 42.9,
+   "ratio": 0.85
+  },
+  "Etatist social health insurance": {
+   "countries": 33,
+   "pairs": 9267,
+   "per_10m": 35.1,
+   "ratio": 0.83
+  },
+  "Social health insurance": {
+   "countries": 7,
+   "pairs": 1693,
+   "per_10m": 66.8,
+   "ratio": 1.41
+  },
+  "Out-of-pocket financed": {
+   "countries": 8,
+   "pairs": 116,
+   "per_10m": 7.9,
+   "ratio": 0.1
+  },
+  "Donor financed": {
+   "countries": 12,
+   "pairs": 729,
+   "per_10m": 14.6,
+   "ratio": 0.23
+  }
+ }
+}

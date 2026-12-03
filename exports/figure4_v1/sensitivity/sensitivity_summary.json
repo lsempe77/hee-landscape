@@ -1,0 +1,453 @@
+{
+ "spec": "methods/figure4_formula_sheet_v4.md",
+ "plan": "methods/figure4_kld_plan_v3.md B4-B6",
+ "base_n": 46261,
+ "not_uncertainty_intervals": true,
+ "panel_a": {
+  "22": {
+   "main_counts": 22767,
+   "cumulative_allocation_vs_main": {
+    "low_lowermiddle": {
+     "causes": 22,
+     "causes_crossing_1": 1,
+     "median_abs_pct_change": 7.831763042333523,
+     "spearman_log_ratio": 0.9954827780914738,
+     "largest_mover": "Self-harm and interpersonal violence 0.095 -> 0.130"
+    },
+    "uppermiddle_high": {
+     "causes": 22,
+     "causes_crossing_1": 0,
+     "median_abs_pct_change": 2.1545920065213107,
+     "spearman_log_ratio": 0.9920948616600791,
+     "largest_mover": "Nutritional deficiencies 0.502 -> 0.565"
+    }
+   },
+   "fixed_2010_income_vs_publication_year_on_common_geography": {
+    "counts_common": 22762,
+    "counts_fixed": 22762,
+    "common_country_years": 2139,
+    "compare": {
+     "low_lowermiddle": {
+      "causes": 22,
+      "causes_crossing_1": 1,
+      "median_abs_pct_change": 23.162535407212175,
+      "spearman_log_ratio": 0.9503105590062113,
+      "largest_mover": "Chronic respiratory diseases 0.160 -> 0.346"
+     },
+     "uppermiddle_high": {
+      "causes": 22,
+      "causes_crossing_1": 0,
+      "median_abs_pct_change": 7.786545464651418,
+      "spearman_log_ratio": 0.9695087521174479,
+      "largest_mover": "HIV/AIDS and sexually transmitted infections 2.585 -> 2.032"
+     }
+    }
+   },
+   "broader_204_locations_vs_154": {
+    "counts_204": 22882,
+    "compare": {
+     "low_lowermiddle": {
+      "causes": 22,
+      "causes_crossing_1": 0,
+      "median_abs_pct_change": 0.8687750379661963,
+      "spearman_log_ratio": 1.0,
+      "largest_mover": "Musculoskeletal disorders 0.262 -> 0.271"
+     },
+     "uppermiddle_high": {
+      "causes": 22,
+      "causes_crossing_1": 0,
+      "median_abs_pct_change": 0.3214546317281297,
+      "spearman_log_ratio": 1.0,
+      "largest_mover": "Neglected tropical diseases and malaria 2.228 -> 2.286"
+     }
+    }
+   }
+  },
+  "16": {
+   "main_counts": 18850,
+   "cumulative_allocation_vs_main": {
+    "low_lowermiddle": {
+     "causes": 16,
+     "causes_crossing_1": 1,
+     "median_abs_pct_change": 7.083434076459944,
+     "spearman_log_ratio": 0.9970588235294118,
+     "largest_mover": "HIV/AIDS and sexually transmitted infections 5.501 -> 4.860"
+    },
+    "uppermiddle_high": {
+     "causes": 16,
+     "causes_crossing_1": 0,
+     "median_abs_pct_change": 2.869146202149697,
+     "spearman_log_ratio": 0.988235294117647,
+     "largest_mover": "Nutritional deficiencies 0.462 -> 0.520"
+    }
+   },
+   "fixed_2010_income_vs_publication_year_on_common_geography": {
+    "counts_common": 18845,
+    "counts_fixed": 18845,
+    "common_country_years": 2139,
+    "compare": {
+     "low_lowermiddle": {
+      "causes": 16,
+      "causes_crossing_1": 2,
+      "median_abs_pct_change": 22.535145784945378,
+      "spearman_log_ratio": 0.961764705882353,
+      "largest_mover": "Chronic respiratory diseases 0.136 -> 0.295"
+     },
+     "uppermiddle_high": {
+      "causes": 16,
+      "causes_crossing_1": 0,
+      "median_abs_pct_change": 9.307754743250518,
+      "spearman_log_ratio": 0.9323529411764706,
+      "largest_mover": "HIV/AIDS and sexually transmitted infections 2.421 -> 1.915"
+     }
+    }
+   },
+   "broader_204_locations_vs_154": {
+    "counts_204": 18945,
+    "compare": {
+     "low_lowermiddle": {
+      "causes": 16,
+      "causes_crossing_1": 0,
+      "median_abs_pct_change": 0.7745152204125194,
+      "spearman_log_ratio": 1.0,
+      "largest_mover": "Musculoskeletal disorders 0.227 -> 0.234"
+     },
+     "uppermiddle_high": {
+      "causes": 16,
+      "causes_crossing_1": 0,
+      "median_abs_pct_change": 0.43219025142293144,
+      "spearman_log_ratio": 1.0,
+      "largest_mover": "Neglected tropical diseases and malaria 2.059 -> 2.112"
+     }
+    }
+   }
+  }
+ },
+ "b5_daly_model_sensitivity": {
+  "draws": 2000,
+  "seed": 20261203,
+  "fit": "sigma=(ln U - ln L)/3.92, mu=ln val - sigma^2/2; causes independent",
+  "interpretation": "assumed dependence models for burden only, conditional on research counts; NOT confidence intervals",
+  "results": {
+   "22": {
+    "independent_years": {
+     "kld_2010_2.5_97.5": [
+      0.20996971730236738,
+      0.24564159475767236
+     ],
+     "kld_2023_2.5_97.5": [
+      0.21168334925578414,
+      0.25323547320600254
+     ],
+     "chg_pct_2.5_97.5": [
+      -9.60775987164532,
+      14.740023756116132
+     ]
+    },
+    "shared_across_years": {
+     "kld_2010_2.5_97.5": [
+      0.2088231361881406,
+      0.24538127428716494
+     ],
+     "kld_2023_2.5_97.5": [
+      0.21096982302969533,
+      0.2513760114880757
+     ],
+     "chg_pct_2.5_97.5": [
+      -4.771595649147414,
+      9.441846421363731
+     ]
+    }
+   },
+   "16": {
+    "independent_years": {
+     "kld_2010_2.5_97.5": [
+      0.1917768898900251,
+      0.23211179641058385
+     ],
+     "kld_2023_2.5_97.5": [
+      0.16244040526242776,
+      0.2014643831152678
+     ],
+     "chg_pct_2.5_97.5": [
+      -25.898566194895377,
+      -1.4411802895624195
+     ]
+    },
+    "shared_across_years": {
+     "kld_2010_2.5_97.5": [
+      0.19253681510645038,
+      0.23315358611538167
+     ],
+     "kld_2023_2.5_97.5": [
+      0.16253426896207476,
+      0.20078782423676386
+     ],
+     "chg_pct_2.5_97.5": [
+      -20.12632314857261,
+      -8.689745464149905
+     ]
+    }
+   }
+  }
+ },
+ "b6_linear_trend": {
+  "22": {
+   "kld_observed": {
+    "slope_per_year": -0.0019229558864550112,
+    "fitted_2010": 0.21682806000198163,
+    "fitted_2023": 0.1918296334780667,
+    "fitted_chg_pct": -11.529147345452639
+   },
+   "kld_research_fixed": {
+    "slope_per_year": -0.003895869331539507,
+    "fitted_2010": 0.22046781231509005,
+    "fitted_2023": 0.16982151100507625,
+    "fitted_chg_pct": -22.972197518624938
+   },
+   "kld_dalys_fixed": {
+    "slope_per_year": 0.0040661322307658804,
+    "fitted_2010": 0.21238654343129415,
+    "fitted_2023": 0.2652462624312504,
+    "fitted_chg_pct": 24.88845015600343
+   },
+   "annual_sd_observed": 0.022332690916831727,
+   "mean_2010_2012": 0.22777395548590984,
+   "mean_2021_2023": 0.20577215782372038
+  },
+  "16": {
+   "kld_observed": {
+    "slope_per_year": -0.004027871108919955,
+    "fitted_2010": 0.20867207414845979,
+    "fitted_2023": 0.15630974973250034,
+    "fitted_chg_pct": -25.09311542027721
+   },
+   "kld_research_fixed": {
+    "slope_per_year": -0.005055729122584864,
+    "fitted_2010": 0.20381042812278416,
+    "fitted_2023": 0.13808594952918085,
+    "fitted_chg_pct": -32.24784874795908
+   },
+   "kld_dalys_fixed": {
+    "slope_per_year": 0.003764689659661715,
+    "fitted_2010": 0.20484179655028623,
+    "fitted_2023": 0.2537827621258888,
+    "fitted_chg_pct": 23.89207983908115
+   },
+   "annual_sd_observed": 0.024202090827003395,
+   "mean_2010_2012": 0.2170620652129506,
+   "mean_2021_2023": 0.1728001891560713
+  }
+ },
+ "kld_sensitivities": [
+  {
+   "analysis": "main (reproduced)",
+   "cause_set": "22",
+   "kld_base": 0.22291223612057628,
+   "kld_end": 0.22552847336660461,
+   "chg_observed_pct": 1.1736624653539307,
+   "chg_research_fixed_pct": -26.292637769729954,
+   "chg_dalys_fixed_pct": 34.35804399565179,
+   "zero_research_cells": 0,
+   "note": "matches figure4_summary.json"
+  },
+  {
+   "analysis": "main (reproduced)",
+   "cause_set": "16",
+   "kld_base": 0.2079878788472577,
+   "kld_end": 0.17588609250095583,
+   "chg_observed_pct": -15.434450567129831,
+   "chg_research_fixed_pct": -38.240783763129535,
+   "chg_dalys_fixed_pct": 33.415344240400955,
+   "zero_research_cells": 0,
+   "note": "matches figure4_summary.json"
+  },
+  {
+   "analysis": "20-cause set",
+   "cause_set": "20",
+   "kld_base": 0.24072737291966664,
+   "kld_end": 0.24148357061144704,
+   "chg_observed_pct": 0.3141303303437537,
+   "chg_research_fixed_pct": -30.39892727779565,
+   "chg_dalys_fixed_pct": 35.45305130942036,
+   "zero_research_cells": 0,
+   "note": "16 + mental, transport, unintentional, self-harm/violence"
+  },
+  {
+   "analysis": "fractional counting",
+   "cause_set": "22",
+   "kld_base": 0.22307654565720197,
+   "kld_end": 0.23059306742841967,
+   "chg_observed_pct": 3.3694809775153267,
+   "chg_research_fixed_pct": -28.854420013926408,
+   "chg_dalys_fixed_pct": 38.70076380630469,
+   "zero_research_cells": 0,
+   "note": "each study weight 1 split equally across its retained causes"
+  },
+  {
+   "analysis": "add-one smoothing (research)",
+   "cause_set": "22",
+   "kld_base": 0.21228819573898144,
+   "kld_end": 0.2184879915584914,
+   "chg_observed_pct": 2.9204618739766985,
+   "chg_research_fixed_pct": -26.83223427004616,
+   "chg_dalys_fixed_pct": 37.243199075435825,
+   "zero_research_cells": 0,
+   "note": "q=(N+1)/(sum N+|S|)"
+  },
+  {
+   "analysis": "rare-cause exclusion (>=1% both, every year)",
+   "cause_set": "22",
+   "kld_base": 0.15876933342398822,
+   "kld_end": 0.15616955402607183,
+   "chg_observed_pct": -1.6374568953903545,
+   "chg_research_fixed_pct": -25.893575372037237,
+   "chg_dalys_fixed_pct": 30.327794482536863,
+   "zero_research_cells": 0,
+   "note": "17 retained; excluded: Enteric infections; Nutritional deficiencies; Substance use disorders; Transport injuries; Self-harm and interpersonal violence"
+  },
+  {
+   "analysis": "fractional counting",
+   "cause_set": "16",
+   "kld_base": 0.2106076671736343,
+   "kld_end": 0.1796533585375931,
+   "chg_observed_pct": -14.697617162494424,
+   "chg_research_fixed_pct": -39.50996070134403,
+   "chg_dalys_fixed_pct": 34.942913265712775,
+   "zero_research_cells": 0,
+   "note": "each study weight 1 split equally across its retained causes"
+  },
+  {
+   "analysis": "add-one smoothing (research)",
+   "cause_set": "16",
+   "kld_base": 0.2018040359757249,
+   "kld_end": 0.1728825698513177,
+   "chg_observed_pct": -14.331460708687803,
+   "chg_research_fixed_pct": -38.360000238754765,
+   "chg_dalys_fixed_pct": 35.31068389925394,
+   "zero_research_cells": 0,
+   "note": "q=(N+1)/(sum N+|S|)"
+  },
+  {
+   "analysis": "rare-cause exclusion (>=1% both, every year)",
+   "cause_set": "16",
+   "kld_base": 0.20028377421901708,
+   "kld_end": 0.17335429984402,
+   "chg_observed_pct": -13.445659529837284,
+   "chg_research_fixed_pct": -37.94704688044458,
+   "chg_dalys_fixed_pct": 37.28656206185485,
+   "zero_research_cells": 0,
+   "note": "14 retained; excluded: Nutritional deficiencies; Substance use disorders"
+  },
+  {
+   "analysis": "all evidence incl. standalone reviews",
+   "cause_set": "22",
+   "kld_base": 0.23829560615145054,
+   "kld_end": 0.22735365621576434,
+   "chg_observed_pct": -4.591754800855186,
+   "chg_research_fixed_pct": -26.96562217190558,
+   "chg_dalys_fixed_pct": 28.475587706567417,
+   "zero_research_cells": 0,
+   "note": "56,349 v3b studies; previous population"
+  },
+  {
+   "analysis": "all evidence incl. standalone reviews",
+   "cause_set": "16",
+   "kld_base": 0.21816020629795924,
+   "kld_end": 0.17380784903131286,
+   "chg_observed_pct": -20.330177542127338,
+   "chg_research_fixed_pct": -39.33626586167258,
+   "chg_dalys_fixed_pct": 28.331281860826984,
+   "zero_research_cells": 0,
+   "note": "56,349 v3b studies; previous population"
+  },
+  {
+   "analysis": "3-year pooled windows",
+   "cause_set": "22",
+   "kld_base": 0.22075180379019244,
+   "kld_end": 0.19377598051182168,
+   "chg_observed_pct": -12.219978643530904,
+   "chg_research_fixed_pct": -21.283580543454395,
+   "chg_dalys_fixed_pct": 19.593332144431063,
+   "zero_research_cells": 0,
+   "note": "2010-2012 vs 2021-2023"
+  },
+  {
+   "analysis": "3-year pooled windows",
+   "cause_set": "16",
+   "kld_base": 0.21027643041451496,
+   "kld_end": 0.16221368767791616,
+   "chg_observed_pct": -22.856932962887655,
+   "chg_research_fixed_pct": -30.63391657397433,
+   "chg_dalys_fixed_pct": 20.77577104794304,
+   "zero_research_cells": 0,
+   "note": "2010-2012 vs 2021-2023"
+  },
+  {
+   "analysis": "income setting: Low- and lower-middle-income countries",
+   "cause_set": "22",
+   "kld_base": Infinity,
+   "kld_end": Infinity,
+   "chg_observed_pct": Infinity,
+   "chg_research_fixed_pct": Infinity,
+   "chg_dalys_fixed_pct": Infinity,
+   "zero_research_cells": 50,
+   "note": "links 2010 111, 2023 213"
+  },
+  {
+   "analysis": "income setting, add-one: Low- and lower-middle-income countries",
+   "cause_set": "22",
+   "kld_base": 0.23065173396953248,
+   "kld_end": 0.3045311959275862,
+   "chg_observed_pct": 32.0307420571192,
+   "chg_research_fixed_pct": 4.463683023473819,
+   "chg_dalys_fixed_pct": 33.53426777796265,
+   "zero_research_cells": 0,
+   "note": "unsmoothed is infinite (50 zero cause-years); add-one q"
+  },
+  {
+   "analysis": "income setting: Upper-middle- and high-income countries",
+   "cause_set": "22",
+   "kld_base": 0.2076478223882628,
+   "kld_end": 0.23935532675291876,
+   "chg_observed_pct": 15.269846801171273,
+   "chg_research_fixed_pct": -8.216839449036916,
+   "chg_dalys_fixed_pct": 33.2565278591467,
+   "zero_research_cells": 0,
+   "note": "links 2010 777, 2023 1953"
+  },
+  {
+   "analysis": "income setting: Low- and lower-middle-income countries",
+   "cause_set": "16",
+   "kld_base": Infinity,
+   "kld_end": Infinity,
+   "chg_observed_pct": Infinity,
+   "chg_research_fixed_pct": Infinity,
+   "chg_dalys_fixed_pct": Infinity,
+   "zero_research_cells": 24,
+   "note": "links 2010 97, 2023 188"
+  },
+  {
+   "analysis": "income setting, add-one: Low- and lower-middle-income countries",
+   "cause_set": "16",
+   "kld_base": 0.22167782943793385,
+   "kld_end": 0.28543094221700444,
+   "chg_observed_pct": 28.759354483358667,
+   "chg_research_fixed_pct": 3.902386009358283,
+   "chg_dalys_fixed_pct": 26.613475571276823,
+   "zero_research_cells": 0,
+   "note": "unsmoothed is infinite (24 zero cause-years); add-one q"
+  },
+  {
+   "analysis": "income setting: Upper-middle- and high-income countries",
+   "cause_set": "16",
+   "kld_base": 0.12400948580157642,
+   "kld_end": 0.1583996190210037,
+   "chg_observed_pct": 27.731856960082734,
+   "chg_research_fixed_pct": 8.184496100655192,
+   "chg_dalys_fixed_pct": 35.55590362628334,
+   "zero_research_cells": 0,
+   "note": "links 2010 610, 2023 1639"
+  }
+ ]
+}

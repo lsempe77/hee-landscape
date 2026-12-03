@@ -1,0 +1,63 @@
+PASS  B1.0a step 0 = hee_country_base_v3 (44 ratios): max |diff| 5.33e-15
+PASS  B1.0b step 0 counts = old module: HIC 23,505, L&MIC 9,087
+PASS  B1.0c step 0 = 1 Dec v3b manuscript printed ratios (16 values, 2 dp): all match
+PASS  B1.0d step 0 = manuscript counts (23,505 / 9,087): 23,505 / 9,087
+PASS  B1.3b step 3b = builder panel_a_ratio_22.csv (44 ratios): max |diff| 2.22e-15
+PASS  B1.4 step 4 = builder panel_a_ratio_16.csv (32 ratios): max |diff| 1.33e-15
+
+Step-by-step movement (cumulative; median |% change| per cause vs previous step; largest mover)
+ 0e  Exclude standalone reviews: economic evaluations only
+     counts poor 8,589 rich 21,101 no group 0   median |chg| poor 1.9% rich 3.0%   crossing 1: 0
+     largest poor: Sense organ diseases 0.786 -> 0.717 (-9%)
+     largest rich: Sense organ diseases 0.744 -> 0.665 (-11%)
+ 1   Grouping: LIC+LMIC vs UMIC+HIC
+     counts poor 2,630 rich 27,060 no group 0   median |chg| poor 46.6% rich 22.1%   crossing 1: 3
+     largest poor: Chronic respiratory diseases 0.517 -> 0.109 (-79%)
+     largest rich: Enteric infections 4.242 -> 1.757 (-59%)
+ 2a  Publication-year income for research
+     counts poor 3,053 rich 26,629 no group 8   median |chg| poor 9.2% rich 0.7%   crossing 1: 1
+     largest poor: Cardiovascular diseases 0.174 -> 0.266 (+53%)
+     largest rich: Neglected tropical diseases and malaria 2.235 -> 2.063 (-8%)
+ 2b  Burden-year (2023) income for burden
+     counts poor 3,053 rich 26,629 no group 8   median |chg| poor 4.7% rich 2.4%   crossing 1: 0
+     largest poor: Substance use disorders 0.828 -> 0.759 (-8%)
+     largest rich: Other infectious diseases 6.204 -> 6.823 (+10%)
+ 3a  Publications 2010-2023 only (pooled, 2023 burden)
+     counts poor 2,363 rich 20,404 no group 0   median |chg| poor 8.0% rich 3.5%   crossing 1: 0
+     largest poor: Skin and subcutaneous diseases 0.731 -> 0.599 (-18%)
+     largest rich: Transport injuries 0.243 -> 0.288 (+19%)
+ 3b  Annual shares 2010-2023 both sides, equal-year average
+     counts poor 2,363 rich 20,404 no group 0   median |chg| poor 12.1% rich 5.7%   crossing 1: 3
+     largest poor: Enteric infections 1.206 -> 0.902 (-25%)
+     largest rich: Maternal and neonatal disorders 1.248 -> 0.932 (-25%)
+ 4   16-cause set (Figure 4 main)
+     counts poor 2,126 rich 16,724 no group 0   median |chg| poor 17.8% rich 8.3%   crossing 1: 2
+     largest poor: Skin and subcutaneous diseases 0.638 -> 0.532 (-17%)
+     largest rich: Sense organ diseases 0.582 -> 0.535 (-8%)
+
+Per-cause ratios (poor side | rich side):
+ cause                                              0     0e      1     2a     2b     3a     3b      4 |      0     0e      1     2a     2b     3a     3b      4
+ Cardiovascular diseases                         0.45   0.44   0.17   0.27   0.25   0.29   0.30   0.25 |   0.70   0.71   0.62   0.62   0.63   0.65   0.67   0.62
+ Maternal and neonatal disorders                 0.57   0.54   0.82   0.75   0.80   0.76   0.68   0.58 |   2.05   2.04   1.03   1.02   1.11   1.25   0.93   0.86
+ Respiratory infections and tuberculosis         1.62   1.65   1.56   1.59   1.63   1.38   1.08   0.95 |   2.05   2.12   1.74   1.70   1.76   1.64   1.61   1.56
+ Neoplasms                                       2.49   2.47   1.25   1.41   1.35   1.29   1.45   1.23 |   1.47   1.47   1.75   1.76   1.71   1.62   1.58   1.45
+ Enteric infections                              0.77   0.78   1.07   1.01   1.08   1.21   0.90   0.77 |   4.12   4.24   1.76   1.69   1.79   2.07   2.34   2.17
+ Musculoskeletal disorders                       0.44   0.43   0.22   0.25   0.24   0.26   0.26   0.23 |   0.66   0.66   0.69   0.70   0.69   0.72   0.70   0.65
+ Chronic respiratory diseases                    0.50   0.52   0.11   0.15   0.15   0.13   0.16   0.14 |   0.85   0.83   0.79   0.79   0.78   0.80   0.84   0.78
+ Neglected tropical diseases and malaria         2.06   2.03   2.85   2.61   2.80   2.87   2.80   2.36 |   3.04   3.25   2.23   2.06   2.13   2.20   2.23   2.06
+ Neurological disorders                          0.43   0.43   0.37   0.38   0.36   0.35   0.36   0.35 |   0.60   0.58   0.62   0.63   0.62   0.57   0.58   0.53
+ Digestive diseases                              1.96   2.02   1.76   1.76   1.73   1.73   1.40   1.30 |   1.37   1.41   1.66   1.66   1.65   1.71   1.73   1.65
+ Diabetes and kidney diseases                    1.38   1.37   1.00   1.20   1.17   1.17   1.27   1.07 |   1.49   1.50   1.42   1.41   1.42   1.45   1.64   1.52
+ HIV/AIDS and sexually transmitted infections    4.02   4.07   5.97   5.46   5.76   6.43   6.51   5.50 |   5.84   5.81   2.89   2.84   2.78   2.98   2.59   2.42
+ Nutritional deficiencies                        1.10   1.11   2.20   1.94   2.02   1.99   1.81   1.54 |   0.88   0.82   0.59   0.58   0.61   0.60   0.50   0.46
+ Sense organ diseases                            0.79   0.72   1.10   1.06   1.01   1.16   1.38   1.16 |   0.74   0.67   0.54   0.54   0.53   0.54   0.58   0.54
+ Skin and subcutaneous diseases                  0.57   0.59   0.73   0.77   0.73   0.60   0.64   0.53 |   2.05   1.95   1.26   1.26   1.30   1.28   1.35   1.25
+ Substance use disorders                         0.42   0.44   0.58   0.83   0.76   0.82   1.07   0.94 |   0.39   0.37   0.56   0.56   0.54   0.52   0.56   0.53
+ Mental disorders                                0.31   0.31   0.43   0.46   0.45   0.42   0.49      - |   0.75   0.76   0.67   0.67   0.67   0.68   0.75      -
+ Transport injuries                              0.10   0.10   0.08   0.09   0.09   0.08   0.07      - |   0.34   0.37   0.23   0.23   0.24   0.29   0.26      -
+ Unintentional injuries                          0.38   0.38   0.32   0.33   0.33   0.34   0.36      - |   0.49   0.50   0.48   0.49   0.48   0.49   0.47      -
+ Self-harm and interpersonal violence            0.07   0.07   0.13   0.12   0.12   0.13   0.10      - |   0.14   0.15   0.13   0.14   0.14   0.14   0.13      -
+ Other infectious diseases                       1.64   1.68   1.13   1.12   1.19   1.28   1.15      - |  11.96  12.22   6.23   6.20   6.82   6.97   7.12      -
+ Other non-communicable diseases                 0.95   0.96   0.45   0.53   0.52   0.45   0.43      - |   1.41   1.36   1.27   1.28   1.31   1.33   1.30      -
+
+6/6 PASS; October KLD regression NOT PERFORMED (archived).

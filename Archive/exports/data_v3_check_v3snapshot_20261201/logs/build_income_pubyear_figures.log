@@ -1,0 +1,31 @@
+findfont: Failed to find font weight bold, now using 400.
+findfont: Failed to find font weight bold, now using 400.
+wrote C:\Users\Sawa\hee-landscape\docs\figures\fig_equity_time_pubyear.webp
+wrote C:\Users\Sawa\hee-landscape\docs\figures\fig_metric_pubyear_v2.webp
+wrote C:\Users\Sawa\hee-landscape\docs\figures\fig_theme_rank_pubyear.webp
+theme_rank: base 31,080, high income 73.40%, 105 topics
+  dementia; alzheimer                      n=  390 high income 95.9%
+  opioid; naloxone                         n=  162 high income 95.7%
+  weight; physical activity                n=  174 high income 94.8%
+  ecmo; cardiac arrest                     n=  124 high income 93.5%
+  aaa; aortic                              n=  117 high income 92.3%
+  cpap; sleep                              n=  116 high income 92.2%
+  alcohol; substance                       n=  196 high income 91.8%
+  knee; arthroplasty                       n=  552 high income 91.3%
+  lumbar; fusion                           n=  322 high income 91.3%
+  incontinence; urinary incontinence       n=  231 high income 90.5%
+  cancer; oncology                         n=  199 high income 89.9%
+  palliative; hospice                      n=  148 high income 89.9%
+  vitamin; stunting                        n=  241 high income 13.3%
+  malaria; dengue                          n=  411 high income 17.0%
+  tuberculosis; xpert                      n=  485 high income 31.3%
+  chemotherapy; plus chemotherapy          n=  247 high income 36.0%
+  eradication; gastric cancer              n=  154 high income 44.2%
+  hiv; prep                                n= 1082 high income 45.7%
+  water; sanitation                        n=  140 high income 50.0%
+  pollution; air                           n=  398 high income 51.0%
+  sorafenib; hcc                           n=  209 high income 54.5%
+  hpv; vaccination                         n=  323 high income 54.8%
+  nsclc; erlotinib                         n=  198 high income 55.6%
+  vaccination; vaccine                     n=  383 high income 59.3%
+wrote C:\Users\Sawa\hee-landscape\docs\data\figure_updates.json

@@ -1,0 +1,95 @@
+{
+  "utc": "2026-12-03T11:43:31.570058+00:00",
+  "status": "passed",
+  "checks": [
+    {
+      "check": "archived files and document labels",
+      "passed": true,
+      "detail": "446 verified moves"
+    },
+    {
+      "check": "live deployment files unchanged",
+      "passed": true,
+      "detail": "360 files unchanged"
+    },
+    {
+      "check": "single archive root",
+      "passed": true,
+      "detail": "Archive/ only"
+    },
+    {
+      "check": "Figure 2 source inputs unchanged",
+      "passed": true,
+      "detail": "9 files verified"
+    },
+    {
+      "check": "current Figure 4 validation and hashes",
+      "passed": true,
+      "detail": "8 stages passed; source/artifact hashes match"
+    },
+    {
+      "check": "retained local Python imports",
+      "passed": true,
+      "detail": "148 modules parsed"
+    },
+    {
+      "check": "current outputs: exports/manuscript_figure2_v5",
+      "passed": true,
+      "detail": "3 files present"
+    },
+    {
+      "check": "current outputs: exports/manuscript_figure3_v5",
+      "passed": true,
+      "detail": "3 files present"
+    },
+    {
+      "check": "current outputs: exports/figure4_v1",
+      "passed": true,
+      "detail": "12 files present"
+    },
+    {
+      "check": "command: check_site_features.py ",
+      "passed": true,
+      "detail": "OK: all 12 protected design features are in place; BUILD token 2026-12-03-kld-title-hierarchy matches index.html.\n"
+    },
+    {
+      "check": "command: check_site_figures.py ",
+      "passed": true,
+      "detail": "86 figure files referenced; 0 problem(s).\n55 file(s) in docs/figures not referenced (kept, e.g. archived originals):\n  country_reach_checked.csv\n  fig_authorship_pattern.webp\n  fig_authorship_pattern_v2.png\n  fig_burden.webp\n  fig_collab_chord.webp\n  fig_collab_chord_v2.png\n  fig_decision_time.webp\n  fig_decision_time_v2.png\n  fig_deficit_checked.png\n  fig_dotmap.webp\n  fig_forest.webp\n  fig_forest_v2.png\n  fig_funder_funders.png\n  fig_funder_funders.webp\n  fig_funder_scorecard.webp\n  fig_funder_scorecard_absolute.csv\n  fig_funder_scorecard_absolute.png\n  fig_funder_scorecard_v2.csv\n  fig_funder_scorecard_v2.png\n  fig_funder_treemap.png\n  fig_funder_types_v1.png\n  fig_glance_regions.html\n  fig_glance_regions_who.html\n  fig_glance_regions_who_v2.html\n  fig_inequality_checked.png\n  fig_intervention_circles.webp\n  fig_intervention_mix_pubyear.webp\n  fig_map_authorship.webp\n  fig_map_authorship_v2.png\n  fig_method_stream.webp\n  fig_method_stream_v2.png\n  fig_metric_pubyear.webp\n  fig_reach_time_checked.png\n  fig_research_burden_ratio.png\n  fig_selection_reconciled.png\n  fig_selection_reconciled.svg\n  fig_selection_v3.png\n  fig_selection_v3.svg\n  fig_selection_v3b.png\n  fig_wellcome_priorities.png\n  figure4_styled_16causes.pdf\n  figure4_styled_16causes.svg\n  figure4_styled_16causes_weighted.pdf\n  figure4_styled_16causes_weighted.svg\n  figure4_styled_22causes.pdf\n  figure4_styled_22causes.svg\n  figure4_styled_22causes_weighted.pdf\n  figure4_styled_22causes_weighted.svg\n  paper05_pubyear.webp\n  paper06.webp\n  paper06_v2.png\n  research_burden_ratios.csv\n  schmallenbach2025\n  wellcome_analysis.json\n  wellcome_theme_funders.csv\n"
+    },
+    {
+      "check": "command: rebuild_v3_v2.py --list",
+      "passed": true,
+      "detail": "  prep   study_texts                              upstream_analysis/R/06-emit-study-texts_v3.py\n  prep   r09_bundle                               R/09-build-content-bundle_v3.R\n  prep   r10_webapp                               R/10-build-webapp-data_v3.R\n  site   apply_study_links                        scripts/apply_study_links_v3.py               ready\n  site   build_who_regions                        scripts/build_who_regions_v2.py               ready\n  site   build_income_pubyear                     scripts/build_income_pubyear_v2.py            ready\n  site   build_country_income_pubyear             scripts/build_country_income_pubyear_v2.py    ready\n  site   apply_review_eval_type                   scripts/apply_review_eval_type_v2.py          ready\n  site   build_daly_filter                        scripts/build_daly_filter_v2.py               ready\n  site   build_disease_gbd_data                   scripts/build_disease_gbd_data_v2.py          ready\n  site   build_funder_filter                      scripts/build_funder_filter_v2.py             ready\n  site   build_language_filter                    scripts/build_language_filter_v2.py           ready\n  site   build_study_text                         scripts/build_study_text_v2.py                ready\n  site   build_region_disease_themes_who_ee       scripts/build_region_disease_gbd_v3.py        ready\n  site   build_glance_regions_who_v4              scripts/build_glance_regions_who_v5.py        ready\n  site   build_gbd_figures                        scripts/build_gbd_figures_v3.py               ready\n  site   build_income_pubyear_figures             scripts/build_income_pubyear_figures_v3.py    ready\n  site   build_income_pubyear_figures_v2          scripts/build_income_pubyear_figures_v4.py    ready\n  site   create_intervention_mix_v2               scripts/create_intervention_mix_v3.py         ready\n  site   create_theme_rank_v2                     -                                             skip: writes exports/ only; the site figure is build_income_pubyear_figures_v3's paper Figure 4\n  site   build_intervention_redesign_v3           scripts/build_intervention_redesign_v4.py     ready\n  site   build_eval_type_figures                  scripts/build_eval_type_figures_v3.py         ready\n  site   build_authorship_figures                 scripts/build_authorship_figures_v2.py        ready\n  site   build_denominator_audit_v2               scripts/build_denominator_audit_v3.py         ready\n  site   build_research_burden_ratio_v2           scripts/build_research_burden_ratio_v3.py     ready\n  site   build_funder_scorecard_v3                scripts/build_funder_scorecard_v4.py          ready\n  site   build_funder_scorecard_absolute_v2       scripts/build_funder_scorecard_absolute_v3.py ready\n  site   build_remaining_figures_reconciled_v2    scripts/build_remaining_figures_reconciled_v3.R ready\n  site   install_reconciled_figures               scripts/install_reconciled_figures_v2.py      ready\n  site   build_wellcome_funder_figure             scripts/build_funder_figures_v3.py            ready\n  site   build_wellcome_themes_v16                scripts/build_wellcome_analysis_gbd_v16.py    ready\n  site   selection_flow                           scripts/build_selection_flow_v4.py            ready\n"
+    },
+    {
+      "check": "Git archive path casing",
+      "passed": true,
+      "detail": "all archive index paths use Archive/"
+    }
+  ],
+  "limits": [
+    "Static Python import analysis does not resolve arbitrary dynamically constructed paths or all R dependencies.",
+    "This cleanup does not certify new scientific analyses or a browser startup test."
+  ],
+  "secret_checks": {
+    "standard_command": "python scripts/check_secrets.py",
+    "exit_code": 0,
+    "result": "OK: no API keys, tokens, passwords or private keys found in tracked and staged files.",
+    "final_delta_repository_pattern_scan": "passed"
+  },
+  "source_documentation_whitespace_check": {
+    "exit_code": 0,
+    "scope": "Current code and documentation, with CR-at-EOL accepted; generated artifacts and byte-preserved archive snapshots excluded."
+  },
+  "git_state": {
+    "current_work_staged": true,
+    "committed": false,
+    "pushed": false,
+    "new_private_input_paths_staged": false,
+    "local_untracked_exceptions": [
+      "Archive/exports/manuscript_overview_v4/Figure 2.docx",
+      "Archive/methods/Old ver - Chatbot test result HEE.html"
+    ]
+  }
+}
