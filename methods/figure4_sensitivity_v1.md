@@ -153,6 +153,13 @@ Pick up here when drafting the results, caption and appendix text for Figure 4.
    inferential model); framing of the Schmallenbach et al. comparison (their 0.18 in 2021 vs our 0.172, 16 causes;
    context only).
 
+   **Owner decisions, 3 Dec 2026 (later):** (a) 22-cause wording: keep as it is for now (2010 vs 2023 headline
+   with the endpoint caveat); revisit when writing. (b) Schmallenbach et al.: never in the figure note; the owner
+   keeps the comparison for their own writing. (c) Publication bootstrap: go ahead, run by another LLM from the
+   pre-specified brief `methods/figure4_bootstrap_prompt_v1.md` (within-year evaluation resampling, DALYs fixed,
+   B = 2,000, journal-cluster sensitivity). Results will go to `exports/figure4_v1/bootstrap/` and
+   `methods/figure4_bootstrap_v1.md`; check them before use.
+
 ### Box: World Bank income groups in panel 4a (clarified with the owner)
 
 - **We use World Bank groups throughout, always the July release.** The World Bank publishes new groups each July

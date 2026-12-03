@@ -23,13 +23,30 @@ Publication-weighted mean annual observed KLD is 0.2020590689 for 22 causes and 
 
 Limitations: the small-sample diagnostic assumes multinomial links even though multi-cause papers violate strict independence. It is approximate. Numerical agreement does not establish modelling assumptions or inferential validity. Optional bootstrap, burden-uncertainty, smoothing and other sensitivities are not certified by the main pipeline. An independent verifier shares the required data reader, so agreement does not independently validate the reader itself.
 
-## Figures 2 and 3
+## Figures 2 and 3 (updated 3 Dec 2026: independently verified)
 
-Figure 2's current source files and Natural Earth boundary asset were copied unchanged into `exports/manuscript_figure2_v5/source_data/`. Their original paths and SHA-256 values are recorded in `provenance.json`. Only input/output paths changed in the current renderer and required panel builders. A rebuild after relocation checks that the retained inputs and imports still work.
+Population (owner, 3 Dec 2026): **Figure 2 includes reviews**: 2a, 2b and 2d count all 56,349 v3b studies; 2c
+shows evaluation types, so it uses the 46,261 economic evaluations. **Figures 3 and 4 use economic evaluations
+only** (46,261; 10,088 standalone reviews excluded; hybrid reviews reporting their own evaluation kept). The
+evaluation rules of Figures 2c/3 (`review_type`-based) and Figure 4 (`is_full_eval`-based) select the identical
+set of record IDs.
 
-Figure 3's latest v5 output and aggregate source tables were preserved unchanged. Its builder explicitly requires `HEE_BASE=v3b` and reports the evaluation-only population in `research_gap_numbers.json`.
+**Figure 2 v5 (current).** `scripts/verify_figure2_v5.py` recomputes every panel's source data without the panel
+builders (merge/groupby route) and checks every number in the author's footer notes: all PASS (2a 52,902 studies
+2010-2025 and 3,447 in 2026; 2b 40,121 study-country counts, 189 countries, 36,365 studies; 2c 43,520 evaluations,
+cost-utility 37% -> 46%; 2d n = 1,870 and 4,813, any low- or middle-income 10.6% -> 23.4%).
+An evaluations-only Figure 2 v6 was built and then withdrawn the same day at the owner's request
+(`build_manuscript_figure2_data_v6.py`, `build_manuscript_figure2_v6.py`, `verify_figure2_v6.py`,
+`exports/manuscript_figure2_v6/`): **not current, do not use**.
 
-These statements describe provenance and continuity. They are **not** a claim that Figures 2 and 3 have undergone the same independent raw-data numerical verification as Figure 4. A manuscript-wide verification pass should independently check their panel-specific counts, grouping and captions before submission.
+**Figure 3 v5** was already evaluations only. `scripts/verify_figure3_v1.py` recomputes all 305 counts in
+`research_gap_numbers.json` (population, 3a/3b cause counts by income side, 3c topics, 3d interventions) without
+importing the builder or its data helper, using `read_master()`, the Figure 4 evaluation rule and each
+single-country study's income from the geo long file: all PASS; no standalone review enters any panel.
+
+Limits: both checks use the same input files (disease, topic, intervention and geography coding) as the
+builders, so they verify the computation, not the coding. Figure captions/titles in the manuscript text must be
+checked against these figures separately.
 
 ## Organisation and live-map continuity
 
@@ -43,4 +60,4 @@ The in-app browser was unavailable during the preceding figure-title work. This 
 
 Private input files are not in Git. A collaborator needs the owner's v3b input share, the stated burden inputs and the Python/R dependencies required by the selected builder. A tracked figure or a passing checksum does not make a private-data analysis independently reproducible without those inputs.
 
-The current outputs, source code, current documentation and archive history are staged for tracking. There is no commit or push as part of this organisation task; staged files are not yet a durable commit and are not on the remote repository.
+The current outputs, source code, current documentation and archive history are committed and pushed to `main` (latest Figure 4 commit e31db0b, 3 Dec 2026). `validation_report.json` hashes match all 39 recorded files; `plot_figure4_v7.py` matches after line-ending normalisation (Windows CRLF checkout), so no rerun was needed.
