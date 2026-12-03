@@ -64,8 +64,8 @@ causes whose ratio crosses 1.
 |---|---|---|
 | Cumulative allocation (pool years first), 22 | 7.8%, 1 crosses (self-harm 0.095→0.130) | 2.2%, 0 |
 | Cumulative allocation, 16 | 7.1%, 1 crosses | 2.9%, 0 |
-| Fixed 2010 income groups (common geography), 22 | **23.2%, 1 crosses** (chronic respiratory 0.160→0.346) | 7.8%, 0 |
-| Fixed 2010 income groups, 16 | 22.5%, 2 cross | 9.3%, 0 |
+| Fixed 2010 income groups (common geography), 22 | **23.2%, 1 crosses** (substance use 1.07→0.71); largest mover chronic respiratory 0.160→0.346 | 7.8%, 0 |
+| Fixed 2010 income groups, 16 | 22.5%, 2 cross (respiratory infections & TB 0.95→1.04; sense organ 1.16→0.92) | 9.3%, 0 |
 | All 204 GBD locations instead of 154, 22 | <1%, 0 | <1%, 0 |
 | All 204 GBD locations, 16 | 0.8%, 0 | 0.4%, 0 |
 
@@ -95,6 +95,56 @@ Publication bootstrap: **NOT PERFORMED.** The formula sheet requires the owner t
 - Multi-cause studies are 2.7–3.9% of coded studies (about 1.0 cause per study). The independence assumption
   behind the bias diagnostic is therefore only slightly violated.
 - Country coding rises from 66.7% (2010) to 74.5% (2023). This affects 4a coverage, not the global 4b/4c series.
+
+## 6. Discussion points for writing (agreed in discussion with the owner, 3 Dec 2026)
+
+Pick up here when drafting the results, caption and appendix text for Figure 4.
+
+1. **22-cause headline depends on the endpoints.** The 2010 vs 2023 change is +1.2%, but 2023 jumps from 0.192 (2022).
+   Summaries using all years show about −12% (3-year windows −12.2%; linear trend −11.5%). Owner/team to decide:
+   keep 2010 vs 2023 with a caveat, or add a whole-period summary.
+2. **DALY uncertainty spans zero for 22 causes** (−10% to +15%). Describe the result as "no clear change", not stable
+   or rising. The 16-cause decline (−15%) is robust under every check; do not substitute it for the main message.
+3. **Panel 4c scenarios are the most robust finding.** Research fixed: −21% to −40%; DALYs fixed: +20% to +39%.
+   Message: research is catching up with a burden distribution that is itself moving. Scenarios, not causal
+   contributions.
+4. **Global vs within-setting alignment.** Divergence rises within upper-middle- and high-income settings (+15% to
+   +28%). Low- and lower-middle-income settings are too sparse for the unsmoothed measure (infinite); add-one
+   suggests a rise, but smoothing drives it. Possible limitation sentence; keep the numbers out of the main text.
+5. **Panel 4a income groups.** See the box below.
+6. **Population is not driving results.** Including standalone reviews gives slightly larger declines; coding
+   completeness, hybrid share and multi-cause share are flat.
+7. **Open decisions:** 22-cause wording (points 1–2); whether to run the publication bootstrap (needs the
+   inferential model); framing of the Schmallenbach et al. comparison (their 0.18 in 2021 vs our 0.172, 16 causes;
+   context only).
+
+### Box: World Bank income groups in panel 4a (clarified with the owner)
+
+- **We use World Bank groups throughout, always the July release.** The World Bank publishes new groups each July
+  under the next fiscal-year label (July 2015 = FY16), hence FY(Y+1) in the code. It is the same July rule, in
+  the World Bank's naming. The same rule is used for research and burden, with no gap-filling
+  (`build_income_pubyear_v2.py`).
+- **Main analysis:** each country-year takes that year's July group (a 2015 study and 2015 DALYs use July 2015).
+- **Fixed-2010 sensitivity:** every country keeps its July 2010 group (FY11) for all years. It is **prespecified**
+  (plan v3 B4; formula sheet v4, panel 4a) to show how much 4a depends on countries changing group (pool
+  composition). It is not a preferred alternative. Fixed at 2010 because 2010 is the Figure 4 baseline.
+- **Not related to population data.** Population enters only through the 154-country set (manuscript list,
+  at least 1 million people). The 204-location check shows that cutoff changes ratios by under 1%.
+- **Result:** the low- and lower-middle-income pool shifts by a median of about 23%, mainly in size, not direction.
+  The ordering is stable (Spearman ≥0.95). Large gaps persist under both rules: chronic respiratory,
+  musculoskeletal, cardiovascular, injuries and mental disorders are under-researched; HIV/AIDS, NTDs and malaria,
+  and nutritional deficiencies are over-researched. Only causes near parity cross 1: 22 causes, substance use
+  1.07→0.71; 16 causes, respiratory infections & TB 0.95→1.04 and sense organ 1.16→0.92. The upper-middle- and
+  high-income pool changes about 8%, with no crossings.
+- **Does it weaken the main figure?** No. Report it in the appendix, because it was prespecified and reviewers will
+  ask about countries changing group. In the text: do not call ratios of about 0.9–1.1 clearly over- or
+  under-researched ("close to proportional"), and treat exact low- and lower-middle-income magnitudes as
+  approximate.
+- **Draft appendix sentence:** "Holding countries in their July 2010 World Bank group changed low- and lower-middle-income ratios by a
+  median of 23%, mainly in size. Causes remained on the same side of parity except those already close to it
+  (22 causes: substance use disorders; 16 causes: respiratory infections and tuberculosis, sense organ
+  diseases). Ratios for upper-middle- and high-income countries changed by a median of 8%, with no cause
+  crossing parity."
 
 ## Not covered
 
