@@ -27,6 +27,7 @@ def verify_svg(path, csv_path, role):
     assert f"{n} GBD level-2 causes" in text, "wrong cause set"
     assert "Research–disease divergence (KLD), 2010–2023; scenarios" in text, "wrong panel 4c axis/period"
     assert "Source paper, 2021" not in text and "COVID" not in text, "obsolete annotation"
+    assert "Schmallenbach" not in text and "source paper" not in text.lower(), "source paper mentioned in visual (owner, 3 Dec 2026)"
     assert "% change from the observed 2010" not in text, "percentage axis exported as current"
     data = pd.read_csv(csv_path)
     assert data.year.tolist() == list(range(2010, 2024)), "missing/duplicated years"
@@ -54,10 +55,8 @@ def verify_svg(path, csv_path, role):
         assert np.allclose(years, data.year, atol=1e-6, rtol=0), f"{key}: plotted years differ"
         assert np.allclose(values, data[f"kld_{key}"], atol=1e-7, rtol=0), f"{key}: SVG curve differs from absolute KLD"
         assert f"{data[f'kld_{key}'].iloc[-1]:.3f}" in text, f"{key}: wrong endpoint label"
-    observed_change = float(data.chg_observed_pct.iloc[-1])
-    bias_change = 100 * (data.kld_observed_bias_adj.iloc[-1] / data.kld_observed_bias_adj.iloc[0] - 1)
-    for value in (observed_change, bias_change):
-        assert f"{value:+.1f}%".replace("-", "−") in text, "footer percentage inconsistent with 2023"
+    # owner, 3 Dec 2026: the 2010-2023 percentage-change sentence is no longer shown in the footnote
+    assert "2010–2023 change:" not in text and "small-sample bias adjustment" not in text, "footer change sentence reinstated"
     assert f"{int(data.links.iloc[-1]):,} (2023)" in text, "wrong endpoint link count"
     return True
 

@@ -2,6 +2,7 @@
 
 Reads verified CSV/JSON exports from build_figure4_data_v3.py. No calculations are rerun.
 Usage: python scripts/plot_figure4_v7.py
+Updated 3 Dec 2026 (owner): footnote no longer shows the source-paper sentence or the 2010-2023 change sentence; 16-cause label without "as in the source paper".
 Outputs: exports/figure4_v1/figure4_styled_{22,16}causes.{png,pdf,svg}.
 Start here: methods/figure4_current_decisions.md.
 """
@@ -56,7 +57,7 @@ LABEL = {  # Figure 3 short labels
 EYEBROW = "Health economic evaluations"
 TITLE = "Does research align with disease burden? Research shares and trends in alignment over time"
 SUBTITLE = "Research shares relative to burden by income group, and trends in alignment over time"
-VERSION = {"16": "16 GBD level-2 causes, as in the source paper (appendix)",
+VERSION = {"16": "16 GBD level-2 causes (appendix)",
            "22": "All 22 GBD level-2 causes (main)"}
 
 W, PAD, GAP = 1560, 26, 20
@@ -130,18 +131,13 @@ def draw(v, summ, weighted=False):
         (FIG + "b–c.", f"Kullback–Leibler divergence of research shares from global DALY shares (GBD 2023, IHME Global) "
                        f"over the {n_set} causes; one link per study per cause; annual, unsmoothed; 0 = research "
                        f"shares equal burden shares. Links: {sv['links_2010']:,} (2010) to {int(endpoint.links):,} (2023). "
-                       f"2010–2023 change: observed {minus(f'{change_2023:+.1f}')}%, after "
-                       f"approximate small-sample bias adjustment {minus(f'{change_adj_2023:+.1f}')}%. "
-                       f"4c shows KLD scenarios, not an additive split. The source paper (Schmallenbach et al. 2025) covers "
-                       f"all PubMed disease research from 1999, so its value is context, not a like-for-like comparison."),
+                       f"4c shows KLD scenarios, not an additive split."),
     ]
     # Apply the owner's footnote format consistently to both cause sets.
     notes[0] = ("Base:", f"46,261 economic evaluations; standalone reviews excluded. {n_set} GBD level-2 causes.")
     notes[1] = (notes[1][0], notes[1][1].replace("the same 154 countries", "the same countries"))
     notes[2] = (notes[2][0], notes[2][1]
-                .replace("Kullback–Leibler divergence of", "Kullback–Leibler divergence (KLD) of")
-                .replace("so its value is context, not a like-for-like comparison.",
-                         "so its value is context, and does not intend to be a like-for-like comparison."))
+                .replace("Kullback–Leibler divergence of", "Kullback–Leibler divergence (KLD) of"))
     if weighted:
         mean = sv["publication_weighted_mean_annual_kld"]
         notes.append(("Weighted mean:", f"Publication-weighted mean annual KLD, 2010–2023 = {mean:.4f}. Each year is weighted by the number of unique evaluations contributing to that cause set; study–cause links are not the weights."))
