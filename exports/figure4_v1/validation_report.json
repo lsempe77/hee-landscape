@@ -1,5 +1,5 @@
 {
-  "started_utc": "2026-12-03T11:38:18.172561+00:00",
+  "started_utc": "2026-12-03T12:30:37.692634+00:00",
   "status": "passed",
   "main": "22",
   "appendix": "16",
@@ -81,20 +81,20 @@
     "exports/figure4_v1/regress_4a_steps.csv": "961d8abe2b321fa5c08022c121508ddf336e2f77811c17f374cdf0b4f98eece2",
     "exports/figure4_v1/figure4_summary.json": "c3d9e48dcd9766b0d847c96969004ba55c64afb712e6e889113bb1f5c98fa2f9",
     "exports/figure4_v1/figure4_styled_22causes.png": "357f0a6507cfae552d9582ff5b1f1e70e96c557bde6287c0e87657c20ce1c6b8",
-    "exports/figure4_v1/figure4_styled_22causes.pdf": "ba024e3844a6196eaa73fb9d16e9e20cfc4ff5c3f6de4762ceb43656619cf214",
-    "exports/figure4_v1/figure4_styled_22causes.svg": "d6b39aba2c50a62518cb0e55da0e6571421b80552eda1374e9a51592e70463c0",
+    "exports/figure4_v1/figure4_styled_22causes.pdf": "65823cde6cbbbe8dc44f3acc19a2fd98f4e32aeb29f4c3e9f2028109c8f47b4a",
+    "exports/figure4_v1/figure4_styled_22causes.svg": "44a919acd8038ecd38e6616c0e082640b3f2ba790d7c28e4893990f55448fce8",
     "exports/figure4_v1/figure4_styled_16causes.png": "de4ef7a6039c184d2cff3ccc402718ebf65360f31fcfcc108b2bc5119a7d1b80",
-    "exports/figure4_v1/figure4_styled_16causes.pdf": "ccfc0bf21ea464f93c93d2c1c33c804030f5e7220b2fc94bffee8bc9c57255a4",
-    "exports/figure4_v1/figure4_styled_16causes.svg": "8fc8bb8968afc4162cf6fa132553e67c2fa524c31d47d224a87ef137f4ed20d8",
+    "exports/figure4_v1/figure4_styled_16causes.pdf": "59c8278257ecf278474f48708fed4439af323ee7f5ab7ea4a56e1c5a7fe3a2ef",
+    "exports/figure4_v1/figure4_styled_16causes.svg": "c5a6e34021015473779a001d8af1a153e9ad7ce9ec8c0bd44015076bbbb683b4",
     "exports/figure4_v1/figure4_styled_22causes_weighted.png": "06df3e5c540f9fb773cf95a4fa3ab43828923367d65d72a8d41855d87e0aa36f",
-    "exports/figure4_v1/figure4_styled_22causes_weighted.pdf": "e247515ae5d4290180b1132c22127d8a8b639f13fc1f1048dfca5b8d91672765",
-    "exports/figure4_v1/figure4_styled_22causes_weighted.svg": "69682ebcbdd8177d070f18a7cdec6615cb741b624efcc8cecd7ce2f5902287ae",
+    "exports/figure4_v1/figure4_styled_22causes_weighted.pdf": "b816ebf4a18787a953fc3d17bf24f35b91aaface5853313cfb9f4eb98b86927e",
+    "exports/figure4_v1/figure4_styled_22causes_weighted.svg": "082d2717c16d624c4ab1b32b4902c7a8a520bda32c78e94cacd0b6d04d9c0a6a",
     "exports/figure4_v1/figure4_styled_16causes_weighted.png": "91e9a997a2b740f4680817e320ce9040616b9ed2cd6ae051f018967916248a4c",
-    "exports/figure4_v1/figure4_styled_16causes_weighted.pdf": "187f2653a01a86463f6882f45b9dcfe6fcabb1ef98dc2402730021980933aac8",
-    "exports/figure4_v1/figure4_styled_16causes_weighted.svg": "a5cfcc5ce29fbffc36bdc2523edfa5c852fb6cc9e0f4039099dac343fa0c0440",
+    "exports/figure4_v1/figure4_styled_16causes_weighted.pdf": "836947de1a122b06595ce995f3067a4b97d7d49eb4f1efbdc6eddd00dce51980",
+    "exports/figure4_v1/figure4_styled_16causes_weighted.svg": "ad3ef29f85856386274fc88b736c0bedad72a7d19dfe3d7d39316cd93717528a",
     "methods/figure4_current_decisions.md": "b32077461fc58e364ac89c33c2baf4645bafcc84feae5db2a0f421d6c82d75bd",
     "methods/figure4_kld_plan_v3.md": "afad100e042e91c55cd297e94f09c8cddd82084febdb98581d33fe7af84d154c",
     "methods/figure4_formula_sheet_v4.md": "6d7bcc91e29c06285be2db9c23bb513532d38408b7ecaa7b4f8bf34cf54cf8ae"
   },
-  "finished_utc": "2026-12-03T11:40:21.919139+00:00"
+  "finished_utc": "2026-12-03T12:31:18.498270+00:00"
 }
