@@ -129,6 +129,8 @@ Burroughs Wellcome Fund remains a separate funder. v3.15 is archived; v3.16 chan
 
 ## Latest updates
 
+- **4 Dec 2026: Manuscript figures.** The four main manuscript figures (Figure 1 selection flow, Figure 2 v7, Figure 3 v5, Figure 4 22 causes with its weighted view) are the first Thematic analysis section, with a full-width card at the bottom of the Overview figure cards. Images are webp copies in `docs/figures/manuscript_fig*.webp`; copy in `PAPER_FIGURES_SECTION` in `docs/app.js`. Replace them only with new exports of the manuscript figures.
+
 - **3 Dec 2026: repository organisation.** Superseded figure packages, scripts and methods are consolidated under `Archive/`. Current manuscript outputs remain in their existing latest folders. Figure 2 source tables and its map boundary asset now live in `exports/manuscript_figure2_v5/source_data/`. See `CURRENT_ANALYSES.md` and the organisation/verification records in `methods/`.
 
 

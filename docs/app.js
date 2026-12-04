@@ -1,7 +1,7 @@
 // Cache-busting build token. Locally the literal "2026-10-08" is a harmless
 // query string; at publish time webapp/publish-stamp.mjs rewrites every
 // occurrence in index.html and app.js to the bundle build value.
-const BUILD = "2026-12-03-kld-title-hierarchy";
+const BUILD = "2026-12-04-paper-figures";
 
 const CODED_COLS = ["econ_eval_type", "design_basis", "model_label", "qaly_label",
   "oa_label", "geo_scope", "era", "topic_domain"];
@@ -1039,6 +1039,55 @@ if (typeof document !== "undefined") {
     figs: [
       { file: "fig_wellcome_priority_themes_thumb.png", title: "Wellcome Trust priority themes" },
       { file: "wellcome_priority_themes.html", html: true, bare: true, title: "Wellcome Trust priority themes" }
+    ]
+  };
+  // The four main manuscript figures, shown as in the paper (4 Dec 2026, owner request). First Thematic analysis
+  // section; the Overview has a matching card. Images are webp copies of exports/manuscript_figure1_v1/figure1_prisma.png,
+  // manuscript_figure2_v7/figure2.png, manuscript_figure3_v5/figure3_v5.png and figure4_v1/figure4_styled_22causes*.png;
+  // replace them only with new exports of those figures. Copy kept here, not in figure_copy.json, which builders rewrite.
+  const PAPER_SECTION_TITLE = "Manuscript figures";
+  const PAPER_FIGURES_SECTION = {
+    title: PAPER_SECTION_TITLE,
+    blurb: "The four main figures from our forthcoming manuscript, as they will appear in the paper.",
+    figs: [
+      {
+        file: "manuscript_fig1_selection.webp",
+        title: "Figure 1. Study selection",
+        summary: "From 1,625,938 records identified, 56,349 publications are included in the map: 46,261 economic " +
+          "evaluations and 10,088 standalone reviews.",
+        caption: "Adapted from the PRISMA 2020 statement. LLM = large language model."
+      },
+      {
+        file: "manuscript_fig2_publication_patterns.webp",
+        title: "Figure 2. Health economic evidence is growing fast, and LMIC share is increasing",
+        summary: "Publication trend 2010–2025, countries studied, evaluation types over time, and the share of " +
+          "studies naming each World Bank income group in 2010 and 2025.",
+        caption: "2a and 2d: all 56,349 studies; 2b: economic evaluations only (standalone reviews excluded); 2c: primary " +
+          "economic evaluations with an evaluation type. 2026 is not shown in the trends because the searches ran " +
+          "27 July–3 August 2026, so the year is incomplete. Percentages are rounded to the nearest whole number."
+      },
+      {
+        file: "manuscript_fig3_research_focus.webp",
+        title: "Figure 3. Context shapes the focus of health research: diseases, topics, and interventions",
+        summary: "Of 32,074 economic evaluations of interventions delivered in a single country, 8.2% are in " +
+          "LICs/LMICs. Research there leans toward communicable diseases, nutrition, and maternal and newborn health.",
+        caption: "Economic evaluations only; standalone reviews excluded. Income groups by World Bank classification " +
+          "in the publication year; LIC/LMIC = low- and lower-middle-income countries, UMIC/HIC = upper-middle- and " +
+          "high-income countries."
+      },
+      {
+        file: "manuscript_fig4_burden_alignment.webp",
+        title: "Figure 4. Does research align with disease burden? Research shares and trends in alignment over time",
+        summary: "Economic evaluations published 2010–2023 compared with the global burden of disease (DALYs) " +
+          "across 22 GBD level-2 causes. A second view adds the publication-weighted mean annual KLD.",
+        caption: "Economic evaluations only; standalone reviews excluded. 29,638 unique evaluations contribute to the " +
+          "22-cause analysis in 2010–2023. Annual KLD uses natural logarithms and IHME Global DALYs; descriptive " +
+          "estimates, without confidence intervals.",
+        views: [
+          { label: "Annual KLD", file: "manuscript_fig4_burden_alignment.webp" },
+          { label: "With publication-weighted mean", file: "manuscript_fig4_burden_alignment_weighted.webp" }
+        ]
+      }
     ]
   };
   // Thematic sections hidden from the site, and figures moved to one other
@@ -2183,6 +2232,35 @@ if (typeof document !== "undefined") {
       }
       hw.appendChild(card);
     });
+    // Full-width card: thumbnails of the paper's four main figures, each opening its figure, and a link to the section.
+    const paperCard = el("div", "card overview-analysis-card overview-paper-card");
+    const paperHead = el("div", "card-header overview-card-head");
+    const paperName = el("span");
+    paperName.textContent = PAPER_SECTION_TITLE;
+    const paperLink = el("button", "card-header-link");
+    paperLink.type = "button";
+    paperLink.textContent = "See all manuscript figures →";
+    paperLink.addEventListener("click", () => openOverviewTheme(PAPER_SECTION_TITLE));
+    paperHead.append(paperName, paperLink);
+    const paperIntro = el("p", "overview-paper-intro");
+    paperIntro.textContent = "The four main figures from our forthcoming manuscript, as they will appear in the paper. Select one to open it.";
+    const paperGrid = el("div", "overview-paper-grid");
+    for (const pf of PAPER_FIGURES_SECTION.figs) {
+      const btn = el("button", "overview-paper-thumb");
+      btn.type = "button";
+      btn.setAttribute("aria-label", "Open figure: " + pf.title);
+      const img = el("img");
+      img.src = figSrc(pf.file);
+      img.alt = pf.title;
+      img.loading = "lazy";
+      const label = el("span");
+      label.textContent = pf.title;
+      btn.append(img, label);
+      btn.addEventListener("click", () => openModal(pf.file));
+      paperGrid.appendChild(btn);
+    }
+    paperCard.append(paperHead, paperIntro, paperGrid);
+    hw.appendChild(paperCard);
     const wellcomeCard = el("div", "card overview-wellcome-card");
     const wellcomeBadge = el("span", "overview-wellcome-badge");
     wellcomeBadge.textContent = "Funder-specific view";
@@ -3774,6 +3852,7 @@ if (typeof document !== "undefined") {
       if (!HIDDEN_SECTIONS.has(s.title)) GALLERY.push({ ...s, figs: s.figs.slice() });
     }
     GALLERY.push({ ...WELLCOME_FINAL_SECTION, figs: WELLCOME_FINAL_SECTION.figs.slice() });
+    GALLERY.unshift({ ...PAPER_FIGURES_SECTION, figs: PAPER_FIGURES_SECTION.figs.slice() });
     for (const sec of GALLERY) {
       sec.figs = sec.figs.map(figure => ({ ...figure, ...figureCopy[figure.file],
         ...(FIGURE_UPDATES[figure.file] ? { caption: FIGURE_UPDATES[figure.file].caption } : {}) }));

@@ -324,6 +324,31 @@ main { padding: 1.4rem 1.5rem 2.5rem; max-width: 1500px; margin: 0 auto; }
   object-fit: contain;
 }
 .overview-featured-card { grid-column: 1 / -1; }
+.overview-paper-card { grid-column: 1 / -1; }
+.overview-paper-intro { margin: 0; padding: .75rem 1rem 0; line-height: 1.6; }
+.overview-paper-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: .75rem;
+  padding: .75rem 1rem 1rem;
+}
+.overview-paper-thumb {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  padding: .5rem;
+  border: 1px solid var(--hee-line);
+  border-radius: 6px;
+  background: #fff;
+  cursor: zoom-in;
+  text-align: left;
+  font: 600 .8rem/1.35 'Inter', system-ui, sans-serif;
+  color: inherit;
+}
+.overview-paper-thumb img { width: 100%; height: 180px; object-fit: contain; object-position: top; }
+.overview-paper-thumb:hover { border-color: var(--hee-accent); }
+.overview-paper-thumb:focus-visible { outline: 3px solid var(--hee-accent); outline-offset: 2px; }
+@media (max-width: 760px) { .overview-paper-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .figure-summary { margin: 0 0 .6rem; line-height: 1.6; }
 .overview-figure-notes { padding: .5rem 1rem 1rem; }
 .figure-technical-details {

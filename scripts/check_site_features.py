@@ -36,6 +36,13 @@ if "--docs" in sys.argv:
 # appear in it verbatim.
 FEATURES = [
     {
+        "name": "Manuscript figures: first Thematic analysis section and full-width Overview card with the four manuscript figures",
+        "added": "4 Dec 2026 (owner request)",
+        "needs": {"app.js": ['const PAPER_SECTION_TITLE = "Manuscript figures";', "GALLERY.unshift({ ...PAPER_FIGURES_SECTION",
+                             "overview-paper-card", "manuscript_fig1_selection.webp", "manuscript_fig2_publication_patterns.webp",
+                             "manuscript_fig3_research_focus.webp", "manuscript_fig4_burden_alignment.webp"]},
+    },
+    {
         "name": "KLD figures use evaluations only and offer publication-weighted mean views",
         "added": "3 Dec 2026 (owner request)",
         "needs": {"app.js": ["figure4_styled_22causes.png", "figure4_styled_16causes.png", "figure4_styled_22causes_weighted.png", "figure4_styled_16causes_weighted.png", "Economic evaluations only; standalone reviews excluded."]},
