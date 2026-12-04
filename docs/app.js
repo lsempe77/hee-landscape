@@ -1,7 +1,7 @@
 // Cache-busting build token. Locally the literal "2026-10-08" is a harmless
 // query string; at publish time webapp/publish-stamp.mjs rewrites every
 // occurrence in index.html and app.js to the bundle build value.
-const BUILD = "2026-12-04-reader-labels";
+const BUILD = "2026-12-04-wording";
 
 const CODED_COLS = ["econ_eval_type", "design_basis", "model_label", "qaly_label",
   "oa_label", "geo_scope", "era", "topic_domain"];
@@ -1048,7 +1048,7 @@ if (typeof document !== "undefined") {
   const PAPER_SECTION_TITLE = "Manuscript figures";
   const PAPER_FIGURES_SECTION = {
     title: PAPER_SECTION_TITLE,
-    blurb: "The four main figures from our forthcoming manuscript, as they will appear in the paper.",
+    blurb: "The four main figures from the current manuscript.",
     figs: [
       {
         file: "manuscript_fig1_selection.webp",
@@ -1069,7 +1069,7 @@ if (typeof document !== "undefined") {
       {
         file: "manuscript_fig3_research_focus.webp",
         title: "Figure 3. Context shapes the focus of health research: diseases, topics, and interventions",
-        summary: "Of 32,074 economic evaluations of interventions delivered in a single country, 8.2% are in " +
+        summary: "Of 32,074 economic evaluations concerning a single country, 8.2% are in " +
           "LICs/LMICs. Research there leans toward communicable diseases, nutrition, and maternal and newborn health.",
         caption: "Economic evaluations only; standalone reviews excluded. Income groups by World Bank classification " +
           "in the publication year; LIC/LMIC = low- and lower-middle-income countries, UMIC/HIC = upper-middle- and " +
@@ -1921,7 +1921,7 @@ if (typeof document !== "undefined") {
        ["DALYs", fromExport(DALY_STUDIES), {
          title: "What is a DALY?",
          paragraphs: ["A disability-adjusted life year: one year of healthy life lost to illness, disability " +
-           "or early death. Studies report DALYs averted; the measure is common in lower-income settings."]
+           "or early death. Studies report DALYs averted; the measure is common in low- and middle-income settings."]
        }],
        ["Other metrics", fromExport(OTHER_OUTCOME_STUDIES), {
          title: "What are other metrics?",
@@ -1973,7 +1973,7 @@ if (typeof document !== "undefined") {
         "illness, disability or early death; studies report DALYs averted.",
         "Both combine length and quality of life in one number, so gains can be compared across diseases. " +
         "Cost-utility analyses use one or the other. QALYs dominate overall; DALYs are more common in " +
-        "studies of lower-income settings.",
+        "studies of low- and middle-income settings.",
         "As in the paper, shares are of all studies, including reviews."
       ]
     }));
@@ -2243,7 +2243,7 @@ if (typeof document !== "undefined") {
     paperLink.addEventListener("click", () => openOverviewTheme(PAPER_SECTION_TITLE));
     paperHead.append(paperName, paperLink);
     const paperIntro = el("p", "overview-paper-intro");
-    paperIntro.textContent = "The four main figures from our forthcoming manuscript, as they will appear in the paper. Select one to open it.";
+    paperIntro.textContent = "The four main figures from the current manuscript. Select one to open it.";
     const paperGrid = el("div", "overview-paper-grid");
     for (const pf of PAPER_FIGURES_SECTION.figs) {
       const btn = el("button", "overview-paper-thumb");

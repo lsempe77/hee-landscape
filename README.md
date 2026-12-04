@@ -129,6 +129,9 @@ Burroughs Wellcome Fund remains a separate funder. v3.15 is archived; v3.16 chan
 
 ## Latest updates
 
+- **4 Dec 2026: reader wording review.** Clarified income groups, research-focus and threshold-reporting descriptions; removed obsolete manuscript figure references, repeated definitions and design history. The wording pass is reproducible with `HEE_BASE=v3b python scripts/clean_map_wording_v1.py --render`.
+
+
 - **4 Dec 2026: simplified reader-facing labels.** Removed internal dataset and script versions from map captions, the selection-flow footer and the Wellcome Trust page. Counts, methods and internal provenance are retained.
 
 

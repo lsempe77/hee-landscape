@@ -316,6 +316,7 @@ def main():
             sys.exit(2)
         kind = "py" if v3[0].endswith(".py") else "r"
         run(s["name"], *cmd_for(kind, v3[0], v3[1]))
+    run("reader_wording", *cmd_for("py", "scripts/clean_map_wording_v1.py", ["--render"]))
     say("all steps done.")
 
 
