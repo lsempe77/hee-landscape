@@ -40,3 +40,6 @@ exports/data_v3_check/logs/
 
 # Local screenshots, scratch scripts and inspection material are not deliverables.
 /tmp/
+
+# Reader-facing wording build; private record outputs stay local.
+exports/wellcome_themes_v18_build/

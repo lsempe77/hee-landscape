@@ -1,22 +1,22 @@
 # Wellcome priority themes dashboard v3: implementation report
 
-## Start here: current state (FINAL design: v3.9, agreed 30 Nov 2026; current page v3.16 on HEE v3b data)
+## Start here: current state (FINAL design: v3.9, agreed 30 Nov 2026; current page v3.17 on HEE v3b data)
 
 This section is the up-to-date summary. The sections after it are the version history: why each change was made. **Where the history disagrees with this section, this section is correct.** For example, v3's "all infectious causes" scope and v3.1's "three areas" were both superseded, and so was v3.10 (see "Final version" at the end).
 
 ### Final page and how to rebuild it
 
 - **Final design:** v3.9 (the owner chose it as the final design, wording and scope on 30 Nov 2026; builder v14, page now in `../../Archive/exports/wellcome_priority_themes/`).
-- **Current page:** `wellcome_priority_themes-v3.16.html` (2 Dec 2026), the v3.9 design with the owner-requested Wellcome Trust naming, rebuilt on the HEE v3b data (56,349 publications, after the sense-check fix; v3.14 on 56,373 is archived; `methods/sense_check_v3b.md`) with builder v17 run with `HEE_BASE=v3b`. It is the only HTML page in this folder. v3.13 (builder v16 on v3 data, 59,898; 30 Nov 2026) is in `../../Archive/exports/wellcome_priority_themes/`. v3.11 and v3.12 were same-day v3 builds superseded by funder-rule fixes (`../../Archive/exports/wellcome_priority_themes/`).
+- **Current page:** `wellcome_priority_themes-v3.17.html` (2 Dec 2026), the v3.9 design with the owner-requested Wellcome Trust naming, rebuilt on the HEE v3b data (56,349 publications, after the sense-check fix; v3.14 on 56,373 is archived; `methods/sense_check_v3b.md`) with builder v17 run with `HEE_BASE=v3b`. It is the only HTML page in this folder. v3.13 (builder v16 on v3 data, 59,898; 30 Nov 2026) is in `../../Archive/exports/wellcome_priority_themes/`. v3.11 and v3.12 were same-day v3 builds superseded by funder-rule fixes (`../../Archive/exports/wellcome_priority_themes/`).
 - **Superseded:** v3.10 (builder v15), which only removed the "About the thematic mapping" link from the top banner. The final page keeps that link. v3.10 is in `../../Archive/exports/wellcome_priority_themes/`.
 - **On the live map:** a byte-identical copy is `docs/figures/wellcome_priority_themes.html`, the last Thematic analysis section (`WELLCOME_FINAL_SECTION` in `docs/app.js`; thumbnail `docs/figures/fig_wellcome_priority_themes_thumb.png`). If the page ever changes, replace that copy with the new export and bump `BUILD` in `docs/app.js` and `docs/index.html`.
 - **Rebuild:**
   ```
   # Set HEE_BASE=v3b before building.
-  python scripts/build_wellcome_analysis_gbd_v17.py
-  python scripts/export_wellcome_standalone_v3.py --build exports/wellcome_themes_v17_build --out <new file>
+  python scripts/build_wellcome_analysis_gbd_v18.py
+  python scripts/export_wellcome_standalone_v3.py --build exports/wellcome_themes_v18_build --out <new file>
   ```
-- **To change it (only if the owner asks):** copy **v17** (not v15) to `_v18.py`, edit the copy and export to a new file name. Never edit the HTML by hand. The export refuses to overwrite an existing file.
+- **To change it (only if the owner asks):** copy **v18** (not v15) to `_v18.py`, edit the copy and export to a new file name. Never edit the HTML by hand. The export refuses to overwrite an existing file.
 
 Naming update (owner, 2 Dec 2026): display **Wellcome Trust** throughout; compact condition-count labels
 use **WT-funded**, defined in the introduction. Burroughs Wellcome Fund keeps its separate identity.
@@ -44,7 +44,7 @@ The main folder holds only the final page, the spec, this report and the evidenc
 ### How to make the next version (checklist; only if the owner asks, the page is final)
 
 1. **Pull first.** Run `git pull`, then read this "Start here" section and README "Read first".
-2. **Copy the final builder** to the next free number (`scripts/build_wellcome_analysis_gbd_v17.py` → `_v18.py`; v15 built the superseded v3.10). Make the changes in the copy. Never edit an exported HTML file by hand.
+2. **Copy the final builder** to the next free number (`scripts/build_wellcome_analysis_gbd_v18.py` → `_v18.py`; v15 built the superseded v3.10). Make the changes in the copy. Never edit an exported HTML file by hand.
 3. **Build.** Run `python scripts/build_wellcome_analysis_gbd_v18.py`. It must print all checks `True`; if it stops, fix the cause, and do not weaken a check.
 4. **Export to a new file name.** Run `python scripts/export_wellcome_standalone_v3.py --build exports/wellcome_themes_v18_build --out exports/wellcome_themes_standalone_2026-11-25_v3/wellcome_priority_themes-v3.17.html`. Use the next free number; the export refuses to overwrite.
 5. **Check the page in a browser.** Look at desktop and phone width, both theme tabs, the trend toggle, the technical note and the downloads.
@@ -509,3 +509,6 @@ Checked in headless Chrome: the section is the last card and the last menu entry
 Owner requested Wellcome Trust throughout, allowing WT where space is limited. Builder v17 updates display
 wording only; compact labels use WT-funded. Previous v3.15 archived; live-map source copy and thumbnail
 updated. Funding matches, scope rules, all numeric analysis values and the final design are preserved.
+
+
+Reader wording update (4 Dec 2026): current page v3.17, builder v18. Displayed source text omits dataset and script versions; analysis counts and scope are unchanged. Earlier v3.16 is archived. Future changes should copy v18 to a new version.

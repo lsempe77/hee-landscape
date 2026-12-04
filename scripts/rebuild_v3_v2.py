@@ -115,7 +115,7 @@ V3_SCRIPT = {
     "selection_flow": ("scripts/build_selection_flow_v3.py", []),
 }
 if P.BASE == "v3b":  # 1 Dec 2026: v3b base adds the sense-check box (methods/sense_check_v3b.md)
-    V3_SCRIPT["selection_flow"] = ("scripts/build_selection_flow_v4.py", [])
+    V3_SCRIPT["selection_flow"] = ("scripts/build_selection_flow_v7.py", [])
     V3_SCRIPT["build_eval_type_figures"] = ("scripts/build_eval_type_figures_v3.py", [])  # no empty "other" band
 # phase 3: steps not run on v3, with the reason (printed by --list and during the run)
 V3_SKIP = {

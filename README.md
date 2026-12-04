@@ -32,11 +32,11 @@ Overview cards' links) by editing an old copy of `docs/app.js`. To guard against
 ## Read first: Wellcome priority themes page (standalone export)
 
 **Final design: v3.9 (agreed by the owner on 30 Nov 2026). Design, wording and scope are final.**
-**Current page: v3.16** (2 Dec 2026), the v3.9 design with the owner-requested Wellcome Trust naming, rebuilt on the HEE v3b data (56,349 publications; see
+**Current page: v3.17** (2 Dec 2026), the v3.9 design with the owner-requested Wellcome Trust naming, rebuilt on the HEE v3b data (56,349 publications; see
 [methods/sense_check_v3b.md](methods/sense_check_v3b.md); v3.13 on v3 data, 59,898, is archived) with
-`scripts/build_wellcome_analysis_gbd_v17.py` (v16 with the requested naming update; data from
+`scripts/build_wellcome_analysis_gbd_v18.py` (v16 with the requested naming update; data from
 `build_wellcome_analysis_gbd_v6_v3data.py` and the funder rule in `scripts/funder_rule_v3.py`).
-`exports/wellcome_themes_standalone_2026-11-25_v3/wellcome_priority_themes-v3.16.html` is the only page in that
+`exports/wellcome_themes_standalone_2026-11-25_v3/wellcome_priority_themes-v3.17.html` is the only page in that
 folder; every other version (v2, v3–v3.10, v3.9-final on v2.1 data, v3.13 on v3 data, v3.14 on the first v3b base, and v3.11–v3.12, same-day v3 builds superseded by
 funder-rule fixes) is in `Archive/exports/wellcome_priority_themes/`. v3.10 only removed the "About the thematic mapping" link from the
 top banner; the final design keeps that link, so v3.10 is superseded.
@@ -54,11 +54,11 @@ Climate & Health) and the Overview's Wellcome card stay hidden; do not unhide th
 
 ```
 # Set HEE_BASE=v3b before building.
-python scripts/build_wellcome_analysis_gbd_v17.py
-python scripts/export_wellcome_standalone_v3.py --build exports/wellcome_themes_v17_build --out <new file name>
+python scripts/build_wellcome_analysis_gbd_v18.py
+python scripts/export_wellcome_standalone_v3.py --build exports/wellcome_themes_v18_build --out <new file name>
 ```
 
-The export refuses to overwrite an existing file. Only change the page if the owner asks: copy the **v17** builder
+The export refuses to overwrite an existing file. Only change the page if the owner asks: copy the **v18** builder
 (not v15) to `_v18.py`, change the copy, export to a new file name, archive the previous page, and replace
 `docs/figures/wellcome_priority_themes.html` with the new export (then bump `BUILD`). Each earlier page has its own builder (v3.1 → v7, v3.2 → v8, v3.3 → v9, v3.4 → v10, v3.5 → v11, v3.6 → v12, v3.8 → v13 (v3.7 was an intermediate draft), v3.9 → v14 (final design, v2.1 data), v3.10 → v15 (superseded), v3.11–v3.13 → v16 (v3 data);
 v7 was edited after building v3, so v3 itself cannot be rebuilt exactly).
@@ -128,6 +128,9 @@ Burroughs Wellcome Fund remains a separate funder. v3.15 is archived; v3.16 chan
 - The PTSD/OCD coding fix in the shared GBD coding, which needs team approval.
 
 ## Latest updates
+
+- **4 Dec 2026: simplified reader-facing labels.** Removed internal dataset and script versions from map captions, the selection-flow footer and the Wellcome Trust page. Counts, methods and internal provenance are retained.
+
 
 - **4 Dec 2026: corrected the research topic map image to v3b.** Installed the existing v3b rebuild: 56,349 studies and 34,706 single-country studies with known publication-year income. The image now agrees with its webpage caption.
 
@@ -292,3 +295,6 @@ The sister map for health financing functions is
 [suvarnapande/hff-landscape](https://github.com/suvarnapande/hff-landscape)
 (<https://3ieimpact.pages.dev/hff/>). Studies in both maps (about 1,870) are counted in each map
 on its own; never add the two totals.
+
+
+Reader wording update (4 Dec 2026): current page v3.17, builder v18. Displayed source text omits dataset and script versions; analysis counts and scope are unchanged. Earlier v3.16 is archived. Future changes should copy v18 to a new version.

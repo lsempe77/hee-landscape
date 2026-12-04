@@ -24,8 +24,8 @@ draft was a mistake; do not remove them again. Classification: `scripts/classify
 page" before anything else, then "Start here" in
 `exports/wellcome_themes_standalone_2026-11-25_v3/wellcome_dashboard_v3_report.md`. The **final** design is
 v3.9 (agreed 30 Nov 2026, builder `scripts/build_wellcome_analysis_gbd_v14.py`, now in `Archive/`). The current
-page is **v3.16** (`wellcome_priority_themes-v3.16.html`): the same design with Wellcome Trust naming on the HEE v3b data (56,349; v3.13-v3.14
-on v3 data is archived), built with `scripts/build_wellcome_analysis_gbd_v17.py` and `export_wellcome_standalone_v3.py`. Its design and wording
+page is **v3.16** (`wellcome_priority_themes-v3.17.html`): the same design with Wellcome Trust naming on the HEE v3b data (56,349; v3.13-v3.14
+on v3 data is archived), built with `scripts/build_wellcome_analysis_gbd_v18.py` and `export_wellcome_standalone_v3.py`. Its design and wording
 are final, and a copy is the last Thematic analysis section on the live map
 (`docs/figures/wellcome_priority_themes.html`, `WELLCOME_FINAL_SECTION` in `docs/app.js`). v3.10 (v15
 builder, banner link removed) is superseded. Its scope decisions are settled and must not be reverted:
@@ -80,7 +80,7 @@ The repo, the fork and the site are public, and git history keeps everything eve
   "economic evaluations"; keep site denominators the same as the manuscript.
 
 Wellcome Trust naming (owner, 2 Dec 2026): the current v3.16 page uses Wellcome Trust; WT is permitted
-in compact labels after definition. Builder v17 preserves v3.9 design and v3b counts. Copy v17 to v18 for future changes.
+in compact labels after definition. Builder v17 preserves v3.9 design and v3b counts. Copy v18 to v19 for future changes.
 
 Figure 4: read `methods/figure4_current_decisions.md` first. Current outputs use **22 causes MAIN,
 16 causes APPENDIX**, absolute KLD in panel 4c, 2010-2023, no COVID shading/source-paper dot.
@@ -89,3 +89,6 @@ independent verifier v3 plus actual SVG-curve checks). Old scripts, specs and fi
 Figure 4 archive subfolders; do not restore old axes/roles or use archived renderers.
 
 Figure 4 population (owner, 3 Dec 2026): all current KLD figures use economic evaluations only, excluding standalone reviews; retain hybrid papers reporting an original evaluation. Weighted companions retain annual curves and add publication-weighted mean annual KLD. See the current decisions file.
+
+
+Reader wording update (4 Dec 2026): current page v3.17, builder v18. Displayed source text omits dataset and script versions; analysis counts and scope are unchanged. Earlier v3.16 is archived. Future changes should copy v18 to a new version.

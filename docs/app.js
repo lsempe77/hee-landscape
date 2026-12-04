@@ -1,7 +1,7 @@
 // Cache-busting build token. Locally the literal "2026-10-08" is a harmless
 // query string; at publish time webapp/publish-stamp.mjs rewrites every
 // occurrence in index.html and app.js to the bundle build value.
-const BUILD = "2026-12-04-topic-map-v3b";
+const BUILD = "2026-12-04-reader-labels";
 
 const CODED_COLS = ["econ_eval_type", "design_basis", "model_label", "qaly_label",
   "oa_label", "geo_scope", "era", "topic_domain"];
@@ -994,7 +994,7 @@ if (typeof document !== "undefined") {
         "file": "figure4_styled_22causes.png",
         "title": "Main: research alignment with disease burden, 22 causes",
         "summary": "Economic evaluations only; standalone reviews excluded. Observed KLD changed by +1.2% from 2010 to 2023. Publication-weighted mean annual KLD: 0.2021.",
-        "caption": "HEE v3b evaluations only: 46,261 before time and cause restrictions; 29,638 unique evaluations contribute to this 22-cause analysis in 2010–2023. Papers combining a review with an original economic evaluation are retained. Research and DALY shares are normalised over the same GBD level-2 cause set. Annual KLD uses natural logarithms and IHME Global DALYs. Scenarios hold research or DALYs fixed at 2010; they are not additive contributions. The small-sample bias line is an approximate diagnostic; uncertainty is not fully quantified. The weighted view retains annual curves and weights each year by unique contributing evaluations, not cause links.",
+        "caption": "Economic evaluations only: 46,261 before time and cause restrictions; 29,638 unique evaluations contribute to this 22-cause analysis in 2010–2023. Papers combining a review with an original economic evaluation are retained. Research and DALY shares are normalised over the same GBD level-2 cause set. Annual KLD uses natural logarithms and IHME Global DALYs. Scenarios hold research or DALYs fixed at 2010; they are not additive contributions. The small-sample bias line is an approximate diagnostic; uncertainty is not fully quantified. The weighted view retains annual curves and weights each year by unique contributing evaluations, not cause links.",
         "views": [
           {
             "label": "Annual KLD",
@@ -1010,7 +1010,7 @@ if (typeof document !== "undefined") {
         "file": "figure4_styled_16causes.png",
         "title": "Supplementary: research alignment with disease burden, 16 causes",
         "summary": "Economic evaluations only; standalone reviews excluded. Observed KLD changed by -15.4% from 2010 to 2023. Publication-weighted mean annual KLD: 0.1782.",
-        "caption": "HEE v3b evaluations only: 46,261 before time and cause restrictions; 23,972 unique evaluations contribute to this 16-cause analysis in 2010–2023. Papers combining a review with an original economic evaluation are retained. Research and DALY shares are normalised over the same GBD level-2 cause set. Annual KLD uses natural logarithms and IHME Global DALYs. Scenarios hold research or DALYs fixed at 2010; they are not additive contributions. The small-sample bias line is an approximate diagnostic; uncertainty is not fully quantified. The weighted view retains annual curves and weights each year by unique contributing evaluations, not cause links.",
+        "caption": "Economic evaluations only: 46,261 before time and cause restrictions; 23,972 unique evaluations contribute to this 16-cause analysis in 2010–2023. Papers combining a review with an original economic evaluation are retained. Research and DALY shares are normalised over the same GBD level-2 cause set. Annual KLD uses natural logarithms and IHME Global DALYs. Scenarios hold research or DALYs fixed at 2010; they are not additive contributions. The small-sample bias line is an approximate diagnostic; uncertainty is not fully quantified. The weighted view retains annual curves and weights each year by unique contributing evaluations, not cause links.",
         "views": [
           {
             "label": "Annual KLD",
@@ -1175,7 +1175,7 @@ if (typeof document !== "undefined") {
           "display, and distances are not exact. Base: all 56,349 studies; grey dots are studies outside any topic or " +
           "without an intervention class. Low- and middle-income shares are among 34,706 single-country studies with " +
           "an income group at publication (the World Bank classification published in July of the publication year), " +
-          "by primary intervention class (scripts/build_remaining_figures_reconciled_v3.R)."
+          "by primary intervention class."
   };
   // Funder types by income group (scripts/build_funder_types_figure_v1.py), on "Research funding" after the top
   // funders. Restored 1 Dec 2026 at the SME's request. Copy kept here, not in figure_copy.json, which builders rewrite.
