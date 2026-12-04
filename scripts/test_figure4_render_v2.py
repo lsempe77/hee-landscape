@@ -31,9 +31,16 @@ class TestRenderedFigure(unittest.TestCase):
         self.rejected(shift)
 
     def test_wrong_role_is_rejected(self):
+        # the role is carried by the cause set in the footer since the header label was removed (3 Dec 2026)
         def mutate(root):
-            node = next(e for e in root.findall(".//s:text", NS) if "DRAFT" in "".join(e.itertext()))
-            node.text = "DRAFT - 22 GBD level-2 causes (appendix)"
+            node = next(e for e in root.findall(".//s:text", NS) if "22 GBD level-2 causes." in "".join(e.itertext()))
+            node.text = "".join(node.itertext()).replace("22 GBD level-2 causes.", "16 GBD level-2 causes.")
+        self.rejected(mutate)
+
+    def test_draft_label_is_rejected(self):
+        def mutate(root):
+            node = next(e for e in root.findall(".//s:text", NS) if "Health economic evaluations" in "".join(e.itertext()))
+            node.text = "DRAFT · Health economic evaluations"
         self.rejected(mutate)
 
     def test_percentage_axis_label_is_rejected(self):

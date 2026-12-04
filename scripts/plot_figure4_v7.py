@@ -197,7 +197,7 @@ def draw(v, summ, weighted=False):
     # ---------- header ----------
     T(PAD, 30, EYEBROW, 13, weight="bold", color=MUTED)
     T(PAD, 78, TITLE, 28, family="Georgia", weight="bold")
-    T(W - PAD, 101, f"DRAFT · {VERSION[v]}", 11, color=LO_LINE, ha="right", weight="bold")
+    # owner, 3 Dec 2026: no "DRAFT · ... causes (main/appendix)" label in the header (the cause set is in the footer)
     bg.plot([PAD, W - PAD], [TOP - 20, TOP - 20], color=INK, lw=1.5 * PT, solid_capstyle="butt")
 
     # ---------- 4a ----------

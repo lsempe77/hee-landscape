@@ -23,7 +23,9 @@ def verify_svg(path, csv_path, role):
     assert "Health economic evaluations" in text, "wrong uppermost title"
     assert "Does research align with disease burden? Research shares and trends in alignment over time" in text, "wrong main title"
     assert "46,261 economic evaluations; standalone reviews excluded" in text, "wrong population label"
-    assert f"({role})" in text, "wrong main/appendix role"
+    # owner, 3 Dec 2026: no header role label; the role is checked through the cause set (main 22, appendix 16)
+    assert "DRAFT" not in text, "draft label in figure (removed, owner 3 Dec 2026)"
+    assert f"{ {'main': 22, 'appendix': 16}[role]} GBD level-2 causes" in text, "wrong main/appendix role"
     assert f"{n} GBD level-2 causes" in text, "wrong cause set"
     assert "Research–disease divergence (KLD), 2010–2023; scenarios" in text, "wrong panel 4c axis/period"
     assert "Source paper, 2021" not in text and "COVID" not in text, "obsolete annotation"

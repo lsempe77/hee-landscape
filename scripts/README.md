@@ -4,9 +4,10 @@ Start with [current figures and analyses](../CURRENT_ANALYSES.md). Scripts remai
 
 | Purpose | Current entry points |
 |---|---|
+| Figure 1 manuscript flow | `build_selection_flow_v6.py`: larger PRISMA-style flow, corrected v3b total, consolidated eligibility exclusions; writes only `exports/manuscript_figure1_v1/`. Live-map builder v4 remains in place. |
 | Included v3b data | `hee_paths_v3b.py`: `read_master()`; [eligibility rules](../methods/sense_check_v3b.md) |
 | Figure 2 source tables | `build_manuscript_panel_a_v5.py`, `build_manuscript_panel_b_v5.py`, `build_manuscript_panel_c_v4.py`, `build_manuscript_panel_d_v1.py` |
-| Figure 2 visual code | `build_manuscript_figure2_v5.py`; imports projection helpers from panel b v5 |
+| Figure 2 visual code | `build_manuscript_figure2_v7.py`, with source tables from `build_manuscript_figure2_data_v7.py`; verifies with `verify_figure2_v7.py`. v7 keeps reviews in 2a/2d and limits the country map (2b) and evaluation types (2c) to economic evaluations. |
 | Figure 3 analysis and visual code | `build_research_gap_figure_v5.py`, with `HEE_BASE=v3b` |
 | Figure 4 analysis | `build_figure4_data_v3.py` |
 | Figure 4 visual code | `plot_figure4_v7.py`: 22 causes main, 16 supplementary, annual and weighted companion versions |
