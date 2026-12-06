@@ -1,4 +1,4 @@
-PASS  B1.0a step 0 = hee_country_base_v3 (44 ratios): max |diff| 3.55e-15
+PASS  B1.0a step 0 = hee_country_base_v3 (44 ratios): max |diff| 2.66e-15
 PASS  B1.0b step 0 counts = old module: HIC 23,505, L&MIC 9,087
 PASS  B1.0c step 0 = 1 Dec v3b manuscript printed ratios (16 values, 2 dp): all match
 PASS  B1.0d step 0 = manuscript counts (23,505 / 9,087): 23,505 / 9,087

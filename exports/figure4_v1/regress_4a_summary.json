@@ -4,7 +4,7 @@
   {
    "check": "B1.0a step 0 = hee_country_base_v3 (44 ratios)",
    "result": "PASS",
-   "detail": "max |diff| 3.55e-15"
+   "detail": "max |diff| 2.66e-15"
   },
   {
    "check": "B1.0b step 0 counts = old module",

@@ -1,5 +1,8 @@
 # Task for an AI coding agent: Figure 4 publication bootstrap (v1, 3 Dec 2026)
 
+> **NOT USED.** The owner decided on 3 Dec 2026 not to run a bootstrap (see `figure4_current_decisions.md`,
+> "No publication bootstrap"). Kept for provenance only; do not run it.
+
 You are working in the `hee-landscape` repository. Read `CLAUDE.md` (or `AGENTS.md`) first and follow it.
 Then read, in this order: `methods/figure4_current_decisions.md`, `methods/figure4_formula_sheet_v4.md`
 (section "Publication-process uncertainty" and "Time, zeros and sensitivity definitions"),

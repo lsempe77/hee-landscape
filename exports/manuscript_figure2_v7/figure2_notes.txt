@@ -1,0 +1,5 @@
+2a. 52,902 studies published 2010–2025. 2026 is not shown because the searches ran 27 July–3 August 2026, so the year is incomplete. Its 3,447 studies are included in all other totals.
+2b. 36,063 evaluation–country counts for 187 countries and territories named by 33,348 economic evaluations (standalone reviews excluded). An evaluation naming several countries counts once for each.
+2c. 43,520 primary economic evaluations published 2010–2025. Reviews that report no evaluation of their own have no type and are left out. 2026 is partial and not shown. Cost-utility analyses rose from 37% of evaluations in 2010 to 46% in 2025.
+2d. Share of all studies published in 2010 (n = 1,870) and 2025 (n = 4,813) that name at least one country in each World Bank income group, classified in the publication year. A study naming countries in several groups counts in each, and studies naming no country are in no group, so shares may not add to 100%.
+Percentages are rounded to the nearest whole number; changes in 2d are differences between the rounded shares.

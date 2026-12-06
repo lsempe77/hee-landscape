@@ -1,0 +1,14 @@
+# Schmallenbach, L., Bley, M., Bärnighausen, T.W. et al. Global distribution of research efforts, disease burden, and impact of US public funding withdrawal. Nat Med 31, 3101–3109 (2025). https://doi.org/10.1038/s41591-025-03923-0
+year,mean_kld,lower_ci_kld,upper_ci_kld,source
+2010,0.31795502,0.27781716,0.35809287,"figure_2_data.csv mean_kld (Source Data Fig. 2, MOESM7)"
+2011,0.30759439,0.26966584,0.34552294,"figure_2_data.csv mean_kld (Source Data Fig. 2, MOESM7)"
+2012,0.29233447,0.25268492,0.33198401,"figure_2_data.csv mean_kld (Source Data Fig. 2, MOESM7)"
+2013,0.28972989,0.25112036,0.32833943,"figure_2_data.csv mean_kld (Source Data Fig. 2, MOESM7)"
+2014,0.28626901,0.24924625,0.32329175,"figure_2_data.csv mean_kld (Source Data Fig. 2, MOESM7)"
+2015,0.27419186,0.23641524,0.31196848,"figure_2_data.csv mean_kld (Source Data Fig. 2, MOESM7)"
+2016,0.25930697,0.22225201,0.29636192,"figure_2_data.csv mean_kld (Source Data Fig. 2, MOESM7)"
+2017,0.24979429,0.21247779,0.28711078,"figure_2_data.csv mean_kld (Source Data Fig. 2, MOESM7)"
+2018,0.24185443,0.20534854,0.27836031,"figure_2_data.csv mean_kld (Source Data Fig. 2, MOESM7)"
+2019,0.23661633,0.20058019,0.27265245,"figure_2_data.csv mean_kld (Source Data Fig. 2, MOESM7)"
+2020,0.18508087,0.15055978,0.21960196,"figure_2_data.csv mean_kld (Source Data Fig. 2, MOESM7)"
+2021,0.18231334,0.1497108,0.21491587,"figure_2_data.csv mean_kld (Source Data Fig. 2, MOESM7)"

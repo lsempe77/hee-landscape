@@ -1,0 +1,201 @@
+{
+ "n_all": 56349,
+ "n_eval": 46261,
+ "all_2020_on": 28636,
+ "all_2020_on_pct": 50.8,
+ "eval_naming_country": 33348,
+ "eval_naming_country_pct": 72.1,
+ "eval_geo_scope_not_none": 34049,
+ "eval_geo_scope_not_none_pct": 73.6,
+ "fig2b_countries": 187,
+ "countries_json_n": 155,
+ "gbd_locations_with_eval": 153,
+ "named_not_in_gbd_list": [
+  "ASM",
+  "BLZ",
+  "BRB",
+  "BRN",
+  "BTN",
+  "COM",
+  "CPV",
+  "CUB",
+  "FJI",
+  "FSM",
+  "GRL",
+  "GUF",
+  "GUY",
+  "ISL",
+  "ISR",
+  "KAZ",
+  "KIR",
+  "LCA",
+  "LUX",
+  "MCO",
+  "MLT",
+  "MNE",
+  "PRI",
+  "PSE",
+  "SLB",
+  "STP",
+  "SYC",
+  "TON",
+  "TUV",
+  "VCT",
+  "VIR",
+  "VUT",
+  "WSM",
+  "XKX"
+ ],
+ "over_1m_countries": 155,
+ "over_1m_without_eval": [
+  "Eritrea",
+  "Mauritius"
+ ],
+ "top10": [
+  [
+   "United States of America",
+   8953
+  ],
+  [
+   "United Kingdom",
+   4497
+  ],
+  [
+   "China",
+   3429
+  ],
+  [
+   "Canada",
+   1443
+  ],
+  [
+   "Australia",
+   1208
+  ],
+  [
+   "Netherlands",
+   1162
+  ],
+  [
+   "Germany",
+   986
+  ],
+  [
+   "Spain",
+   962
+  ],
+  [
+   "Italy",
+   850
+  ],
+  [
+   "Japan",
+   836
+  ]
+ ],
+ "top3_pct": 49.8,
+ "top5_pct": 57.4,
+ "top10_pct": 70.2,
+ "all_top3_pct": 49.9,
+ "eval_gbd_status": {
+  "disease": 39606,
+  "no_specific_disease": 3382,
+  "risk_factor_only": 2065,
+  "disease_unattributable": 1132,
+  "none_coded": 72,
+  "not_coded": 4
+ },
+ "eval_gbd_disease": 39606,
+ "eval_gbd_disease_pct": 85.6,
+ "eval_l2_top": {
+  "Neoplasms": 8458,
+  "Cardiovascular diseases": 4285,
+  "Respiratory infections and tuberculosis": 2800,
+  "Diabetes and kidney diseases": 2751,
+  "Digestive diseases": 2719,
+  "Other non-communicable diseases": 2674
+ },
+ "eval_l2_pct_of_coded": {
+  "Neoplasms": 21.0,
+  "Cardiovascular diseases": 11.0,
+  "Respiratory infections and tuberculosis": 7.0
+ },
+ "fig3a_top": [
+  [
+   "Neoplasms",
+   6167,
+   22.5
+  ],
+  [
+   "Cardiovascular diseases",
+   2958,
+   10.8
+  ],
+  [
+   "Diabetes and kidney diseases",
+   2151,
+   7.8
+  ],
+  [
+   "Respiratory infections and tuberculosis",
+   2123,
+   7.7
+  ]
+ ],
+ "fig3a_base": 27465,
+ "fig3d_pharma_n": 10271,
+ "pharma_pct_by_income_eval": {
+  "Low income": 15.205,
+  "Lower middle income": 26.519,
+  "Upper middle income": 42.855,
+  "High income": 30.154
+ },
+ "pharma_china_eval": 1518,
+ "pharma_china_share_of_umic_pharma": 58.3,
+ "oa_lo": 81.2,
+ "oa_hi": 68.6,
+ "oa_known": 48774,
+ "oa_free": 32218,
+ "oa_free_pct": 66.1,
+ "synth_vaccines": {
+  "publications": 2610,
+  "countries": 155
+ },
+ "synth_tb": {
+  "publications": 786,
+  "countries": 87
+ },
+ "synth_malaria": {
+  "publications": 337,
+  "countries": 59
+ },
+ "synth_tb_single_l3": {
+  "publications": 713,
+  "countries": 84
+ },
+ "synth_malaria_single_l3": {
+  "publications": 285,
+  "countries": 56
+ },
+ "synth_hpv_mention": {
+  "publications": 715,
+  "countries": 91
+ },
+ "fig4": {
+  "weighted_mean": 0.20205906892414477,
+  "weight_n": 29638,
+  "kld_2010": 0.22291223612057628,
+  "kld_2023": 0.22552847336660461,
+  "kld_min": 0.1636960919992588,
+  "kld_min_year": 2015,
+  "weighted_vs_2010_pct": -9.354877757877656,
+  "chg_2010_2023": {
+   "observed": 1.1736624653539307,
+   "research_fixed": -26.292637769729954,
+   "dalys_fixed": 34.35804399565179
+  },
+  "chg_2010_2023_bias_adj": 4.337801459398927,
+  "links_2010": 1302,
+  "links_2023": 2884
+ }
+}

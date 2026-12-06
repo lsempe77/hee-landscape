@@ -1,0 +1,184 @@
+{
+  "included_studies": 56349,
+  "excluded_standalone_reviews": 10088,
+  "economic_evaluations": 46261,
+  "scope_named": 34049,
+  "specific_country_named": 33348,
+  "specific_country_pct": 72.08663885346188,
+  "country_pairs": 36063,
+  "countries_represented": 187,
+  "country_universe": 204,
+  "top10_counts": {
+    "USA": 8953,
+    "GBR": 4497,
+    "CHN": 3429,
+    "CAN": 1443,
+    "AUS": 1208,
+    "NLD": 1162,
+    "DEU": 986,
+    "ESP": 962,
+    "ITA": 850,
+    "JPN": 836
+  },
+  "concentration": {
+    "3": {
+      "countries": [
+        "USA",
+        "GBR",
+        "CHN"
+      ],
+      "n": 16622,
+      "denominator": 33348,
+      "pct": 49.844068609811686
+    },
+    "5": {
+      "countries": [
+        "USA",
+        "GBR",
+        "CHN",
+        "CAN",
+        "AUS"
+      ],
+      "n": 19140,
+      "denominator": 33348,
+      "pct": 57.39474631162289
+    },
+    "10": {
+      "countries": [
+        "USA",
+        "GBR",
+        "CHN",
+        "CAN",
+        "AUS",
+        "NLD",
+        "DEU",
+        "ESP",
+        "ITA",
+        "JPN"
+      ],
+      "n": 23398,
+      "denominator": 33348,
+      "pct": 70.16312822358162
+    }
+  },
+  "old_groups_concentration": {
+    "3": {
+      "n": 16622,
+      "pct": 49.844068609811686
+    },
+    "5": {
+      "n": 19140,
+      "pct": 57.39474631162289
+    },
+    "10": {
+      "n": 23398,
+      "pct": 70.16312822358162
+    }
+  },
+  "unrepresented": [
+    {
+      "iso3": "ATG",
+      "location_name": "Antigua and Barbuda"
+    },
+    {
+      "iso3": "BHS",
+      "location_name": "Bahamas"
+    },
+    {
+      "iso3": "KNA",
+      "location_name": "Saint Kitts and Nevis"
+    },
+    {
+      "iso3": "COK",
+      "location_name": "Cook Islands"
+    },
+    {
+      "iso3": "MDV",
+      "location_name": "Maldives"
+    },
+    {
+      "iso3": "BMU",
+      "location_name": "Bermuda"
+    },
+    {
+      "iso3": "SUR",
+      "location_name": "Suriname"
+    },
+    {
+      "iso3": "SMR",
+      "location_name": "San Marino"
+    },
+    {
+      "iso3": "DMA",
+      "location_name": "Dominica"
+    },
+    {
+      "iso3": "TKL",
+      "location_name": "Tokelau"
+    },
+    {
+      "iso3": "ERI",
+      "location_name": "Eritrea"
+    },
+    {
+      "iso3": "AND",
+      "location_name": "Andorra"
+    },
+    {
+      "iso3": "GUM",
+      "location_name": "Guam"
+    },
+    {
+      "iso3": "GRD",
+      "location_name": "Grenada"
+    },
+    {
+      "iso3": "NRU",
+      "location_name": "Nauru"
+    },
+    {
+      "iso3": "NIU",
+      "location_name": "Niue"
+    },
+    {
+      "iso3": "MUS",
+      "location_name": "Mauritius"
+    },
+    {
+      "iso3": "MNP",
+      "location_name": "Northern Mariana Islands"
+    },
+    {
+      "iso3": "PLW",
+      "location_name": "Palau"
+    },
+    {
+      "iso3": "MHL",
+      "location_name": "Marshall Islands"
+    }
+  ],
+  "unrepresented_over_1m": [
+    {
+      "iso3": "ERI",
+      "country": "Eritrea",
+      "population": 3607003
+    },
+    {
+      "iso3": "MUS",
+      "country": "Mauritius",
+      "population": 1243741
+    }
+  ],
+  "represented_outside_universe": [
+    "GUF",
+    "HKG",
+    "XKX"
+  ],
+  "countries_represented_within_gbd": 184,
+  "definitions": {
+    "specific_country_percentage": "unique evaluations naming at least one specific country / all 46,261 evaluations",
+    "country_concentration": "unique evaluations naming any country in group / 33,348 evaluations naming a specific country; each evaluation counted once within the group",
+    "broad_geographic_scope": "includes region/global settings; 34,049 / 46,261 = 73.6%",
+    "coverage_caution": "187 mapped locations include French Guiana, Hong Kong and Kosovo, outside the supplied GBD 204-location list. Within that list, coverage is 184/204."
+  }
+}

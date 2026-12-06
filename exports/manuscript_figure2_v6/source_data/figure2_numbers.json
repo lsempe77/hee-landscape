@@ -1,0 +1,77 @@
+{
+ "n_records": 46261,
+ "a": {
+  "n_2010_2025": 43520,
+  "n_2026": 2741,
+  "base_2010_12": 1679.6666666666667,
+  "share_2020_25_of_shown": 47.50919117647059,
+  "share_2020_on_of_all": 50.61931216359352,
+  "n_2025": 3866
+ },
+ "b": {
+  "pairs": 36063,
+  "countries": 187,
+  "records_naming_country": 33348,
+  "high_income_share": 72.2790671879766,
+  "dropped_no_map_position": []
+ },
+ "c": {
+  "n": 43520,
+  "cu_2010": 37.4,
+  "cu_2025": 45.73
+ },
+ "d": {
+  "High income|2010": {
+   "n": 845,
+   "denom": 1548,
+   "share": 54.59
+  },
+  "Upper middle income|2010": {
+   "n": 67,
+   "denom": 1548,
+   "share": 4.33
+  },
+  "Lower middle income|2010": {
+   "n": 85,
+   "denom": 1548,
+   "share": 5.49
+  },
+  "Low income|2010": {
+   "n": 43,
+   "denom": 1548,
+   "share": 2.78
+  },
+  "Any low- or middle-income|2010": {
+   "n": 190,
+   "denom": 1548,
+   "share": 12.27
+  },
+  "High income|2025": {
+   "n": 1946,
+   "denom": 3866,
+   "share": 50.34
+  },
+  "Upper middle income|2025": {
+   "n": 794,
+   "denom": 3866,
+   "share": 20.54
+  },
+  "Lower middle income|2025": {
+   "n": 237,
+   "denom": 3866,
+   "share": 6.13
+  },
+  "Low income|2025": {
+   "n": 61,
+   "denom": 3866,
+   "share": 1.58
+  },
+  "Any low- or middle-income|2025": {
+   "n": 1060,
+   "denom": 3866,
+   "share": 27.42
+  }
+ },
+ "population": "HEE v3b economic evaluations (standalone reviews excluded)",
+ "n_standalone_reviews_excluded": 10088
+}

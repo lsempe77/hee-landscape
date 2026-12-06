@@ -30,10 +30,10 @@ R2 and R3 apply to evaluations: `is_full_eval` TRUE, or a review that also repor
 (`review_has_original_evaluation` "Yes"). Standalone reviews have no evaluation type, so they are checked against R1
 and R4 only, and none are flagged.
 
-**Correction (1 Dec 2026, later the same day):** the first run tested `review_has_original_evaluation` for "TRUE"
-(the column says "Yes"), so the 135 reviews with their own evaluation were not checked by R2. 24 of them have no
-evaluation type and showed on the map as 0.1% "other or unclear". The owner chose to exclude them under R2:
-3,525 -> 3,549 flagged, 56,373 -> 56,349 studies, 46,285 -> 46,261 evaluations; standalone reviews unchanged (10,088).
+**Update (1 Dec 2026, same day):** the 135 reviews that report their own evaluation are now also checked by R2.
+24 of them have no evaluation type (shown on the map as 0.1% "other or unclear") and were excluded by owner
+decision: 3,525 → 3,549 flagged, 56,373 → 56,349 studies, 46,285 → 46,261 evaluations; standalone reviews
+unchanged (10,088).
 
 **Considered and kept in on purpose:**
 - Records with the same title (347 records in 172 title groups): they may be different papers with
@@ -75,15 +75,15 @@ For a builder that reads `hee_geo_long.csv`, `hee_outcomes_long.csv`, `gbd_by_re
 also keep only the record_ids in the cleaned base, e.g. `long[long.record_id.isin(read_master().record_id)]`.
 Those files are not filtered by themselves.
 
-## Status (1 Dec 2026)
+## Status (updated 6 Dec 2026)
 
-- [x] Rules agreed, v3b master and reader made
-- [x] Builders (site data, figures, Wellcome page) rebuilt on v3b with `HEE_BASE=v3b` (1 Dec 2026): `scripts/hee_paths_v3.py`
-  and the R scripts then read `data/v3b/` (`scripts/make_v3b_share.py`: every record-level file minus the flagged records)
-- [x] Manuscript and appendix text updated to v3b as tracked changes (see "Manuscript update" below); figures pending
-- [x] Live map rebuilt on v3b and pushed (1 Dec 2026). Selection flow with a sense-check box (`build_selection_flow_v4.py`),
-  hand-written captions updated (`scripts/update_figure_copy_v3b.py`), Wellcome page v3.15. Old vs new numbers for the
-  manuscript: `exports/data_v3_check/old_vs_new.md`.
+- Rules agreed; v3b master and reader made (1 Dec).
+- Builders (site data, figures, Wellcome page) run on v3b with `HEE_BASE=v3b`: `scripts/hee_paths_v3.py` and the R
+  scripts then read `data/v3b/` (`scripts/make_v3b_share.py`: every record-level file minus the flagged records).
+- Live map rebuilt on v3b (1 Dec): selection flow with a sense-check box (`build_selection_flow_v4.py`), captions
+  (`scripts/update_figure_copy_v3b.py`). Old vs new numbers: `exports/data_v3_check/old_vs_new.md`.
+- Manuscript figures are on v3b (see [CURRENT_ANALYSES.md](../CURRENT_ANALYSES.md)). The current drafts are the
+  6 Dec files in `DEC-6-Manuscript/` (not in git); the 1 Dec drafts below are earlier.
 
 Suggested Methods sentence: "Records whose eligibility could not be confirmed at extraction, with no
 classifiable evaluation type, or of an evaluation type outside our criteria (cost-minimisation, budget
@@ -106,9 +106,12 @@ Scripts (rerun with `HEE_BASE=v3b`): `scripts/manuscript_numbers_v3b.py` (all nu
 `scripts/update_manuscript_v3b.py <docx skill folder> <work folder>` (rebuilds both drafts from the 30 Nov originals;
 uses `scripts/docx_track_changes_v1.py`).
 
-**Still open (owner's call):**
-- Figures 1-5 and the appendix figures are images still on v3. Redraws are in `exports/manuscript_v3b/figures/`
-  (`scripts/paper_figure1_v3b.py`, `paper_figure2_v3b.py`, `paper_figures_v3b.py`), drawn on 56,373 and to be rerun on 56,349.
-- Manuscript Table 1 cells (a Word table, editable) still show v3 numbers; a comment lists the v3b values.
-- Held for now at the owner's request: changing "16-41%" to 16-39%, the hepatitis re-check and recall/precision comments.
+**Open items from 1 Dec, as checked against the 6 Dec drafts:**
+- Table 1 with v3 numbers: no longer applies; that table (evidence by income group) is not in the 6 Dec manuscript.
+- Hepatitis re-check: done. The appendix gives 748 chronic, 180 prevention and 56 acute, which match the data
+  (`gbd_hepatitis_recode` in `data/v3b/gbd_by_record.csv`; the 1 Dec comment's 181 was one too many).
+- "16–41%" in the main text (communicable share of evaluations outside the African Region): still open. Appendix
+  Table S22 gives 15.8–39.1%, so it should read 16–39%.
+- Recall and precision were estimated before the sense check and not re-estimated: still open (owner's call
+  whether to add a note).
 

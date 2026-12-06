@@ -1,0 +1,210 @@
+{
+  "direction_max_abs_gap": {
+    "KL(D||R) ln": 0.005763293060477626,
+    "KL(R||D) ln": 0.05922981047840076,
+    "KL(D||R) log2": 0.19575370322500346,
+    "KL(R||D) log2": 0.11933355794745287
+  },
+  "best_direction": "KL(D||R) ln",
+  "mean_of_draws_minus_point_estimate": [
+    0.004365734857743719,
+    0.005763293060477626
+  ],
+  "ci_symmetric_max_asymmetry": 2.9999999984209325e-08,
+  "ci_relative_halfwidth_range": [
+    0.09688471374991107,
+    0.1522977302538671
+  ],
+  "scenario_max_abs_gap": {
+    "dalys_fixed": 0.004366071252150272,
+    "research_fixed": 0.005763292624729299
+  },
+  "contribution_max_abs_gap": 0.002521677198501132,
+  "multi_cause_share_of_papers": 0.25554081111242466,
+  "whole_counting_max_abs_gap": {
+    "1999": 8.808693302553294e-09,
+    "2010": 1.0772183534069057e-08,
+    "2019": 3.906253015495409e-09
+  },
+  "comparison_16_causes": [
+    {
+      "year": 2010,
+      "theirs_mean_of_draws": 0.318,
+      "theirs_lo": 0.2778,
+      "theirs_hi": 0.3581,
+      "theirs_point": 0.313,
+      "ours_16": 0.208
+    },
+    {
+      "year": 2011,
+      "theirs_mean_of_draws": 0.3076,
+      "theirs_lo": 0.2697,
+      "theirs_hi": 0.3455,
+      "theirs_point": 0.3029,
+      "ours_16": 0.2363
+    },
+    {
+      "year": 2012,
+      "theirs_mean_of_draws": 0.2923,
+      "theirs_lo": 0.2527,
+      "theirs_hi": 0.332,
+      "theirs_point": 0.2872,
+      "ours_16": 0.2069
+    },
+    {
+      "year": 2013,
+      "theirs_mean_of_draws": 0.2897,
+      "theirs_lo": 0.2511,
+      "theirs_hi": 0.3283,
+      "theirs_point": 0.2845,
+      "ours_16": 0.182
+    },
+    {
+      "year": 2014,
+      "theirs_mean_of_draws": 0.2863,
+      "theirs_lo": 0.2492,
+      "theirs_hi": 0.3233,
+      "theirs_point": 0.2811,
+      "ours_16": 0.1922
+    },
+    {
+      "year": 2015,
+      "theirs_mean_of_draws": 0.2742,
+      "theirs_lo": 0.2364,
+      "theirs_hi": 0.312,
+      "theirs_point": 0.2688,
+      "ours_16": 0.1599
+    },
+    {
+      "year": 2016,
+      "theirs_mean_of_draws": 0.2593,
+      "theirs_lo": 0.2223,
+      "theirs_hi": 0.2964,
+      "theirs_point": 0.2538,
+      "ours_16": 0.2057
+    },
+    {
+      "year": 2017,
+      "theirs_mean_of_draws": 0.2498,
+      "theirs_lo": 0.2125,
+      "theirs_hi": 0.2871,
+      "theirs_point": 0.2441,
+      "ours_16": 0.171
+    },
+    {
+      "year": 2018,
+      "theirs_mean_of_draws": 0.2419,
+      "theirs_lo": 0.2053,
+      "theirs_hi": 0.2784,
+      "theirs_point": 0.2363,
+      "ours_16": 0.1624
+    },
+    {
+      "year": 2019,
+      "theirs_mean_of_draws": 0.2366,
+      "theirs_lo": 0.2006,
+      "theirs_hi": 0.2727,
+      "theirs_point": 0.2309,
+      "ours_16": 0.1493
+    },
+    {
+      "year": 2020,
+      "theirs_mean_of_draws": 0.1851,
+      "theirs_lo": 0.1506,
+      "theirs_hi": 0.2196,
+      "theirs_point": 0.1791,
+      "ours_16": 0.1627
+    },
+    {
+      "year": 2021,
+      "theirs_mean_of_draws": 0.1823,
+      "theirs_lo": 0.1497,
+      "theirs_hi": 0.2149,
+      "theirs_point": 0.1766,
+      "ours_16": 0.1723
+    }
+  ],
+  "ours_22_contributions_pp": {
+    "2010-2023": {
+      "total_pct": 1.1736624653536865,
+      "by_cause": {
+        "Respiratory infections and tuberculosis": -20.02,
+        "Maternal and neonatal disorders": -19.15,
+        "Enteric infections": -13.84,
+        "Neoplasms": -11.24,
+        "Unintentional injuries": -6.19,
+        "Nutritional deficiencies": -5.92,
+        "Digestive diseases": -1.91,
+        "Neurological disorders": -0.74,
+        "Other non-communicable diseases": -0.15,
+        "Neglected tropical diseases and malaria": 0.75,
+        "Musculoskeletal disorders": 0.83,
+        "Skin and subcutaneous diseases": 1.49,
+        "Other infectious diseases": 1.63,
+        "Sense organ diseases": 2.07,
+        "Substance use disorders": 3.65,
+        "HIV/AIDS and sexually transmitted infections": 4.63,
+        "Self-harm and interpersonal violence": 5.66,
+        "Transport injuries": 5.85,
+        "Diabetes and kidney diseases": 7.73,
+        "Chronic respiratory diseases": 8.82,
+        "Cardiovascular diseases": 17.82,
+        "Mental disorders": 19.4
+      }
+    },
+    "2022-2023": {
+      "total_pct": 17.217435853476836,
+      "by_cause": {
+        "Respiratory infections and tuberculosis": -8.66,
+        "Musculoskeletal disorders": -7.85,
+        "Neurological disorders": -3.49,
+        "Enteric infections": -2.24,
+        "HIV/AIDS and sexually transmitted infections": -1.3,
+        "Skin and subcutaneous diseases": -0.64,
+        "Neoplasms": -0.32,
+        "Cardiovascular diseases": -0.29,
+        "Digestive diseases": 0.06,
+        "Neglected tropical diseases and malaria": 0.11,
+        "Sense organ diseases": 0.71,
+        "Other infectious diseases": 1.01,
+        "Substance use disorders": 1.22,
+        "Nutritional deficiencies": 1.37,
+        "Maternal and neonatal disorders": 1.45,
+        "Other non-communicable diseases": 2.36,
+        "Diabetes and kidney diseases": 2.48,
+        "Chronic respiratory diseases": 3.11,
+        "Transport injuries": 5.54,
+        "Unintentional injuries": 5.55,
+        "Self-harm and interpersonal violence": 6.31,
+        "Mental disorders": 10.73
+      }
+    },
+    "2010-2022": {
+      "total_pct": -13.68719019598591,
+      "by_cause": {
+        "Maternal and neonatal disorders": -20.4,
+        "Respiratory infections and tuberculosis": -12.54,
+        "Enteric infections": -11.9,
+        "Unintentional injuries": -10.99,
+        "Neoplasms": -10.96,
+        "Nutritional deficiencies": -7.1,
+        "Other non-communicable diseases": -2.19,
+        "Digestive diseases": -1.96,
+        "Self-harm and interpersonal violence": 0.21,
+        "Neglected tropical diseases and malaria": 0.66,
+        "Other infectious diseases": 0.75,
+        "Transport injuries": 1.07,
+        "Sense organ diseases": 1.46,
+        "Skin and subcutaneous diseases": 2.03,
+        "Neurological disorders": 2.27,
+        "Substance use disorders": 2.59,
+        "Diabetes and kidney diseases": 5.59,
+        "HIV/AIDS and sexually transmitted infections": 5.75,
+        "Chronic respiratory diseases": 6.14,
+        "Musculoskeletal disorders": 7.61,
+        "Mental disorders": 10.14,
+        "Cardiovascular diseases": 18.07
+      }
+    }
+  }
+}

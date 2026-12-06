@@ -1,0 +1,143 @@
+{
+  "base": "HEE v3b",
+  "included": 56349,
+  "evaluations": 46261,
+  "standalone_reviews": 10088,
+  "all_stage_arithmetic": "passed",
+  "text_within_boxes": "passed",
+  "boxes": [
+    {
+      "id": "identified",
+      "title": "Records identified",
+      "n": 1625938,
+      "detail": []
+    },
+    {
+      "id": "unique",
+      "title": "Unique records after de-duplication",
+      "n": 1174702,
+      "detail": []
+    },
+    {
+      "id": "available",
+      "title": "Records available for both maps",
+      "n": 1154050,
+      "detail": [
+        "Health economic evaluations and health financing"
+      ]
+    },
+    {
+      "id": "screened",
+      "title": "Records screened by LLM",
+      "n": 417894,
+      "detail": [
+        "Included in the first screening: 41,610",
+        "Other highest-ranked records: 353,025",
+        "Recovered abstracts: 23,259"
+      ]
+    },
+    {
+      "id": "kept",
+      "title": "Records retained after screening",
+      "n": 68577,
+      "detail": []
+    },
+    {
+      "id": "included",
+      "title": "Publications included in the map",
+      "n": 56349,
+      "detail": [
+        "46,261 economic evaluations",
+        "10,088 standalone reviews"
+      ]
+    },
+    {
+      "id": "duplicates",
+      "title": "Duplicate records removed",
+      "n": 451236,
+      "detail": [
+        "EPPI-Reviewer check: 446,036",
+        "Further de-duplication: 5,200"
+      ]
+    },
+    {
+      "id": "before2010",
+      "title": "Records published before 2010",
+      "n": 20652,
+      "detail": []
+    },
+    {
+      "id": "not_read",
+      "title": "Records not screened by LLM",
+      "n": 736156,
+      "detail": [
+        "Below the reading depth: 664,443",
+        "No usable abstract: 67,603",
+        "Duplicate title and year: 3,967",
+        "No usable year: 143"
+      ]
+    },
+    {
+      "id": "screen_exclusions",
+      "title": "Excluded at screening",
+      "n": 349317,
+      "detail": [
+        "Not on topic: 230,506",
+        "Partial evaluation: 56,242",
+        "No empirical data: 31,472",
+        "Review without economic evidence: 22,395",
+        "Non-clinical consequences: 8,702"
+      ]
+    },
+    {
+      "id": "eligibility_exclusions",
+      "title": "Excluded following additional eligibility and scope checks",
+      "n": 15254,
+      "detail": [
+        "No comparison of alternatives: 5,297",
+        "Costs not evaluated: 2,707",
+        "No research study reported: 2,170",
+        "Review without economic evidence: 933",
+        "Non-clinical consequences: 250",
+        "Eligibility not confirmed: 2,245",
+        "No usable evaluation type: 69",
+        "Excluded evaluation types: 1,583"
+      ]
+    },
+    {
+      "id": "publication_duplicates",
+      "title": "Duplicate publications removed",
+      "n": 677,
+      "detail": []
+    },
+    {
+      "id": "recovered",
+      "title": "Additional records recovered",
+      "n": 3703,
+      "detail": [
+        "After re-reading 64,944 exclusions"
+      ]
+    }
+  ],
+  "combined_eligibility_exclusions": 15254,
+  "combined_exclusion_reasons": {
+    "No comparison of alternatives": 5297,
+    "Costs not evaluated": 2707,
+    "No research study reported": 2170,
+    "Review without economic evidence": 933,
+    "Non-clinical consequences": 250,
+    "Eligibility not confirmed": 2245,
+    "No usable evaluation type": 69,
+    "Excluded evaluation types": 1583
+  },
+  "underlying_checks_for_provenance_only": {
+    "extraction": 11705,
+    "followup_eligibility_checks": 3549
+  },
+  "label_change": {
+    "original": "Not a study",
+    "display": "No research study reported",
+    "n": 2170
+  },
+  "source": "Established screening counts from build_selection_flow_v4.py; included population checked with hee_paths_v3b.read_master()."
+}

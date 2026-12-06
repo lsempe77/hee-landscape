@@ -13,10 +13,10 @@ Open [CURRENT_ANALYSES.md](CURRENT_ANALYSES.md) for the current figures, source 
 For colleagues reviewing or extending the Kullback-Leibler divergence (KLD) analysis in Figure 4:
 
 - **Reference paper:** Schmallenbach et al. (2025), *Global distribution of research efforts, disease burden, and impact of US public funding withdrawal*, Nature Medicine. [Article and supplementary materials](https://www.nature.com/articles/s41591-025-03923-0).
-- **Reference-paper data and computer code:** the article's Data availability and Code availability statements both link to the authors' [Figshare deposit](https://doi.org/10.6084/m9.figshare.29401205). Use the article's Supplementary information section for its supplementary files.
-- **Our HEE implementation:** start with [current Figure 4 decisions](methods/figure4_current_decisions.md) and the [verification account](methods/analysis_verification.md). Rebuild and validate with `python scripts/run_figure4_validation_v2.py` from the repository root, with the private inputs available.
+- **Reference-paper data and code:** the authors' [Figshare deposit](https://doi.org/10.6084/m9.figshare.29401205), linked from the article's Data and Code availability statements. Their do-file plots their results but contains no KLD calculation; we recovered their method from their data and it matches ours ([method check](methods/figure4_schmallenbach_method_check_v1.md)).
+- **Our analysis:** start with [Figure 4 decisions and reasons](methods/figure4_current_decisions.md) and [what has been checked](methods/analysis_verification.md). Rebuild with `python scripts/run_figure4_validation_v2.py` from the repository root, with the private inputs.
 
-The paper and its code are methodological reference resources; the current HEE analysis uses its own study population and documented choices (22 causes for the main analysis, 16 for the supplementary comparison, economic evaluations only). Consult the current decisions before adapting the reference code.
+Our analysis uses its own population and choices: economic evaluations only, 22 causes in the main text and the paper's 16 in the appendix.
 
 ## Before you push
 
@@ -42,7 +42,7 @@ Overview cards' links) by editing an old copy of `docs/app.js`. To guard against
 ## Read first: Wellcome priority themes page (standalone export)
 
 **Final design: v3.9 (agreed by the owner on 30 Nov 2026). Design, wording and scope are final.**
-**Current page: v3.17** (2 Dec 2026), the v3.9 design with the owner-requested Wellcome Trust naming, rebuilt on the HEE v3b data (56,349 publications; see
+**Current page: v3.17** (4 Dec 2026), the v3.9 design with the owner-requested Wellcome Trust naming, rebuilt on the HEE v3b data (56,349 publications; see
 [methods/sense_check_v3b.md](methods/sense_check_v3b.md); v3.13 on v3 data, 59,898, is archived) with
 `scripts/build_wellcome_analysis_gbd_v18.py` (v16 with the requested naming update; data from
 `build_wellcome_analysis_gbd_v6_v3data.py` and the funder rule in `scripts/funder_rule_v3.py`).
@@ -69,12 +69,13 @@ python scripts/export_wellcome_standalone_v3.py --build exports/wellcome_themes_
 ```
 
 The export refuses to overwrite an existing file. Only change the page if the owner asks: copy the **v18** builder
-(not v15) to `_v18.py`, change the copy, export to a new file name, archive the previous page, and replace
-`docs/figures/wellcome_priority_themes.html` with the new export (then bump `BUILD`). Each earlier page has its own builder (v3.1 → v7, v3.2 → v8, v3.3 → v9, v3.4 → v10, v3.5 → v11, v3.6 → v12, v3.8 → v13 (v3.7 was an intermediate draft), v3.9 → v14 (final design, v2.1 data), v3.10 → v15 (superseded), v3.11–v3.13 → v16 (v3 data);
-v7 was edited after building v3, so v3 itself cannot be rebuilt exactly).
+to `_v19.py`, change the copy, export to a new file name, archive the previous page, and replace
+`docs/figures/wellcome_priority_themes.html` with the new export (then bump `BUILD`). Earlier pages and their
+builders are listed in the report.
 
 Naming rule (owner, 2 Dec 2026): use **Wellcome Trust**, or **WT** in compact labels after defining it.
-Burroughs Wellcome Fund remains a separate funder. v3.15 is archived; v3.16 changes naming only.
+Burroughs Wellcome Fund remains a separate funder. v3.16 added the naming; v3.17 (4 Dec) removed dataset and
+script versions from reader-facing source text. Both earlier pages are archived; counts and scope are unchanged.
 
 **Decisions already made. Do not undo them without agreement:**
 
@@ -139,44 +140,36 @@ Burroughs Wellcome Fund remains a separate funder. v3.15 is archived; v3.16 chan
 
 ## Latest updates
 
+Newest first; add a line here when you push something colleagues should know about.
+
+- **6 Dec 2026: Figure 4 appendix version and documentation.** The 16-cause appendix figure (Figure S2) also shows
+  Schmallenbach et al.'s published KLD for all life science and medical literature (`plot_figure4_v8.py`,
+  checked by `verify_figure4_render_v3.py`). Their method was recovered from their replication data and matches
+  ours; key facts were checked by hand by the owner. Tracked-change manuscript and appendix drafts are with the
+  owner (not in git). The Figure 4 notes in `methods/` now give the reason for each decision. See
+  [figure4_current_decisions.md](methods/figure4_current_decisions.md).
 - **4 Dec 2026: reader wording review.** Clarified income groups, research-focus and threshold-reporting descriptions; removed obsolete manuscript figure references, repeated definitions and design history. The wording pass is reproducible with `HEE_BASE=v3b python scripts/clean_map_wording_v1.py --render`.
-
-
 - **4 Dec 2026: simplified reader-facing labels.** Removed internal dataset and script versions from map captions, the selection-flow footer and the Wellcome Trust page. Counts, methods and internal provenance are retained.
-
-
 - **4 Dec 2026: corrected the research topic map image to v3b.** Installed the existing v3b rebuild: 56,349 studies and 34,706 single-country studies with known publication-year income. The image now agrees with its webpage caption.
-
 - **4 Dec 2026: Manuscript figures.** The four main manuscript figures (Figure 1 selection flow, Figure 2 v7, Figure 3 v5, Figure 4 22 causes with its weighted view) are the first Thematic analysis section, with a full-width card at the bottom of the Overview figure cards. Images are webp copies in `docs/figures/manuscript_fig*.webp`; copy in `PAPER_FIGURES_SECTION` in `docs/app.js`. Replace them only with new exports of the manuscript figures.
-
 - **3 Dec 2026: repository organisation.** Superseded figure packages, scripts and methods are consolidated under `Archive/`. Current manuscript outputs remain in their existing latest folders. Figure 2 source tables and its map boundary asset now live in `exports/manuscript_figure2_v5/source_data/`. See `CURRENT_ANALYSES.md` and the organisation/verification records in `methods/`.
-
-
 - **3 Dec 2026: all current KLD figures use economic evaluations only**, excluding standalone reviews.
   Figure 4 keeps 22 causes main and 16 supplementary, with annual 2010–2023 curves and companion views
   showing publication-weighted mean annual KLD. The map displays these current analyses instead of the
   archived October replication. Rebuild with `python scripts/run_figure4_validation_v2.py`.
-
-
-- **2 Dec 2026: Figure 4 consolidated and validated.** Current KLD-axis figures: 22 causes main, 16 appendix.
-  Use [the handoff](methods/figure4_current_decisions.md) and `python scripts/run_figure4_validation_v2.py`.
-  Earlier Figure 4 scripts/specs/presentations are archived and labelled OLD.
-
-- **2 Dec 2026: Figure 4 main/appendix decision.** The team chose 22 causes as main and 16 as appendix.
-  Current instructions and figure locations: [Figure 4 handoff](methods/figure4_current_decisions.md).
-
+- **2 Dec 2026: Figure 4 consolidated and validated.** The team chose 22 causes for the main figure and 16 for the
+  appendix. Earlier Figure 4 scripts and specs are archived. See
+  [figure4_current_decisions.md](methods/figure4_current_decisions.md).
 - **2 Dec 2026: Wellcome Trust naming.** Priority-themes page v3.16 (builder v17) uses Wellcome Trust throughout,
   with WT in compact count labels. Counts and scope are unchanged; the embedded page and thumbnail match.
-
-Newest first; add a line here when you push something colleagues should know about.
-
-- **1 Dec 2026: sense-check fix, 56,349 studies.** The sense check missed 24 reviews that also report their own
-  evaluation but have no evaluation type (they showed as 0.1% "other or unclear"); they are now excluded under R2
+- **1 Dec 2026: sense-check update, 56,349 studies.** 24 reviews that also report their own evaluation but have no
+  evaluation type (shown as 0.1% "other or unclear") are now also excluded under R2, by owner decision
   (3,549 flagged; 46,261 evaluations; 10,088 standalone reviews). Site rebuilt; the evaluation-type card no longer
   has an "Other or unclear" row, the Explorer no longer offers types with no studies (cost-minimisation, budget
   impact, cost of illness), the evaluation-type stream figure drops its empty band (`build_eval_type_figures_v3.py`),
   Wellcome page v3.15. Details: methods/sense_check_v3b.md.
-- **1 Dec 2026: funder types are back.** Dropped from the v3 map by mistake; restored at the SME's request. The
+- **1 Dec 2026: funder types are back.** Removed in the v3 rebuild to match an older draft; restored at the SME's
+  request and confirmed with Lucas. The
   Overview funder card shows funder types again (government and multilateral 60.6%, academic and non-profit 32.1%,
   private companies 20.3%, unclassified 8.8% of 14,570 studies with a funder; shares overlap), and Research funding
   has a new figure, funder types by income group (`fig_funder_types_v1.svg`, `FUNDER_TYPES_FIGURE` in app.js).
@@ -280,22 +273,22 @@ Newest first; add a line here when you push something colleagues should know abo
   [scripts/README.md](scripts/README.md); superseded scripts are in `Archive/scripts/`, older exports
   in `archive/exports/`.
 
-**Current data: HEE dataset v3, 59,898 included publications** (2010–2026; `hee_analysis_master.csv`,
-eligible and not duplicate): 49,810 economic evaluations and 10,088 reviews with no evaluation of their own
-(4,680 systematic and 5,543 non-systematic reviews in all, 135 of them also reporting an evaluation). Diseases
-are coded to GBD 2023 causes (`docs/data/disease_gbd.json`). The manuscript uses the same 59,898. The earlier
-v2.1 data (41,610) is kept in `data/raw/` so the old site can still be rebuilt.
+**Current data: HEE dataset v3b, 56,349 included publications** (2010–2026): 46,261 economic evaluations
+(including 111 reviews that also report their own evaluation) and 10,088 standalone reviews. It is the v3 base
+(59,898) minus 3,549 records flagged by the sense check, read with `read_master()` from `scripts/hee_paths_v3b.py`
+([methods/sense_check_v3b.md](methods/sense_check_v3b.md)). Diseases are coded to GBD 2023 causes. The manuscript
+and the map use the same 56,349. The earlier v2.1 data (41,610) is kept in `data/raw/` so the old site can still
+be rebuilt.
 
 | Folder | What it holds | Published? |
 |---|---|---|
 | `docs/` | the website: `index.html`, `app.js`, `styles.css`, `data/*.json`, `figures/` | yes |
 | `scripts/` | the scripts that build `docs/data`, `docs/figures` and the manuscript figures; index in [scripts/README.md](scripts/README.md) | no |
-| `manuscript figures Oct 19/` | figures for the interim manuscript | no |
-| `exports/` | dated exploratory outputs and review records (e.g. the Climate & Health decisions the Wellcome view cites) | no |
-| `output/` | figures written by the country concentration scripts | no |
-| `archive/` | superseded outputs and the earlier site builds `site_builds/v1`–`v3`; see [Archive/README.md](Archive/README.md) | no |
+| `exports/` | manuscript figure outputs (current ones listed in [CURRENT_ANALYSES.md](CURRENT_ANALYSES.md)), dated outputs and review records | no |
+| `methods/` | decisions, verification and method notes; index in [methods/README.md](methods/README.md) | no |
+| `Archive/` | superseded scripts, methods, outputs and the earlier site builds; see [Archive/README.md](Archive/README.md) | no |
 | `tests/` | tests for the denominator audit, review screening and Wellcome analysis | no |
-| `data/` | the HEE v3 share (master, geo, GBD, outcomes, affiliation, topic files) and World Bank / GBD / IHME lookups; `data/raw/` holds the v2.1 inputs; all git-ignored, ask the team for a copy | no |
+| `data/` | the HEE v3/v3b share (master, geo, GBD, outcomes, affiliation, topic files) and World Bank / GBD / IHME lookups; `data/raw/` holds the v2.1 inputs; all git-ignored, ask the team for a copy | no |
 
 After changing `docs/app.js` or any file in `docs/data/`, update `BUILD` at the top of `app.js` and
 the matching `?v=` in `docs/index.html`, so browsers fetch the new files instead of cached copies.
@@ -308,6 +301,3 @@ The sister map for health financing functions is
 [suvarnapande/hff-landscape](https://github.com/suvarnapande/hff-landscape)
 (<https://3ieimpact.pages.dev/hff/>). Studies in both maps (about 1,870) are counted in each map
 on its own; never add the two totals.
-
-
-Reader wording update (4 Dec 2026): current page v3.17, builder v18. Displayed source text omits dataset and script versions; analysis counts and scope are unchanged. Earlier v3.16 is archived. Future changes should copy v18 to a new version.

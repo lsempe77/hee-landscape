@@ -1,0 +1,89 @@
+{
+ "population": {
+  "2a": "all v3b studies",
+  "2b": "economic evaluations",
+  "2c": "economic evaluations",
+  "2d": "all v3b studies"
+ },
+ "n_studies": 56349,
+ "n_evaluations": 46261,
+ "a": {
+  "n_2010_2025": 52902,
+  "n_2026": 3447,
+  "base_2010_12": 2042.0,
+  "share_2020_25_of_shown": 47.61445692034328,
+  "share_2020_on_of_all": 50.81900299916591,
+  "n_2025": 4813
+ },
+ "b": {
+  "pairs": 36063,
+  "countries": 187,
+  "records_naming_country": 33348,
+  "high_income_share": 72.2790671879766,
+  "dropped_no_map_position": []
+ },
+ "c": {
+  "n": 43520,
+  "cu_2010": 37.4,
+  "cu_2025": 45.73
+ },
+ "d": {
+  "High income|2010": {
+   "n": 941,
+   "denom": 1870,
+   "share": 50.32
+  },
+  "Upper middle income|2010": {
+   "n": 71,
+   "denom": 1870,
+   "share": 3.8
+  },
+  "Lower middle income|2010": {
+   "n": 89,
+   "denom": 1870,
+   "share": 4.76
+  },
+  "Low income|2010": {
+   "n": 45,
+   "denom": 1870,
+   "share": 2.41
+  },
+  "Any low- or middle-income|2010": {
+   "n": 198,
+   "denom": 1870,
+   "share": 10.59
+  },
+  "High income|2025": {
+   "n": 2183,
+   "denom": 4813,
+   "share": 45.36
+  },
+  "Upper middle income|2025": {
+   "n": 847,
+   "denom": 4813,
+   "share": 17.6
+  },
+  "Lower middle income|2025": {
+   "n": 256,
+   "denom": 4813,
+   "share": 5.32
+  },
+  "Low income|2025": {
+   "n": 63,
+   "denom": 4813,
+   "share": 1.31
+  },
+  "Any low- or middle-income|2025": {
+   "n": 1125,
+   "denom": 4813,
+   "share": 23.37
+  }
+ },
+ "b_all_studies_v5": {
+  "pairs": 40121,
+  "countries": 189,
+  "records_naming_country": 36365,
+  "high_income_share": 73.34812193115825,
+  "dropped_no_map_position": []
+ }
+}

@@ -43,3 +43,11 @@ exports/data_v3_check/logs/
 
 # Reader-facing wording build; private record outputs stay local.
 exports/wellcome_themes_v18_build/
+
+# Third-party replication files (Schmallenbach et al. 2025) and unpublished manuscript drafts: never publish
+Schmallenbach et al/
+DEC-6-Manuscript/
+exports/manuscript_v3b/work/
+# Word documents (manuscripts, appendices, figure notes) stay out of the public repo
+*.docx
+*.doc
