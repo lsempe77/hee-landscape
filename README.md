@@ -8,6 +8,16 @@ Static site for the health economic evaluation (HEE) evidence map, published at
 
 Open [CURRENT_ANALYSES.md](CURRENT_ANALYSES.md) for the current figures, source code, population definitions and verification records. Superseded versions are consolidated in [Archive/](Archive/README.md). Required older code dependencies are listed in [the organisation report](methods/repository_organisation.md).
 
+## KLD analysis: reference paper and handover resources
+
+For colleagues reviewing or extending the Kullback-Leibler divergence (KLD) analysis in Figure 4:
+
+- **Reference paper:** Schmallenbach et al. (2025), *Global distribution of research efforts, disease burden, and impact of US public funding withdrawal*, Nature Medicine. [Article and supplementary materials](https://www.nature.com/articles/s41591-025-03923-0).
+- **Reference-paper data and computer code:** the article's Data availability and Code availability statements both link to the authors' [Figshare deposit](https://doi.org/10.6084/m9.figshare.29401205). Use the article's Supplementary information section for its supplementary files.
+- **Our HEE implementation:** start with [current Figure 4 decisions](methods/figure4_current_decisions.md) and the [verification account](methods/analysis_verification.md). Rebuild and validate with `python scripts/run_figure4_validation_v2.py` from the repository root, with the private inputs available.
+
+The paper and its code are methodological reference resources; the current HEE analysis uses its own study population and documented choices (22 causes for the main analysis, 16 for the supplementary comparison, economic evaluations only). Consult the current decisions before adapting the reference code.
+
 ## Before you push
 
 Several people push here, so it is easy to undo someone's recent design work (for example the
