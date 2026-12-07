@@ -75,8 +75,10 @@ REPLACEMENTS = (
     ("Dashed reference: 58.3 %,", "Dashed reference: 58.3%,"),
     (" — reporting patterns differ across income groups.  ", ". "),
     # LMIC = lower-middle income only; the whole low- and middle-income group is L&MIC (house convention, 2 Dec 2026).
-    ("LMIC share of studies", "L&MIC share of studies"),
-    ("Leans LMIC", "Leans L&MIC"),
+    # Plural: no single country is both low and middle income (owner, 7 Dec 2026).
+    ("LMIC share of studies", "L&MICs' share of studies"),
+    ("Leans LMIC", "Toward L&MICs"),
+    ("Leans high-income", "Toward high income"),
     ("low- and middle-income countries (LMICs)", "low- and middle-income countries (L&MICs)"),
     ("Lower-income countries' share of studies", "Low- and middle-income countries' share of studies"),
 )

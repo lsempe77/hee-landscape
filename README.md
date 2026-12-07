@@ -143,6 +143,9 @@ receipt and build dates from the Sources line. Earlier pages are archived; count
 
 Newest first; add a line here when you push something colleagues should know about.
 
+- **7 Dec 2026: L&MICs is plural.** No single country is both low and middle income, so chart labels use the plural:
+  "L&MICs' share of studies" (narrowing-gaps chart) and "Toward high income / Balanced / Toward L&MICs" (disease-focus
+  colour key). Rules in `scripts/clean_map_wording_v2.py`.
 - **7 Dec 2026: reader-facing text check.** Every visible text on the map was checked against the v3b data and
   for internal details. No outdated counts were found. Removed from what readers see: a script name (funder types
   caption), "(manuscript rule for ...)" and "the manuscript's" in captions, bare CSV file names, pipeline terms in
