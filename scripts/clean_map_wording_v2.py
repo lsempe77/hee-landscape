@@ -95,7 +95,7 @@ def clean(text):
 
 def walk(value):
     if isinstance(value, dict):
-        return {k: (clean(v) if isinstance(v, str) and k in {"title", "summary", "caption", "blurb"} else walk(v)) for k, v in value.items()}
+        return {k: (clean(v) if isinstance(v, str) and k in {"title", "summary", "caption", "blurb", "label", "paper01_caption"} else walk(v)) for k, v in value.items()}
     if isinstance(value, list):
         return [walk(v) for v in value]
     return value

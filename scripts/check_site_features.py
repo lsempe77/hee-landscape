@@ -33,8 +33,42 @@ if "--docs" in sys.argv:
 
 # Each feature: what it does (in plain words), when and where it was added,
 # and the code it needs. "needs" maps a file under docs/ to text that must
-# appear in it verbatim.
+# appear in it verbatim. Optional "forbids" maps a file to text that must NOT
+# appear in it (e.g. internal wording that should never reach readers), and
+# optional "fix" tells the person what to run when the check fails.
+# Internal details readers must not see (owner, 7 Dec 2026). Checked in the site's caption and page files;
+# docs/app.js is checked only for exact reader strings, because its code comments may name scripts and dates.
+_READER_FORBIDDEN = [
+    "manuscript rule", "manuscript's", "sense check", "Data as of", "data as of", "scripts/", ".py",
+    "analysis master", "team GBD", "website list", "override", "unreached", "Full country values",
+    "current manuscript", "Leans LMIC", "LMIC share of", "(LMICs)", "L&MIC ", "L&MIC'",
+]
+_READER_FILES = ["data/content.json", "data/figure_copy.json", "data/figure_updates.json",
+                 "figures/fig_glance_regions_who_v4.html", "figures/wellcome_priority_themes.html"]
+
 FEATURES = [
+    {
+        "name": "Reader-facing text has no internal details (script names, build dates, 'manuscript rule', "
+                "'sense check', pipeline terms) and uses plural L&MICs",
+        "added": "7 Dec 2026 (owner request, reader-text check)",
+        "fix": "Run `HEE_BASE=v3b python scripts/clean_map_wording_v2.py --render` after any builder (not v1). "
+               "For the Wellcome page, use builder v19 or later. For docs/app.js, restore the text from "
+               "`git log -p docs/app.js`.",
+        "needs": {
+            "figures/fig_glance_regions_who_v4.html": ['<span class="badge">Searches run July–August 2026</span>'],
+            "figures/wellcome_priority_themes.html": ["Data: HEE evidence map ("],
+            "app.js": [
+                'funder names by keyword rules."',
+                "Alignment is measured by the Kullback–Leibler divergence (KLD)",
+                "norm(figure.summary) === norm(figure.title)",
+                'a.download = "hee_studies_" + fmtNum(studies.length).replace(/,/g, "") + ".csv";',
+            ],
+        },
+        "forbids": {
+            **{name: _READER_FORBIDDEN for name in _READER_FILES},
+            "app.js": ["keyword rules (scripts/", "from the current manuscript", '"_" + db.dict.meta.built + ".csv"'],
+        },
+    },
     {
         "name": "Manuscript figures: first Thematic analysis section and full-width Overview card with the four manuscript figures",
         "added": "4 Dec 2026 (owner request)",
@@ -205,6 +239,14 @@ def main():
                 missing.append(f"docs/{name} is missing")
                 continue
             missing += [f"docs/{name}: {s}" for s in snippets if s not in text]
+        for name, phrases in feature.get("forbids", {}).items():
+            if name not in texts:
+                texts[name] = read(name)
+            text = texts[name]
+            if text is None:
+                missing.append(f"docs/{name} is missing")
+                continue
+            missing += [f"docs/{name} must not contain: {p}" for p in phrases if p in text]
         if missing:
             problems.append((feature, missing))
 
@@ -222,9 +264,11 @@ def main():
     print("PROTECTED SITE FEATURES CHECK FAILED\n")
     for feature, missing in problems:
         print(f"x {feature['name']}")
-        print(f"  added {feature['added']}; missing:")
+        print(f"  added {feature['added']}; problems:")
         for m in missing:
             print(f"    - {m}")
+        if feature.get("fix"):
+            print(f"  fix: {feature['fix']}")
         print()
     if not build_ok:
         print("x BUILD token mismatch: app.js has "

@@ -69,6 +69,9 @@ def walk(value):
 
 
 def main():
+    # Superseded 7 Dec 2026: v1 lacks the v2 rules (no internal references, L&MICs), and its --render would redraw
+    # charts with the old "LMIC" labels. Kept for the record only.
+    raise SystemExit("clean_map_wording_v1.py is superseded: run scripts/clean_map_wording_v2.py instead.")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--render", action="store_true")
     parser.add_argument("--render-only", nargs="+", help="Names of existing builders to redraw")

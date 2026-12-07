@@ -143,6 +143,11 @@ receipt and build dates from the Sources line. Earlier pages are archived; count
 
 Newest first; add a line here when you push something colleagues should know about.
 
+- **7 Dec 2026: reader-text guard.** `check_site_features.py` (run on every push) now fails if internal details
+  come back into the site's captions, the at-a-glance page or the Wellcome page ("manuscript rule", "sense check",
+  "Data as of", script names, singular "L&MIC" and similar; entries can now list `forbids`). If it fails after you run a
+  builder, run `HEE_BASE=v3b python scripts/clean_map_wording_v2.py --render`. `clean_map_wording_v1.py` now refuses
+  to run (superseded).
 - **7 Dec 2026: L&MICs is plural.** No single country is both low and middle income, so chart labels use the plural:
   "L&MICs' share of studies" (narrowing-gaps chart) and "Toward high income / Balanced / Toward L&MICs" (disease-focus
   colour key). Rules in `scripts/clean_map_wording_v2.py`.
