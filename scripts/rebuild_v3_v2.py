@@ -89,7 +89,7 @@ V3_SCRIPT = {
     "apply_review_eval_type": ("scripts/apply_review_eval_type_v2.py", []),
     "build_daly_filter": ("scripts/build_daly_filter_v2.py", []),
     "build_disease_gbd_data": ("scripts/build_disease_gbd_data_v2.py", []),
-    "build_funder_filter": ("scripts/build_funder_filter_v2.py", []),
+    "build_funder_filter": ("scripts/build_funder_filter_v3.py", []),
     "build_language_filter": ("scripts/build_language_filter_v2.py", []),
     "build_study_text": ("scripts/build_study_text_v2.py", []),
     "build_region_disease_themes_who_ee": ("scripts/build_region_disease_gbd_v3.py", []),  # GBD causes (was topics)
@@ -316,7 +316,7 @@ def main():
             sys.exit(2)
         kind = "py" if v3[0].endswith(".py") else "r"
         run(s["name"], *cmd_for(kind, v3[0], v3[1]))
-    run("reader_wording", *cmd_for("py", "scripts/clean_map_wording_v1.py", ["--render"]))
+    run("reader_wording", *cmd_for("py", "scripts/clean_map_wording_v2.py", ["--render"]))
     say("all steps done.")
 
 

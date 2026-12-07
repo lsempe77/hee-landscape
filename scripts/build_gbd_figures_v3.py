@@ -246,7 +246,7 @@ def circular(rows, l1):
     ax.set_theta_direction(-1)
     ax.set_ylim(0, 1.0)
     ax.axis("off")
-    cax = fig.add_axes([.38, .178, .24, .011])
+    cax = fig.add_axes([.38, .13, .24, .011])  # below the longest bottom label (was .178, overlapped it)
     cb = fig.colorbar(plt.cm.ScalarMappable(norm=norm, cmap=cmap), cax=cax, orientation="horizontal", ticks=[-2, 0, 2])
     cb.ax.set_xticklabels(["Leans high-income", "Balanced", "Leans lower-income"], fontsize=9.5, color=MUTED)
     cb.outline.set_visible(False)

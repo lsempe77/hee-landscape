@@ -18,9 +18,9 @@ draft was a mistake; do not remove them again. Classification: `scripts/classify
 (`HEE_BASE=v3b`); map: Overview funder card and `FUNDER_TYPES_FIGURE` (protected in `check_site_features.py`).
 
 Wellcome priority themes page: read README "Read first: Wellcome priority themes page" before
-changing it. The **final** design is v3.9 (agreed 30 Nov 2026, builder `_v14.py`); the current page is v3.17
-(`wellcome_priority_themes-v3.17.html`), the same design with Wellcome Trust naming on the HEE v3b data (56,349), built with
-`scripts/build_wellcome_analysis_gbd_v18.py`; it is also the last Thematic analysis section on the
+changing it. The **final** design is v3.9 (agreed 30 Nov 2026, builder `_v14.py`); the current page is v3.18
+(`wellcome_priority_themes-v3.18.html`), the same design with Wellcome Trust naming on the HEE v3b data (56,349), built with
+`scripts/build_wellcome_analysis_gbd_v19.py`; it is also the last Thematic analysis section on the
 live map (`docs/figures/wellcome_priority_themes.html`). Its design, wording and scope decisions (GBD codes
 only, no Climate & Health, no "added on review" studies) are settled and must not be reverted. v3.10 (v15
 builder) is superseded. Do not rebuild with v6 or older builders.
@@ -44,3 +44,5 @@ Figure 4 population (owner, 3 Dec 2026): all current KLD figures use economic ev
 
 
 Reader wording update (4 Dec 2026): current page v3.17, builder v18. Displayed source text omits dataset and script versions; analysis counts and scope are unchanged. Earlier v3.16 is archived. Future changes should copy v18 to a new version.
+
+Reader text check (7 Dec 2026): Wellcome page now **v3.18**, builder **v19** (Sources line without internal file names or dates; counts unchanged); v3.17 is archived. Copy v19 for future changes. Caption wording rules live in `scripts/clean_map_wording_v2.py`; add new rules there, not to v1.

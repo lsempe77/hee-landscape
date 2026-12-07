@@ -73,6 +73,17 @@ FEATURES = [
         },
     },
     {
+        "name": "Overview country card uses the manuscript's 154-country base (countries with GBD burden data)",
+        "added": "7 Dec 2026 (site denominators match the manuscript)",
+        "needs": {
+            "app.js": [
+                "const burdenCountries = db.countries.filter(r => Number(r.dalys) > 0);",
+                "const nWithData = burdenCountries.filter(r => r.studies > 0).length;",
+                '"Of " + fmtNum(burdenCountries.length) + " countries with at least one million people, an income group "',
+            ],
+        },
+    },
+    {
         "name": "v3 research topic map is its own figure on 'What the research covers', after the intervention circles",
         "added": "30 Nov 2026",
         "needs": {

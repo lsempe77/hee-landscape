@@ -11,7 +11,7 @@ record) from the team export and writes docs/data/languages.json:
   code    one entry per study (in studies.json order): index into levels
 
 Codes that are not a plausible publication language (CrossRef's "ng") are
-shown as "Unclear code". The map is almost entirely English-language: this
+shown as "Language unclear". The map is almost entirely English-language: this
 reflects how studies were searched, not the wider literature.
 
 Pending recovery of missing publication-language values is documented in
@@ -36,7 +36,7 @@ DATA = os.path.join(ROOT, "docs", "data")
 NAMES = {"en": "English", "de": "German", "es": "Spanish", "fr": "French", "ko": "Korean", "pt": "Portuguese",
          "fa": "Persian", "ja": "Japanese", "nl": "Dutch", "hu": "Hungarian", "it": "Italian", "ru": "Russian",
          "zh": "Chinese", "tr": "Turkish", "pl": "Polish"}
-NOT_RECORDED, UNCLEAR = "Not recorded", "Unclear code"
+NOT_RECORDED, UNCLEAR = "Not recorded", "Language unclear"
 
 
 def main():

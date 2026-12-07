@@ -1,7 +1,7 @@
 // Cache-busting build token. Locally the literal "2026-10-08" is a harmless
 // query string; at publish time webapp/publish-stamp.mjs rewrites every
 // occurrence in index.html and app.js to the bundle build value.
-const BUILD = "2026-12-04-wording";
+const BUILD = "2026-12-07-reader-text";
 
 const CODED_COLS = ["econ_eval_type", "design_basis", "model_label", "qaly_label",
   "oa_label", "geo_scope", "era", "topic_domain"];
@@ -1048,7 +1048,7 @@ if (typeof document !== "undefined") {
   const PAPER_SECTION_TITLE = "Manuscript figures";
   const PAPER_FIGURES_SECTION = {
     title: PAPER_SECTION_TITLE,
-    blurb: "The four main figures from the current manuscript.",
+    blurb: "The four main figures from the paper that accompanies this map.",
     figs: [
       {
         file: "manuscript_fig1_selection.webp",
@@ -1079,7 +1079,9 @@ if (typeof document !== "undefined") {
         file: "manuscript_fig4_burden_alignment.webp",
         title: "Figure 4. Does research align with disease burden? Research shares and trends in alignment over time",
         summary: "Economic evaluations published 2010–2023 compared with the global burden of disease (DALYs) " +
-          "across 22 GBD level-2 causes. A second view adds the publication-weighted mean annual KLD.",
+          "across 22 GBD level-2 causes. Alignment is measured by the Kullback–Leibler divergence (KLD), which is 0 when " +
+          "research shares match burden shares and grows as they diverge. A second view adds the publication-weighted " +
+          "mean annual KLD.",
         caption: "Economic evaluations only; standalone reviews excluded. 29,638 unique evaluations contribute to the " +
           "22-cause analysis in 2010–2023. Annual KLD uses natural logarithms and IHME Global DALYs; descriptive " +
           "estimates, without confidence intervals.",
@@ -1189,7 +1191,7 @@ if (typeof document !== "undefined") {
           "a study can name several types, so shares add to more than 100%, and 9% name a funder no rule could classify. " +
           "Income rows: single-country studies, by World Bank income group in the publication year (low 244, lower " +
           "middle 583, upper middle 1,655, high 7,540 with a funder). Types follow OECD Frascati sectors, assigned to " +
-          "funder names by keyword rules (scripts/classify_funder_types_v4.py)."
+          "funder names by keyword rules."
   };
   const SECTION_GROUPS = {
     "Topics & diseases": [
@@ -1285,7 +1287,11 @@ if (typeof document !== "undefined") {
     container.textContent = "";
     const summary = el("p", "figure-summary");
     summary.textContent = (figure.summary || figure.caption || "").replace(/\s+/g, " ").trim();
-    container.appendChild(summary);
+    // Some builders set the summary to the title; don't print the same line twice.
+    const norm = s => String(s || "").replace(/\s+/g, " ").trim().toLowerCase();
+    if (!(figure.summary && figure.caption && norm(figure.summary) === norm(figure.title))) {
+      container.appendChild(summary);
+    }
     if (figure.summary && figure.caption) {
       const details = el("details", "figure-technical-details");
       const toggle = el("summary");
@@ -1738,7 +1744,9 @@ if (typeof document !== "undefined") {
     const colCountries = el("div", "geo-overview-col");
     const countryHead = el("div", "studies-overview-head");
     const nCountries = el("span", "studies-overview-value");
-    const nWithData = db.countries.filter(r => r.studies > 0).length;
+    // Manuscript base: countries with GBD burden data (154; Hong Kong has no separate GBD estimate).
+    const burdenCountries = db.countries.filter(r => Number(r.dalys) > 0);
+    const nWithData = burdenCountries.filter(r => r.studies > 0).length;
     const fromExport = db.nStudies === GLANCE_STUDIES;
     nCountries.textContent = fmtNum(fromExport ? GLANCE_COUNTRIES : nWithData);
     const countryText = el("span", "studies-overview-text");
@@ -1749,7 +1757,8 @@ if (typeof document !== "undefined") {
     const countryNote = el("div", "geo-overview-note");
     countryNote.textContent = fromExport
       ? fmtNum(nWithData) + " of them have disease-burden and health-spending data and appear on the maps"
-      : "Of " + fmtNum(db.countries.length) + " countries with disease-burden and health-spending data";
+      : "Of " + fmtNum(burdenCountries.length) + " countries with at least one million people, an income group " +
+        "and disease-burden data";
 
     const total = Math.max(1, db.nStudies);
     const scopes = [
@@ -2243,7 +2252,7 @@ if (typeof document !== "undefined") {
     paperLink.addEventListener("click", () => openOverviewTheme(PAPER_SECTION_TITLE));
     paperHead.append(paperName, paperLink);
     const paperIntro = el("p", "overview-paper-intro");
-    paperIntro.textContent = "The four main figures from the current manuscript. Select one to open it.";
+    paperIntro.textContent = "The four main figures from the paper that accompanies this map. Select one to open it.";
     const paperGrid = el("div", "overview-paper-grid");
     for (const pf of PAPER_FIGURES_SECTION.figs) {
       const btn = el("button", "overview-paper-thumb");
@@ -2953,7 +2962,7 @@ if (typeof document !== "undefined") {
       const csv = "﻿" + rows.map(r => r.map(cell).join(",")).join("\r\n") + "\r\n";
       const a = document.createElement("a");
       a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8" }));
-      a.download = "hee_studies_" + fmtNum(studies.length).replace(/,/g, "") + "_" + db.dict.meta.built + ".csv";
+      a.download = "hee_studies_" + fmtNum(studies.length).replace(/,/g, "") + ".csv";
       document.body.appendChild(a);
       a.click();
       a.remove();

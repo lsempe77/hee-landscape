@@ -42,11 +42,11 @@ Overview cards' links) by editing an old copy of `docs/app.js`. To guard against
 ## Read first: Wellcome priority themes page (standalone export)
 
 **Final design: v3.9 (agreed by the owner on 30 Nov 2026). Design, wording and scope are final.**
-**Current page: v3.17** (4 Dec 2026), the v3.9 design with the owner-requested Wellcome Trust naming, rebuilt on the HEE v3b data (56,349 publications; see
+**Current page: v3.18** (7 Dec 2026), the v3.9 design with the owner-requested Wellcome Trust naming, rebuilt on the HEE v3b data (56,349 publications; see
 [methods/sense_check_v3b.md](methods/sense_check_v3b.md); v3.13 on v3 data, 59,898, is archived) with
-`scripts/build_wellcome_analysis_gbd_v18.py` (v16 with the requested naming update; data from
+`scripts/build_wellcome_analysis_gbd_v19.py` (v16 with the requested naming update and reader-facing source text; data from
 `build_wellcome_analysis_gbd_v6_v3data.py` and the funder rule in `scripts/funder_rule_v3.py`).
-`exports/wellcome_themes_standalone_2026-11-25_v3/wellcome_priority_themes-v3.17.html` is the only page in that
+`exports/wellcome_themes_standalone_2026-11-25_v3/wellcome_priority_themes-v3.18.html` is the only page in that
 folder; every other version (v2, v3–v3.10, v3.9-final on v2.1 data, v3.13 on v3 data, v3.14 on the first v3b base, and v3.11–v3.12, same-day v3 builds superseded by
 funder-rule fixes) is in `Archive/exports/wellcome_priority_themes/`. v3.10 only removed the "About the thematic mapping" link from the
 top banner; the final design keeps that link, so v3.10 is superseded.
@@ -64,18 +64,19 @@ Climate & Health) and the Overview's Wellcome card stay hidden; do not unhide th
 
 ```
 # Set HEE_BASE=v3b before building.
-python scripts/build_wellcome_analysis_gbd_v18.py
-python scripts/export_wellcome_standalone_v3.py --build exports/wellcome_themes_v18_build --out <new file name>
+python scripts/build_wellcome_analysis_gbd_v19.py
+python scripts/export_wellcome_standalone_v3.py --build exports/wellcome_themes_v19_build --out <new file name>
 ```
 
-The export refuses to overwrite an existing file. Only change the page if the owner asks: copy the **v18** builder
-to `_v19.py`, change the copy, export to a new file name, archive the previous page, and replace
+The export refuses to overwrite an existing file. Only change the page if the owner asks: copy the **v19** builder
+to `_v20.py`, change the copy, export to a new file name, archive the previous page, and replace
 `docs/figures/wellcome_priority_themes.html` with the new export (then bump `BUILD`). Earlier pages and their
 builders are listed in the report.
 
 Naming rule (owner, 2 Dec 2026): use **Wellcome Trust**, or **WT** in compact labels after defining it.
 Burroughs Wellcome Fund remains a separate funder. v3.16 added the naming; v3.17 (4 Dec) removed dataset and
-script versions from reader-facing source text. Both earlier pages are archived; counts and scope are unchanged.
+script versions from reader-facing source text; v3.18 (7 Dec) also dropped the internal file name and the
+receipt and build dates from the Sources line. Earlier pages are archived; counts and scope are unchanged.
 
 **Decisions already made. Do not undo them without agreement:**
 
@@ -142,6 +143,19 @@ script versions from reader-facing source text. Both earlier pages are archived;
 
 Newest first; add a line here when you push something colleagues should know about.
 
+- **7 Dec 2026: reader-facing text check.** Every visible text on the map was checked against the v3b data and
+  for internal details. No outdated counts were found. Removed from what readers see: a script name (funder types
+  caption), "(manuscript rule for ...)" and "the manuscript's" in captions, bare CSV file names, pipeline terms in
+  the country-reach caption, "sense check" (now "additional eligibility and scope checks", as in manuscript
+  Figure 1), the build-date badge on the at-a-glance page ("Data as of ..."; now "Searches run July–August 2026")
+  and the internal file name and dates in the Wellcome page's Sources line (page v3.18, builder v19). "L&MIC"
+  replaces "LMIC" where the whole low- and middle-income group is meant (two chart labels redrawn). The Overview
+  country card uses the manuscript's 154-country base (152 with a study; protected in `check_site_features.py`).
+  Explorer funder filter: names with HTML entities are no longer split (`build_funder_filter_v3.py`; totals
+  unchanged). Figure 4 summary defines KLD; summaries identical to the title are no longer printed twice; the
+  disease-focus chart's colour key no longer overlaps a label; the study download is named without a build date.
+  Wording rules: `scripts/clean_map_wording_v2.py` (run by `rebuild_v3_v2.py`). Not changed: manuscript Figure 2's
+  title ("LMIC share is increasing") is part of the paper's figure.
 - **6 Dec 2026: Figure 4 appendix version and documentation.** The 16-cause appendix figure (Figure S2) also shows
   Schmallenbach et al.'s published KLD for all life science and medical literature (`plot_figure4_v8.py`,
   checked by `verify_figure4_render_v3.py`). Their method was recovered from their replication data and matches

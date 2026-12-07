@@ -43,6 +43,7 @@ exports/data_v3_check/logs/
 
 # Reader-facing wording build; private record outputs stay local.
 exports/wellcome_themes_v18_build/
+exports/wellcome_themes_v19_build/
 
 # Third-party replication files (Schmallenbach et al. 2025) and unpublished manuscript drafts: never publish
 Schmallenbach et al/
