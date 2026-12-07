@@ -54,6 +54,11 @@ while read -r local_ref local_sha remote_ref remote_sha; do
   # The naming check also validates the generated page embedded by the map.
   mkdir -p "$tmp/figures"
   git show "$local_sha:docs/figures/wellcome_priority_themes.html" > "$tmp/figures/wellcome_priority_themes.html" 2>/dev/null
+  # The reader-text check also reads the caption files and the at-a-glance page.
+  mkdir -p "$tmp/data"
+  for f in data/content.json data/figure_copy.json data/figure_updates.json figures/fig_glance_regions_who_v4.html; do
+    git show "$local_sha:docs/$f" > "$tmp/$f" 2>/dev/null
+  done
   git show "$local_sha:scripts/check_site_features.py" > "$tmp/check.py" 2>/dev/null \
     || cp scripts/check_site_features.py "$tmp/check.py" 2>/dev/null
   if [ -s "$tmp/check.py" ]; then

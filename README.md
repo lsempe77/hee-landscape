@@ -39,6 +39,32 @@ Overview cards' links) by editing an old copy of `docs/app.js`. To guard against
   revoke it with the provider first; removing it from the repo does not undo the exposure.
 - AI agents (Claude Code, Kilo, etc.) follow [CLAUDE.md](CLAUDE.md) / [AGENTS.md](AGENTS.md).
 
+## Reader-facing text rules (checked 7 Dec 2026)
+
+Everything readers see on the map (captions, Technical details, cards, the at-a-glance page, the Wellcome
+page) was checked on 7 Dec 2026: all counts are on the v3b base (56,349 studies; no 59,898, 56,373 or 3,525),
+and internal details were removed. Keep it that way:
+
+- **No internal details in reader text:** no script or file names (`*.py`, `*.csv`, `scripts/`), no dataset or
+  builder versions, no build, coding or receipt dates ("Data as of ...", "received ..."), no "analysis master",
+  "team GBD coding", "manuscript rule", "the manuscript's", "current manuscript", "sense check" (say "additional
+  eligibility and scope checks", as in manuscript Figure 1), or pipeline terms ("website list", "override",
+  "flag", "unreached"). Search dates (27 July–3 August 2026), the World Bank FY example and the access dates of
+  cited web pages are fine.
+- **Income abbreviations:** LMICs = lower-middle income only; the whole low- and middle-income group is
+  **L&MICs**, always plural (no single country is both low and middle income), e.g. "L&MICs' share of studies".
+  Manuscript Figure 2's title still says "LMIC share" because it is part of the paper's figure image.
+- **Denominators match the manuscript:** country comparisons use the 154 countries with at least one million
+  people, an income group and GBD 2023 DALYs (152 with a study); the Overview country card uses this base.
+- **Where the wording lives:** caption files (`docs/data/figure_copy.json`, `figure_updates.json`,
+  `content.json`) are rewritten by builders, so wording rules are in `scripts/clean_map_wording_v2.py` (add new
+  rules there; v1 is superseded and refuses to run). After running any builder on its own, run
+  `HEE_BASE=v3b python scripts/clean_map_wording_v2.py --render`; `rebuild_v3_v2.py` does this as its last step.
+  Wellcome page: builder v19 or later. Funder filter: `build_funder_filter_v3.py` (HTML entities decoded).
+- **Guarded on every push:** `check_site_features.py` fails if these phrases come back in the caption files,
+  the at-a-glance page or the Wellcome page, or if the reader fixes in `docs/app.js` are undone (KLD definition,
+  funder-types caption, summaries not repeating titles, download name without a date). It prints the fix.
+
 ## Read first: Wellcome priority themes page (standalone export)
 
 **Final design: v3.9 (agreed by the owner on 30 Nov 2026). Design, wording and scope are final.**

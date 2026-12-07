@@ -15,6 +15,8 @@ must not be used in analyses, the manuscript or the map. Read it with `read_mast
 (`HEE_manuscript-Dec-01-2026-v3b.docx`, `Appendix-HEE-manuscript-12-01-2026-v3b.docx`, held by the owner; `data/` is
 not in git) made by `scripts/update_manuscript_v3b.py`; see `methods/sense_check_v3b.md` "Manuscript update".
 
+**Writing anything readers see on the map?** Read README "Reader-facing text rules" first: no internal details (script or file names, versions, build or coding dates, "manuscript rule", "sense check"), plural **L&MICs**, manuscript denominators. Caption wording rules live in `scripts/clean_map_wording_v2.py`; run it after any builder. `check_site_features.py` blocks pushes that bring old wording back.
+
 **Funder types stay.** The map and the manuscript show funders by type (government and multilateral, academic and
 non-profit, private companies; SME request, confirmed with Lucas on 1 Dec 2026). Dropping them to match an older
 draft was a mistake; do not remove them again. Classification: `scripts/classify_funder_types_v4.py`
